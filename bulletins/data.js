@@ -1,6 +1,21 @@
 window.BULLETINS_DATA = {
  "bulletins": [
   {
+   "date": "2026-11-29",
+   "title_ko": "우리와 함께한 자가 더 많습니다",
+   "title_en": "They That Be with Us Are More",
+   "ref_ko": "열왕기하 6:15–17",
+   "ref_en": "2 Kings 6:15–17",
+   "pdf": "bulletins/2026-11-29.pdf",
+   "pages": 2,
+   "landscape": true,
+   "kb": 230,
+   "thumbs": [
+    "bulletins/2026-11-29-1.jpg",
+    "bulletins/2026-11-29-2.jpg"
+   ]
+  },
+  {
    "date": "2026-11-22",
    "title_ko": "다스리라 하셨는데",
    "title_en": "Told to Rule",
