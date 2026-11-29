@@ -38425,6 +38425,614 @@ window.SERMONS_DATA = {
           "en": "May you believe this promise and, by the power the Holy Spirit gives, rejoice even in this world, love those beside you, and live boldly the day that God has entrusted to you. I bless you in the name of Jesus Christ."
         }
       ]
+    },
+    {
+      "id": "2026-11-29",
+      "date": "2026-11-29",
+      "title_ko": "우리와 함께한 자가 더 많습니다",
+      "title_en": "They That Be with Us Are More",
+      "scripture_ref_ko": "열왕기하 6:15–17",
+      "scripture_ref_en": "2 Kings 6:15–17",
+      "preacher_ko": "유병훈 목사",
+      "preacher_en": "Rev. Byong H. Yoo",
+      "series": "",
+      "scripture_text": [
+        {
+          "ko": "\"하나님의 사람의 수종드는 자가 일찌기 일어나서 나가보니 군사와 말과 병거가 성을 에워쌌는지라 그 사환이 엘리사에게 고하되 아아, 내 주여 우리가 어찌하리이까 대답하되 두려워하지 말라 우리와 함께한 자가 저와 함께한 자보다 많으니라 하고 기도하여 가로되 여호와여 원컨대 저의 눈을 열어서 보게 하옵소서 하니 여호와께서 그 사환의 눈을 여시매 저가 보니 불말과 불병거가 산에 가득하여 엘리사를 둘렀더라\" (열왕기하 6:15–17)",
+          "en": "\"And when the servant of the man of God was risen early, and gone forth, behold, an host compassed the city both with horses and chariots. And his servant said unto him, Alas, my master! how shall we do? And he answered, Fear not: for they that be with us are more than they that be with them. And Elisha prayed, and said, LORD, I pray thee, open his eyes, that he may see. And the LORD opened the eyes of the young man; and he saw: and, behold, the mountain was full of horses and chariots of fire round about Elisha.\" (2 Kings 6:15–17)"
+        }
+      ],
+      "slides": [
+        {
+          "type": "title",
+          "title_ko": "우리와 함께한 자가 더 많습니다",
+          "title_en": "They That Be with Us Are More",
+          "ref_ko": "열왕기하 6:15–17",
+          "ref_en": "2 Kings 6:15–17",
+          "preacher_ko": "유병훈 목사",
+          "preacher_en": "Rev. Byong H. Yoo",
+          "date": "2026-11-29"
+        },
+        {
+          "type": "question",
+          "label_ko": "들어가며",
+          "label_en": "Opening",
+          "ko": "밤사이에 일이 터져 있는 아침이 있습니다. 잠자리에 들 때만 해도 평소와 다름없이 별일 없었는데, 눈을 떠 보니 내 힘으로는 도무지 어찌할 수 없는 일이 벌어져 있습니다. 오늘 본문의 아침이 바로 그런 아침이었습니다.",
+          "en": "There are mornings when something has broken out during the night. When we went to bed everything was as usual and nothing was wrong, but when we open our eyes, something has happened that we can do nothing about in our own strength. The morning in today's passage was just such a morning."
+        },
+        {
+          "type": "bigidea",
+          "label_ko": "오늘의 한 문장",
+          "label_en": "Big Idea",
+          "ko": "여호와께서 사환의 눈을 여셨을 때, 그때 불말과 불병거가 달려온 것이 아닙니다. 이미 온 산에 가득하고도 빽빽했던 것입니다. 그러나 보이지 않아도 하나님의 천사들의 군단이 우리를 돕고 있습니다.",
+          "en": "When the LORD opened the servant's eyes, it was not then that the horses and chariots of fire came rushing in. They had already filled the whole mountain, thick upon it. Yet though unseen, the legions of God's angels are helping us.",
+          "left_ko": "눈에 보이는 것",
+          "left_en": "What the Eye Sees",
+          "left_desc_ko": "성을 에워싼 군사와 말과 병거",
+          "left_desc_en": "Soldiers, horses, and chariots surrounding the city",
+          "right_ko": "보이지 않아도 있는 것",
+          "right_en": "What Is There Though Unseen",
+          "right_desc_ko": "산에 가득한 불말과 불병거",
+          "right_desc_en": "Horses and chariots of fire filling the mountain"
+        },
+        {
+          "type": "section",
+          "label_ko": "첫째",
+          "label_en": "First",
+          "num_ko": "첫째",
+          "num_en": "First",
+          "ko": "아아, 내 주여 우리가 어찌하리이까 — 15절",
+          "en": "Alas, My Master! How Shall We Do? — Verse 15"
+        },
+        {
+          "type": "scripture",
+          "label_ko": "열왕기하 6:15",
+          "label_en": "2 Kings 6:15",
+          "ko": "\"하나님의 사람의 수종드는 자가 일찌기 일어나서 나가보니 군사와 말과 병거가 성을 에워쌌는지라 그 사환이 엘리사에게 고하되 아아, 내 주여 우리가 어찌하리이까\"",
+          "en": "\"And when the servant of the man of God was risen early, and gone forth, behold, an host compassed the city both with horses and chariots. And his servant said unto him, Alas, my master! how shall we do?\"",
+          "ref_ko": "열왕기하 6:15",
+          "ref_en": "2 Kings 6:15"
+        },
+        {
+          "type": "point",
+          "label_ko": "우리도 셉니다",
+          "label_en": "We Count Too",
+          "ko": "우리는 사환처럼 눈앞의 군사를 세고, 말을 세고, 병거를 세는 사람들입니다. 우리도 셉니다. 통장에 남은 잔고를 따져 보고, 검사지에 적힌 숫자를 들여다보고, 내 편이 되어 줄 사람을 꼽아 봅니다.",
+          "en": "Like the servant, we are people who count the soldiers before our eyes, count the horses, and count the chariots. We count too. We reckon up the balance left in the bank account, peer at the numbers written on the test results, and count on our fingers the people who would take our side."
+        },
+        {
+          "type": "point",
+          "label_ko": "우리가 어찌하리이까",
+          "label_en": "How Shall We Do?",
+          "ko": "현실에서 우리를 에워싼 위험은 많고 우리는 너무나 연약합니다. 그래서 쉽게 겁을 내고 쉽게 낙심할 수밖에 없는 것이 우리입니다.",
+          "en": "In reality the dangers that surround us are many, and we are so very weak. That is why we cannot help but be easily frightened and easily discouraged."
+        },
+        {
+          "type": "section",
+          "label_ko": "둘째",
+          "label_en": "Second",
+          "num_ko": "둘째",
+          "num_en": "Second",
+          "ko": "두려워하지 말라 우리와 함께한 자가 저와 함께한 자보다 많으니라 — 16절",
+          "en": "Fear Not: For They That Be with Us Are More Than They That Be with Them — Verse 16"
+        },
+        {
+          "type": "scripture",
+          "label_ko": "열왕기하 6:16",
+          "label_en": "2 Kings 6:16",
+          "ko": "\"대답하되 두려워하지 말라 우리와 함께한 자가 저와 함께한 자보다 많으니라 하고\"",
+          "en": "\"And he answered, Fear not: for they that be with us are more than they that be with them.\"",
+          "ref_ko": "열왕기하 6:16",
+          "ref_en": "2 Kings 6:16"
+        },
+        {
+          "type": "scripture",
+          "label_ko": "시편 91:11",
+          "label_en": "Psalm 91:11",
+          "ko": "\"저가 너를 위하여 그 사자들을 명하사 네 모든 길에 너를 지키게 하심이라\"",
+          "en": "\"For he shall give his angels charge over thee, to keep thee in all thy ways.\"",
+          "ref_ko": "시편 91:11",
+          "ref_en": "Psalm 91:11"
+        },
+        {
+          "type": "point",
+          "label_ko": "너를 위하여",
+          "label_en": "For Thee",
+          "ko": "하나님이 천사들에게 명하시는 것은 너를 위해서입니다. 그렇습니다, 하나님이 우리를 위하여 천사를 보내시고 우리를 지키시는 것입니다. 이 한마디에 우리를 향하신 하나님의 따뜻한 사랑이 담겨 있음을 깨달아야 합니다.",
+          "en": "It is for thee that God gives His angels their charge. Yes, it is for us that God sends the angels and keeps us. We must realize that in these few words is contained God's tender love toward us."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "시편 91:12",
+          "label_en": "Psalm 91:12",
+          "ko": "\"저희가 그 손으로 너를 붙들어 발이 돌에 부딪히지 않게 하리로다\"",
+          "en": "\"They shall bear thee up in their hands, lest thou dash thy foot against a stone.\"",
+          "ref_ko": "시편 91:12",
+          "ref_en": "Psalm 91:12"
+        },
+        {
+          "type": "point",
+          "label_ko": "한 사람의 걸음",
+          "label_en": "One Person's Steps",
+          "ko": "만군의 여호와의 하늘에 가득한 천군의 군대가 하나님께 받은 명령이 한 사람의 걸음을 지키는 것입니다. 우리가 병원에 가는 길도, 밤에 혼자 걷는 걸음도 하나님의 그 명령 안에 있는 것입니다.",
+          "en": "The command that the heavenly host of the LORD of hosts, which fills the heavens, has received from God is to keep one person's steps. Our way to the hospital, and our steps when we walk alone at night, are within that command of God."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "히브리서 1:14",
+          "label_en": "Hebrews 1:14",
+          "ko": "\"모든 천사들은 부리는 영으로서 구원 얻을 후사들을 위하여 섬기라고 보내심이 아니뇨\"",
+          "en": "\"Are they not all ministering spirits, sent forth to minister for them who shall be heirs of salvation?\"",
+          "ref_ko": "히브리서 1:14",
+          "ref_en": "Hebrews 1:14"
+        },
+        {
+          "type": "point",
+          "label_ko": "보내시는 분도 지키시는 분도 하나님",
+          "label_en": "God Sends, and God Keeps",
+          "ko": "보내시는 분도 지키시는 분도 하나님이십니다. 그리고 하나님은 우리를 사랑하심으로 이 모든 일을 행하시는 것입니다. 엘리사가 말한 우리와 함께한 자는 살아 계신 하나님과, 하나님이 명하여 보내시는 하늘의 군대입니다.",
+          "en": "The One who sends and the One who keeps are both God. And God does all these things because He loves us. They that be with us, of whom Elisha spoke, are the living God and the host of heaven whom God commands and sends."
+        },
+        {
+          "type": "point",
+          "label_ko": "수에는 수로",
+          "label_en": "In Numbers, for Numbers",
+          "ko": "하나님께 천사가 필요해서가 아닙니다. 이것은 눈에 보이는 원수의 세상 군대 앞에서 겁내는 우리의 연약함을 도우시려는 것이기 때문입니다. 오히려 하나님의 사람의 입으로, 두려움에 떨고 있는 사환에게 ‘수에는 수로’ 말씀해 주셨습니다.",
+          "en": "It is not because God needs angels. It is because He means to help our weakness, we who are afraid before the visible, worldly army of the enemy. Rather, by the mouth of the man of God, He spoke to the servant trembling in fear ‘in numbers, for numbers.’"
+        },
+        {
+          "type": "point",
+          "label_ko": "눈높이까지 내려오시는 하나님",
+          "label_en": "The God Who Comes Down to Our Eye Level",
+          "ko": "천사는 하나님의 은혜를 우리에게 날라다 주는 하나님의 일꾼이고, 이 사실은 우리를 위로하고 우리의 믿음을 굳게 하기 위한 것입니다. 세상을 겁내는 자녀를 꾸짖지 않으시고 오히려 그 눈높이까지 내려와 직접 말씀해 주시는 분이 바로 살아 계신 우리의 하나님이신 것입니다.",
+          "en": "Angels are God's servants who carry God's grace to us, and this fact is meant to comfort us and to strengthen our faith. The One who does not scold His children for fearing the world, but rather comes down to their eye level and speaks to them Himself, is our living God."
+        },
+        {
+          "type": "section",
+          "label_ko": "셋째",
+          "label_en": "Third",
+          "num_ko": "셋째",
+          "num_en": "Third",
+          "ko": "여호와여 원컨대 저의 눈을 열어서 보게 하옵소서 — 17절",
+          "en": "LORD, I Pray Thee, Open His Eyes, That He May See — Verse 17"
+        },
+        {
+          "type": "scripture",
+          "label_ko": "열왕기하 6:17",
+          "label_en": "2 Kings 6:17",
+          "ko": "\"기도하여 가로되 여호와여 원컨대 저의 눈을 열어서 보게 하옵소서 하니 여호와께서 그 사환의 눈을 여시매 저가 보니 불말과 불병거가 산에 가득하여 엘리사를 둘렀더라\"",
+          "en": "\"And Elisha prayed, and said, LORD, I pray thee, open his eyes, that he may see. And the LORD opened the eyes of the young man; and he saw: and, behold, the mountain was full of horses and chariots of fire round about Elisha.\"",
+          "ref_ko": "열왕기하 6:17",
+          "ref_en": "2 Kings 6:17"
+        },
+        {
+          "type": "point",
+          "label_ko": "이미 거기 있었습니다",
+          "label_en": "Already There",
+          "ko": "여호와께서 사환의 눈을 여셨을 때, 그때 불말과 불병거가 달려온 것이 아닙니다. 이미 온 산에 가득하고도 빽빽했던 것입니다. 달라진 것은 사환의 눈입니다.",
+          "en": "When the LORD opened the servant's eyes, it was not then that the horses and chariots of fire came rushing in. They had already filled the whole mountain, thick upon it. What changed was the servant's eyes."
+        },
+        {
+          "type": "point",
+          "label_ko": "성령의 조명하심",
+          "label_en": "The Illumination of the Holy Spirit",
+          "ko": "우리의 마음에 빛을 비추시는 성령의 조명하심이 이와 같습니다. 조명은 빛이 켜지는 사건이 아니라 우리의 눈이 열리고 하나님의 영광이 우리에게 쏟아져 들어오는 사건인 것입니다.",
+          "en": "The illumination of the Holy Spirit, who shines light into our hearts, is like this. Illumination is not an event in which a light is switched on; it is an event in which our eyes are opened and the glory of God pours into us."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "고린도전서 2:12",
+          "label_en": "1 Corinthians 2:12",
+          "ko": "\"우리가 세상의 영을 받지 아니하고 오직 하나님께로 온 영을 받았으니 이는 우리로 하여금 하나님께서 우리에게 은혜로 주신 것들을 알게 하려 하심이라\"",
+          "en": "\"Now we have received, not the spirit of the world, but the spirit which is of God; that we might know the things that are freely given to us of God.\"",
+          "ref_ko": "고린도전서 2:12",
+          "ref_en": "1 Corinthians 2:12"
+        },
+        {
+          "type": "point",
+          "label_ko": "하나님이 먼저 행하십니다",
+          "label_en": "God Acts First",
+          "ko": "하나님이 먼저 행하십니다. 성령께서 하나님의 강력을 알아보게 하십니다. 나는 하나님을 신뢰하고, 그 신뢰에서 소망과 순종이 나옵니다. 그래서 우리는 때로는 보며 또 보지 못하고도 말씀을 진리로 믿는 것입니다.",
+          "en": "God acts first. The Holy Spirit enables me to recognize the mighty power of God. I trust God, and from that trust come hope and obedience. So it is that, sometimes seeing and sometimes not seeing, we believe the word as truth."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "히브리서 11:1",
+          "label_en": "Hebrews 11:1",
+          "ko": "\"믿음은 바라는 것들의 실상이요 보지 못하는 것들의 증거니\"",
+          "en": "\"Now faith is the substance of things hoped for, the evidence of things not seen.\"",
+          "ref_ko": "히브리서 11:1",
+          "ref_en": "Hebrews 11:1"
+        },
+        {
+          "type": "section",
+          "label_ko": "넷째",
+          "label_en": "Fourth",
+          "num_ko": "넷째",
+          "num_en": "Fourth",
+          "ko": "우리를 구원하시려고 육신으로 오신 예수님 — 요한복음 1:14",
+          "en": "Jesus, Who Came in the Flesh to Save Us — John 1:14"
+        },
+        {
+          "type": "scripture",
+          "label_ko": "마태복음 26:53–54",
+          "label_en": "Matthew 26:53–54",
+          "ko": "\"너는 내가 내 아버지께 구하여 지금 열 두 영 더되는 천사를 보내시게 할 수 없는 줄로 아느냐 내가 만일 그렇게 하면 이런 일이 있으리라 한 성경이 어떻게 이루어지리요 하시더라\"",
+          "en": "\"Thinkest thou that I cannot now pray to my Father, and he shall presently give me more than twelve legions of angels? But how then shall the scriptures be fulfilled, that thus it must be?\"",
+          "ref_ko": "마태복음 26:53–54",
+          "ref_en": "Matthew 26:53–54"
+        },
+        {
+          "type": "point",
+          "label_ko": "부르지 않으신 군대",
+          "label_en": "The Host He Did Not Call",
+          "ko": "엘리사는 하늘의 군대에 둘러싸여 건짐을 받았습니다. 예수님은 그 군대를 부르지 않으시고 오히려 십자가로 가신 것입니다. 이는 오로지 우리를 구원하시려는 것이었습니다. 그러므로 예수님이 천군을 부르지 않으셨기 때문에 우리가 구원받고 산 것입니다.",
+          "en": "Elisha was surrounded by the host of heaven and was delivered. Jesus did not call that host; instead He went to the cross. This was solely in order to save us. Therefore it is because Jesus did not call the heavenly host that we have been saved and live."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "요한복음 1:14",
+          "label_en": "John 1:14",
+          "ko": "\"말씀이 육신이 되어 우리 가운데 거하시매 우리가 그 영광을 보니 아버지의 독생자의 영광이요 은혜와 진리가 충만하더라\"",
+          "en": "\"And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.\"",
+          "ref_ko": "요한복음 1:14",
+          "ref_en": "John 1:14"
+        },
+        {
+          "type": "point",
+          "label_ko": "육신이 되어 오신 주님",
+          "label_en": "The Lord Who Became Flesh",
+          "ko": "우리는 영안이 어두워 사환처럼 천사를 눈으로 본 사람이 많지 않습니다. 그럼에도 주님은 우리를 도우십니다. 그리고 우리의 영안이 어두워 보이지 않는 것을 믿지 못하는 우리가 믿을 수 있도록, 주님이 육신이 되시어 우리에게 오셨습니다.",
+          "en": "Our spiritual eyes are dim, and not many of us have seen angels with our eyes as the servant did. Even so, the Lord helps us. And so that we, whose spiritual eyes are dim and who cannot believe what is unseen, might believe, the Lord became flesh and came to us."
+        },
+        {
+          "type": "point",
+          "label_ko": "모든 도우심의 목적은 하나",
+          "label_en": "One Purpose in All His Help",
+          "ko": "주님을 믿는 사람에게 주님의 도우심은 여러 길로 옵니다. 그러나 그 모든 도우심의 목적은 하나입니다. 우리의 구원을 이루시는 것입니다.",
+          "en": "To those who believe in the Lord, the Lord's help comes by many ways. But the purpose of all that help is one. It is to accomplish our salvation."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "로마서 8:16",
+          "label_en": "Romans 8:16",
+          "ko": "\"성령이 친히 우리 영으로 더불어 우리가 하나님의 자녀인 것을 증거하시나니\"",
+          "en": "\"The Spirit itself beareth witness with our spirit, that we are the children of God:\"",
+          "ref_ko": "로마서 8:16",
+          "ref_en": "Romans 8:16"
+        },
+        {
+          "type": "point",
+          "label_ko": "우리 안에 계신 성령",
+          "label_en": "The Spirit Who Dwells in Us",
+          "ko": "천사는 우리를 우리 밖에서 섬깁니다. 그러나 성령 하나님은 우리 안에 내주하여 계십니다. 그러므로 우리의 구원의 확신은 나를 위해 죽으신 예수님과 내 안에서 증거하시는 성령에게서 오는 것입니다.",
+          "en": "Angels minister to us from outside us. But God the Holy Spirit dwells within us. Therefore our assurance of salvation comes from Jesus, who died for me, and from the Holy Spirit, who bears witness within me."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "베드로전서 1:8–9",
+          "label_en": "1 Peter 1:8–9",
+          "ko": "\"예수를 너희가 보지 못하였으나 사랑하는도다 이제도 보지 못하나 믿고 말할 수 없는 영광스러운 즐거움으로 기뻐하니 믿음의 결국 곧 영혼의 구원을 받음이라\"",
+          "en": "\"Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory: Receiving the end of your faith, even the salvation of your souls.\"",
+          "ref_ko": "베드로전서 1:8–9",
+          "ref_en": "1 Peter 1:8–9"
+        },
+        {
+          "type": "conclusion",
+          "label_ko": "맺음",
+          "label_en": "Conclusion",
+          "ko": "그러나 우리는 압니다. 눈으로 보아서가 아니라, 하나님이 말씀하셨고 성령께서 믿게 하시기 때문에 압니다. 보이지 않아도 하나님의 천사들의 군단이 우리를 둘러싸고 돕고 있습니다. 그러므로 우리는 더 이상 혼자가 아닙니다.",
+          "en": "But we know. We know, not because we have seen with our eyes, but because God has spoken and the Holy Spirit makes us believe. Though unseen, the legions of God's angels surround us and help us. Therefore we are no longer alone."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "요한일서 4:4",
+          "label_en": "1 John 4:4",
+          "ko": "\"자녀들아 너희는 하나님께 속하였고 또 저희를 이기었나니 이는 너희 안에 계신 이가 세상에 있는 이보다 크심이라\"",
+          "en": "\"Ye are of God, little children, and have overcome them: because greater is he that is in you, than he that is in the world.\"",
+          "ref_ko": "요한일서 4:4",
+          "ref_en": "1 John 4:4"
+        },
+        {
+          "type": "blessing",
+          "label_ko": "축원",
+          "label_en": "Benediction",
+          "ko": "보이지 않아도 하늘의 군대를 보내어 여러분을 지키시고 여러분의 구원을 이루시는 하나님께서, 말씀과 성령으로 여러분의 눈을 여시고, 에워싸인 아침마다 두려움 대신 믿음과 새 힘을 주시기를 예수 그리스도의 이름으로 축원 드립니다.",
+          "en": "May God, who, though unseen, sends the host of heaven to keep you and accomplishes your salvation, open your eyes by the word and the Spirit, and on every morning when you are surrounded give you faith and new strength in place of fear. I bless you in the name of Jesus Christ."
+        }
+      ],
+      "body": [
+        {
+          "ko": "본문 낭독",
+          "en": "Scripture Reading",
+          "section": true
+        },
+        {
+          "ko": "\"하나님의 사람의 수종드는 자가 일찌기 일어나서 나가보니 군사와 말과 병거가 성을 에워쌌는지라 그 사환이 엘리사에게 고하되 아아, 내 주여 우리가 어찌하리이까 대답하되 두려워하지 말라 우리와 함께한 자가 저와 함께한 자보다 많으니라 하고 기도하여 가로되 여호와여 원컨대 저의 눈을 열어서 보게 하옵소서 하니 여호와께서 그 사환의 눈을 여시매 저가 보니 불말과 불병거가 산에 가득하여 엘리사를 둘렀더라\" (열왕기하 6:15–17)",
+          "en": "\"And when the servant of the man of God was risen early, and gone forth, behold, an host compassed the city both with horses and chariots. And his servant said unto him, Alas, my master! how shall we do? And he answered, Fear not: for they that be with us are more than they that be with them. And Elisha prayed, and said, LORD, I pray thee, open his eyes, that he may see. And the LORD opened the eyes of the young man; and he saw: and, behold, the mountain was full of horses and chariots of fire round about Elisha.\" (2 Kings 6:15–17)"
+        },
+        {
+          "ko": "1. 아아, 내 주여 우리가 어찌하리이까 — 15절",
+          "en": "1. Alas, My Master! How Shall We Do? — Verse 15",
+          "section": true
+        },
+        {
+          "ko": "밤사이에 일이 터져 있는 아침이 있습니다. 잠자리에 들 때만 해도 평소와 다름없이 별일 없었는데, 눈을 떠 보니 내 힘으로는 도무지 어찌할 수 없는 일이 벌어져 있습니다. 이것은 병원에서 온 소식일 수도 있고, 살림 걱정일 수도 있고, 자식의 일일 수도 있습니다.",
+          "en": "There are mornings when something has broken out during the night. When we went to bed everything was as usual and nothing was wrong, but when we open our eyes, something has happened that we can do nothing about in our own strength. It may be news from the hospital, it may be worry about making ends meet, or it may be something concerning our children."
+        },
+        {
+          "ko": "오늘 본문의 아침이 바로 그런 아침이었습니다. 아람 왕이 이스라엘을 치려고 군대를 움직일 때마다, 하나님의 사람 엘리사가 그 길목을 이스라엘 왕에게 미리 알려 피해를 막아 주었습니다. 그런 일이 한두 번이 아니었습니다. 어느 정도냐 하면 아람 왕이 자기 신하들 가운데 이스라엘과 내통하는 자가 있다고 여길 정도였습니다. 그렇게 생각할 수밖에 없었습니다. 자기들의 작전이 어떻게 이렇게 속속들이 이스라엘에 새어 나가는지 도무지 이해할 수 없었기 때문입니다. 그때 한 신하가 말했습니다. 왕이여, 우리 중에 내통하는 자가 있는 것이 아니라 이스라엘에 있는 선지자 엘리사가 왕이 침실에서 하신 말씀까지도 이스라엘 왕에게 고하나이다. 그러자 아람 왕은 이제는 엘리사 한 사람을 잡으려고 말과 병거와 많은 군사를 보냈습니다. 아람 왕의 군대는 야심한 밤에 와서 엘리사가 있는 도단 성을 겹겹이 에워쌌습니다. 성경은 그 아침을 이렇게 말씀하십니다.",
+          "en": "The morning in today's passage was just such a morning. Every time the king of Syria moved his army to strike Israel, Elisha, the man of God, told the king of Israel beforehand where they would come, and so prevented the harm. This happened not once or twice. It went so far that the king of Syria supposed there was someone among his own servants who was in league with Israel. He could not think otherwise, for he simply could not understand how their plans were leaking out to Israel in such detail. Then one of his servants said: O king, it is not that one of us is in league with them; Elisha, the prophet who is in Israel, tells the king of Israel even the words you speak in your bedchamber. So the king of Syria now sent horses and chariots and a great host to seize this one man, Elisha. The army of the king of Syria came in the dead of night and surrounded the city of Dothan, where Elisha was, in rank upon rank. The Bible describes that morning like this:"
+        },
+        {
+          "ko": "\"하나님의 사람의 수종드는 자가 일찌기 일어나서 나가보니 군사와 말과 병거가 성을 에워쌌는지라 그 사환이 엘리사에게 고하되 아아, 내 주여 우리가 어찌하리이까\" (열왕기하 6:15)",
+          "en": "\"And when the servant of the man of God was risen early, and gone forth, behold, an host compassed the city both with horses and chariots. And his servant said unto him, Alas, my master! how shall we do?\" (2 Kings 6:15)"
+        },
+        {
+          "ko": "엘리사의 사환이 아침 일찍 일어나 밖에 나가 보았습니다. 그리고 군사와 말과 병거가 성을 에워싸고 있는 충격적인 모습을 발견했습니다. 헛것을 본 것이면 좋으련만, 사환이 잘못 본 것이 아닙니다. 원수의 거대한 군대가 정말 거기 있었기 때문입니다. 사환은 엘리사에게 돌아가 고합니다. 아아, 내 주여 우리가 어찌하리이까.",
+          "en": "Elisha's servant rose early in the morning and went out. And he found the shocking sight of soldiers and horses and chariots surrounding the city. If only he had been seeing things; but the servant had not seen wrongly, for the enemy's vast army really was there. The servant goes back to Elisha and says: Alas, my master! how shall we do?"
+        },
+        {
+          "ko": "사랑하는 형제 자매 여러분, 사방이 에워싸인 아침에 사람이 할 수 있는 말은 이 말뿐입니다-‘우리가 어찌하리이까.’",
+          "en": "Dear brothers and sisters, on a morning when we are surrounded on every side, this is the only thing a person can say: ‘How shall we do?’"
+        },
+        {
+          "ko": "우리는 사환처럼 눈앞의 군사를 세고, 말을 세고, 병거를 세는 사람들입니다. 우리도 셉니다. 통장에 남은 잔고를 따져 보고, 검사지에 적힌 숫자를 들여다보고, 내 편이 되어 줄 사람을 꼽아 봅니다. 사환의 눈에 저쪽은 어마어마한 큰 군대였고 이쪽은 고작 나이 든 엘리사와 자기 둘뿐이었습니다. 아무리 헤아려 보아도 헤어날 길이 보이지 않는 막막한 상황이었습니다. 그래서 나오는 말이 우리가 어찌하리이까입니다. 기가 눌리고 숨이 막히며 너무나 두렵기에 떨게 되는 상황입니다. 현실에서 우리를 에워싼 위험은 많고 우리는 너무나 연약합니다. 그래서 쉽게 겁을 내고 쉽게 낙심할 수밖에 없는 것이 우리입니다.",
+          "en": "Like the servant, we are people who count the soldiers before our eyes, count the horses, and count the chariots. We count too. We reckon up the balance left in the bank account, peer at the numbers written on the test results, and count on our fingers the people who would take our side. In the servant's eyes, on that side was an enormous army, and on this side were only the aged Elisha and himself, just the two of them. It was a hopeless situation in which, however he reckoned it, no way out could be seen. That is why the words that come out are, How shall we do? It is a situation in which one's spirit is crushed, one's breath is choked, and one trembles because one is so afraid. In reality the dangers that surround us are many, and we are so very weak. That is why we cannot help but be easily frightened and easily discouraged."
+        },
+        {
+          "ko": "2. 두려워하지 말라 우리와 함께한 자가 저와 함께한 자보다 많으니라 — 16절",
+          "en": "2. Fear Not: For They That Be with Us Are More Than They That Be with Them — Verse 16",
+          "section": true
+        },
+        {
+          "ko": "그러나, 이에 엘리사가 대답했습니다.",
+          "en": "But to this Elisha answered."
+        },
+        {
+          "ko": "\"대답하되 두려워하지 말라 우리와 함께한 자가 저와 함께한 자보다 많으니라 하고\" (열왕기하 6:16)",
+          "en": "\"And he answered, Fear not: for they that be with us are more than they that be with them.\" (2 Kings 6:16)"
+        },
+        {
+          "ko": "두려워하지 말라 우리와 함께한 자가 저와 함께한 자보다 많으니라. 사환의 눈에는 자기들 편이 보이지 않는데, 엘리사는 우리와 함께한 자가 더 많다고 말합니다. 우리와 함께한 자가 누구인지를 성경은 이렇게 말씀하십니다.",
+          "en": "Fear not: for they that be with us are more than they that be with them. The servant's eyes see no one on their side, yet Elisha says that they that be with us are more. Who they are that are with us, the Bible tells us in these words:"
+        },
+        {
+          "ko": "\"저가 너를 위하여 그 사자들을 명하사 네 모든 길에 너를 지키게 하심이라\" (시편 91:11)",
+          "en": "\"For he shall give his angels charge over thee, to keep thee in all thy ways.\" (Psalm 91:11)"
+        },
+        {
+          "ko": "“저가 너를 위하여 그 사자들을 명하사” 이 말씀에서 ‘저’는 하나님을 가리키고, ‘사자들’은 천사들을 말합니다. 곧 하나님이 자기 백성을 지키시는데, 천사들에게 명령하여 지키게 하신다는 뜻입니다.",
+          "en": "“For he shall give his angels charge over thee.” In this verse ‘he’ refers to God, and ‘his angels’ are the angels. That is, it means that God keeps His people, and that He does so by commanding the angels to keep them."
+        },
+        {
+          "ko": "사랑하는 형제 자매 여러분, 이 말씀에서 눈여겨볼 말이 있습니다. 너를 위하여입니다. 하나님이 천사들에게 명하시는 것은 너를 위해서입니다. 그렇습니다, 하나님이 우리를 위하여 천사를 보내시고 우리를 지키시는 것입니다. 저가 너를 위하여. 이 한마디에 우리를 향하신 하나님의 따뜻한 사랑이 담겨 있음을 깨달아야 합니다.",
+          "en": "Dear brothers and sisters, there are words to notice in this verse: for thee. It is for thee that God gives His angels their charge. Yes, it is for us that God sends the angels and keeps us. He, for thee. We must realize that in these few words is contained God's tender love toward us."
+        },
+        {
+          "ko": "말씀을 다시 보십시오. 명하시는 분이 만군의 주, 하나님이시고, 천사들이 그 명을 받아 하나님이 사랑하시는 자들을 지킵니다. 이들을 지키기로 결단하시고 명령하신 분이 하나님이신 것입니다. 하나님이 지키기로 하신 사람을 하나님이 자기 천사들에게 지키도록 하신 것입니다. 천사는 제 뜻대로 오고 가는 존재가 아닙니다. 마치 군대는 명령으로 움직이듯이 천사들은 하나님의 명령대로 우리의 안전을 살피고, 우리를 막아 주고, 우리가 가는 길마다 하나님께서 우리를 지키십니다. 그렇게 하나님이 자녀를 지키시는 것입니다.",
+          "en": "Look at the verse again. The One who commands is God, the Lord of hosts, and the angels receive that command and keep those whom God loves. It is God who resolved to keep them and gave the command. Those whom God has determined to keep, God has had His own angels keep. Angels are not beings who come and go as they please. Just as an army moves by command, the angels, according to God's command, watch over our safety and shield us, and in every way we go God keeps us. That is how God keeps His children."
+        },
+        {
+          "ko": "시편은 이어서 이렇게 말씀합니다.",
+          "en": "The psalm goes on to say:"
+        },
+        {
+          "ko": "\"저희가 그 손으로 너를 붙들어 발이 돌에 부딪히지 않게 하리로다\" (시편 91:12)",
+          "en": "\"They shall bear thee up in their hands, lest thou dash thy foot against a stone.\" (Psalm 91:12)"
+        },
+        {
+          "ko": "만군의 여호와의 하늘에 가득한 천군의 군대가 하나님께 받은 명령이 한 사람의 걸음을 지키는 것입니다. 우리가 병원에 가는 길도, 밤에 혼자 걷는 걸음도 하나님의 그 명령 안에 있는 것입니다. 그 발걸음을 하나님이 천사를 시켜 지키시는 것입니다.",
+          "en": "The command that the heavenly host of the LORD of hosts, which fills the heavens, has received from God is to keep one person's steps. Our way to the hospital, and our steps when we walk alone at night, are within that command of God. God has His angels keep those steps."
+        },
+        {
+          "ko": "히브리서도 같은 것을 말씀합니다.",
+          "en": "Hebrews says the same thing:"
+        },
+        {
+          "ko": "\"모든 천사들은 부리는 영으로서 구원 얻을 후사들을 위하여 섬기라고 보내심이 아니뇨\" (히브리서 1:14)",
+          "en": "\"Are they not all ministering spirits, sent forth to minister for them who shall be heirs of salvation?\" (Hebrews 1:14)"
+        },
+        {
+          "ko": "천사는 하나님이 부리시는 영입니다. 부리시는 분은 하나님이십니다. 천사는 보내심을 받습니다. 보내시는 분도 지키시는 분도 하나님이십니다. 그리고 하나님은 우리를 사랑하심으로 이 모든 일을 행하시는 것입니다.",
+          "en": "Angels are ministering spirits whom God employs. The One who employs them is God. Angels are sent. The One who sends and the One who keeps are both God. And God does all these things because He loves us."
+        },
+        {
+          "ko": "그렇습니다. 엘리사가 말한 우리와 함께한 자는 살아 계신 하나님과, 하나님이 명하여 보내시는 하늘의 군대입니다. 우리가 믿는 하나님은 살아 계시고 역사하시는 하나님이십니다. 하나님은 실제로 계시고, 실제로 행하시며 이 모든 것을 진리이신 성경 말씀이 증거하시는 것입니다.",
+          "en": "Yes. They that be with us, of whom Elisha spoke, are the living God and the host of heaven whom God commands and sends. The God we believe in is the God who lives and works. God truly is, and truly acts, and the word of Scripture, which is truth, bears witness to all of this."
+        },
+        {
+          "ko": "사랑하는 형제 자매 여러분, 그렇다면 하나님은 왜 천사를 우리에게 보내시는 것입니까? 하나님께 천사가 필요해서가 아닙니다. 이것은 눈에 보이는 원수의 세상 군대 앞에서 겁내는 우리의 연약함을 도우시려는 것이기 때문입니다.",
+          "en": "Dear brothers and sisters, why then does God send angels to us? It is not because God needs angels. It is because He means to help our weakness, we who are afraid before the visible, worldly army of the enemy."
+        },
+        {
+          "ko": "하나님은 도구가 필요 없으신 분입니다. 말씀으로 하늘과 땅을 지으신 하나님은 아람 군대를 물리치시는 데 누구의 손도 빌리실 필요가 없습니다. 하나님이 지키신다고 하셨으면 우리에게는 하나님의 그 약속 하나로 넉넉해야 합니다. 그러나 과연 그렇습니까?",
+          "en": "God is One who needs no instruments. The God who made heaven and earth by His word has no need to borrow anyone's hand to drive off the Syrian army. If God has said that He keeps us, that one promise of God ought to be enough for us. But is it really so?"
+        },
+        {
+          "ko": "지금 엘리사의 사환은 군대의 수를 세며 벌벌 떨고 있었습니다. 그러나 하나님은 그런 사환을 나무라고 내버려 두지 않으셨습니다. 오히려 하나님의 사람의 입으로, 두려움에 떨고 있는 사환에게 ‘수에는 수로’ 말씀해 주셨습니다.",
+          "en": "At that moment Elisha's servant was counting the size of the army and shaking with fear. Yet God did not rebuke such a servant and leave him to himself. Rather, by the mouth of the man of God, He spoke to the servant trembling in fear ‘in numbers, for numbers.’"
+        },
+        {
+          "ko": "‘두려워하지 말라 우리와 함께한 자가 저와 함께한 자보다 많으니라.’",
+          "en": "‘Fear not: for they that be with us are more than they that be with them.’"
+        },
+        {
+          "ko": "엘리사의 이 말은 겁먹은 사환을 달래려고 지어낸 말이 아니었습니다. 이것은 있는 그대로의 사실을 말한 것입니다. 우리의 눈으로 보이는 현실보다 하나님의 말씀이 크시며 견고하시며 온전하시고 만물이 오직 이 말씀에 붙어 존재하는 것입니다.",
+          "en": "These words of Elisha were not something made up to soothe a frightened servant. He was stating the fact just as it is. The word of God is greater, firmer, and more perfect than the reality our eyes see, and all things exist only as they hold to this word."
+        },
+        {
+          "ko": "하나님이 천사들을 보내시는 것은 하나님의 사랑이 넘쳐서입니다. 그리고 그런 사랑의 하나님은 우리가 얼마나 쉽게 겁내는지 너무나 잘 아시는 전지의 하나님이시기도 하십니다. 그래서 우리를 지켜 주시는 데서 그치지 않으시고, 우리가 언제나 든든히 여길 수 있도록 하늘의 군대를 보내 주시고, 이들을 보내셨다고 하나님의 사람의 입을 통해 알려 주기까지 하시는 것입니다. 성경이 천사에 대해 가장 힘주어 가르치는 것이 이것입니다. 천사는 하나님의 은혜를 우리에게 날라다 주는 하나님의 일꾼이고, 이 사실은 우리를 위로하고 우리의 믿음을 굳게 하기 위한 것입니다. 세상을 겁내는 자녀를 꾸짖지 않으시고 오히려 그 눈높이까지 내려와 직접 말씀해 주시는 분이 바로 살아 계신 우리의 하나님이신 것입니다.",
+          "en": "God sends the angels because His love overflows. And this God of love is also the all-knowing God, who knows only too well how easily we are frightened. So He does not stop at keeping us; that we may always feel secure, He sends the host of heaven, and He even lets us know, through the mouth of the man of God, that He has sent them. This is what the Bible teaches most emphatically about angels. Angels are God's servants who carry God's grace to us, and this fact is meant to comfort us and to strengthen our faith. The One who does not scold His children for fearing the world, but rather comes down to their eye level and speaks to them Himself, is our living God."
+        },
+        {
+          "ko": "3. 여호와여 원컨대 저의 눈을 열어서 보게 하옵소서 — 17절",
+          "en": "3. LORD, I Pray Thee, Open His Eyes, That He May See — Verse 17",
+          "section": true
+        },
+        {
+          "ko": "사랑하는 형제 자매 여러분, 하지만 천사도 보이지 않지 않습니까? 우리 눈에 보이지 않습니다. 사환의 눈에도 보이지 않았습니다.",
+          "en": "Dear brothers and sisters, but the angels cannot be seen either, can they? They are not visible to our eyes. They were not visible to the servant's eyes either."
+        },
+        {
+          "ko": "엘리사의 말을 듣고도 사환의 눈에 보이는 것은 여전히 아람 군대뿐이었습니다. 성을 에워싼 군대는 한 발짝도 물러가지 않았습니다. 그때 엘리사가 기도합니다. 엘리사가 기도하며 부른 이름은 여호와였습니다. 그러나 엘리사는 저 군대를 없애 달라고 기도하지 않았습니다. 대신 엘리사는 여호와 하나님께 저 사환의 눈을 열어 달라고 기도한 것입니다.",
+          "en": "Even after hearing Elisha's words, all that the servant's eyes could see was still the Syrian army. The army surrounding the city did not fall back a single step. Then Elisha prays. The name Elisha called on as he prayed was the LORD. Yet Elisha did not pray that the army be taken away. Instead Elisha prayed to the LORD God to open that servant's eyes."
+        },
+        {
+          "ko": "성경은 말씀하십니다.",
+          "en": "The Bible says:"
+        },
+        {
+          "ko": "\"기도하여 가로되 여호와여 원컨대 저의 눈을 열어서 보게 하옵소서 하니 여호와께서 그 사환의 눈을 여시매 저가 보니 불말과 불병거가 산에 가득하여 엘리사를 둘렀더라\" (열왕기하 6:17)",
+          "en": "\"And Elisha prayed, and said, LORD, I pray thee, open his eyes, that he may see. And the LORD opened the eyes of the young man; and he saw: and, behold, the mountain was full of horses and chariots of fire round about Elisha.\" (2 Kings 6:17)"
+        },
+        {
+          "ko": "여호와께서 사환의 눈을 여셨습니다. 사환이 보았습니다. 불말과 불병거가 산에 온통 가득했습니다. 하늘의 군대가 엘리사를 빽빽이 두르고 있었습니다. 엘리사의 말 그대로였습니다. 놀랍게도 우리와 함께한 자가 훨씬 더 많았습니다. 아람 왕이 보낸 세상의 군대보다 만군의 주 여호와께서 보내신 군대가 비교할 수 없을 만큼 더 많았던 것입니다.",
+          "en": "The LORD opened the servant's eyes. The servant saw. The mountain was completely full of horses and chariots of fire. The host of heaven stood thick around Elisha. It was exactly as Elisha had said. Astonishingly, they that were with us were far more. The army sent by the LORD, the Lord of hosts, was incomparably greater than the worldly army sent by the king of Syria."
+        },
+        {
+          "ko": "성경은 하나님이 자기 천사들을 바람으로, 자기 사역자들을 불꽃으로 삼으신다고 말씀하십니다. 사환이 본 불말과 불병거가 바로 하나님이 보내신 하늘의 군대입니다. 그 군대는 엘리사와 사환 두 사람을 두고 불말과 불병거가 산에 온통 가득했습니다. 하나님은 자기 백성 한 사람을 지키시는 일에 하늘의 군대를 전혀 아끼지 않으시는 하나님이시기 때문입니다.",
+          "en": "The Bible says that God makes His angels winds, and His ministers a flame of fire. The horses and chariots of fire that the servant saw are that very host of heaven sent by God. For the sake of just two men, Elisha and his servant, that host filled the whole mountain with horses and chariots of fire. For God is a God who does not spare the host of heaven at all in keeping even one of His people."
+        },
+        {
+          "ko": "사랑하는 형제 자매 여러분, 오늘 말씀의 핵심이 여기 있습니다. 여호와께서 사환의 눈을 여셨을 때, 그때 불말과 불병거가 달려온 것이 아닙니다. 이미 온 산에 가득하고도 빽빽했던 것입니다. 아람 군대가 밤에 와서 성을 에워쌀 때에도, 사환이 아침에 나가 보고 떨 때에도, 우리가 어찌하리이까 하고 엘리사에게 고할 때에도, 하늘의 군대는 이미 거기 있었다는 것입니다. 그저 사환의 눈에 보이지만 않았을 뿐입니다. 그러나 그에게 보이지 않던 그때에도 하나님의 천사들의 군단은 이미 산에 가득했으며 불길 같은 숨결을 내뿜으며 결정적인 순간을 준비하고 있던 것입니다. 달라진 것은 사환의 눈입니다. 하나님이 실제로 행하고 계신 일이 먼저 있었고, 사환의 마음이 달라진 것은 하나님의 역사하심을 그 눈으로 본 이후인 것입니다. 우리의 마음에 빛을 비추시는 성령의 조명하심이 이와 같습니다. 조명은 빛이 켜지는 사건이 아니라 우리의 눈이 열리고 하나님의 영광이 우리에게 쏟아져 들어오는 사건인 것입니다.",
+          "en": "Dear brothers and sisters, here is the heart of today's message. When the LORD opened the servant's eyes, it was not then that the horses and chariots of fire came rushing in. They had already filled the whole mountain, thick upon it. The host of heaven was already there when the Syrian army came by night and surrounded the city, when the servant went out in the morning and saw and trembled, and when he said to Elisha, How shall we do? It simply was not visible to the servant's eyes. Yet even then, when he could not see them, the legions of God's angels already filled the mountain, breathing out breath like flame and making ready for the decisive moment. What changed was the servant's eyes. What God was actually doing came first, and the servant's heart changed only after he saw God's working with his own eyes. The illumination of the Holy Spirit, who shines light into our hearts, is like this. Illumination is not an event in which a light is switched on; it is an event in which our eyes are opened and the glory of God pours into us."
+        },
+        {
+          "ko": "사환이 아침에 본 세상의 군대도 사실이고, 눈이 열려서 본 천군천사도 사실이라고 생각할 수 있습니다. 아람 군대도 거기 있었고 하늘의 군대도 거기 있었기 때문입니다. 그러나 진짜 그렇습니까? 언젠가는 먼지처럼 사라질 세상의 군대와 영원하신 하나님의 영광을 드러내는 천군천사 둘 중에 어느 것이 더 진짜인 것입니까? 그러나 사환은 눈에 보이는 한쪽만 보고 떨었습니다. 그에게는 하나님의 영광의 위대하심이 아직 보이지 않았기 때문입니다.",
+          "en": "We may think that the worldly army the servant saw in the morning was real, and that the heavenly host he saw when his eyes were opened was real as well, since the Syrian army was there and the host of heaven was there too. But is that truly so? Of the two, the worldly army that will one day vanish like dust and the heavenly host that displays the glory of the eternal God, which is more real? Yet the servant saw only the one side that was visible to the eye, and trembled, because the greatness of God's glory was not yet visible to him."
+        },
+        {
+          "ko": "우리 눈에도 천사는 보이지 않습니다. 우리 눈에 보이는 것은 오직 우리를 에워싼 세상의 일들입니다. 그러나 보이지 않아도 하나님의 천사들의 군단이 우리를 돕고 있습니다. 그것이 하나님의 말씀이 증거하시는 진리의 현실입니다. 하나님의 도우심이 우리가 그것을 알지 못하는 시간에도 우리를 돕고 있습니다. 우리가 잠든 밤에도, 병상에 누운 낮에도, 아무 일도 일어나지 않는 것 같은 평범한 날에도 우리를 돕고 계시는 것입니다.",
+          "en": "To our eyes too the angels are not visible. All that our eyes see are the things of the world that surround us. Yet though unseen, the legions of God's angels are helping us. That is the true reality to which the word of God bears witness. God's help is helping us even in the hours when we are unaware of it. In the night while we sleep, in the day when we lie on a sickbed, and on ordinary days when nothing seems to be happening, He is helping us."
+        },
+        {
+          "ko": "성경은 말씀하십니다.",
+          "en": "The Bible says:"
+        },
+        {
+          "ko": "\"우리가 세상의 영을 받지 아니하고 오직 하나님께로 온 영을 받았으니 이는 우리로 하여금 하나님께서 우리에게 은혜로 주신 것들을 알게 하려 하심이라\" (고린도전서 2:12)",
+          "en": "\"Now we have received, not the spirit of the world, but the spirit which is of God; that we might know the things that are freely given to us of God.\" (1 Corinthians 2:12)"
+        },
+        {
+          "ko": "하나님께서 우리에게 은혜로 주신 것들을 알게 하시는 분이 성령이십니다. 하늘의 군대를 보내 나를 도우시는 것도 하나님이 은혜로 주신 것입니다. 성령께서 우리 눈을 여시면, 이 말씀이 옛날 엘리사의 이야기로 그치지 않고 오늘 나에게 하시는 하나님의 말씀으로 들리고 하나님의 영광의 빛이 내 안으로 쏟아져 들어오는 것입니다. 형편은 그대로인데 두려움이 물러가고 담대함이 내 속에서 일어서며 하나님의 생명이 넘쳐 세상의 무게를 감당하고도 남게 되며 진리를 증거하게 되는 것입니다. 성령께서 내 눈을 여시고, 마음을 밝히시며, 하나님이 말씀하신다는 확신을 내 안에 새기십니다. 하나님이 먼저 행하십니다. 성령께서 하나님의 강력을 알아보게 하십니다. 나는 하나님을 신뢰하고, 그 신뢰에서 소망과 순종이 나옵니다. 하나님은 말씀과 성령으로 우리 눈을 여시고 천사를 보내어 도우시는 하나님을 믿게 하시는 것입니다. 그래서 우리는 때로는 보며 또 보지 못하고도 말씀을 진리로 믿는 것입니다.",
+          "en": "The One who makes us know the things that are freely given to us of God is the Holy Spirit. That He sends the host of heaven to help me is also something God has freely given. When the Holy Spirit opens our eyes, this word does not remain a story about Elisha long ago; it is heard as the word God speaks to me today, and the light of God's glory pours into me. My circumstances are the same, yet fear retreats and boldness rises up within me, and the life of God overflows so that I can bear the weight of the world and more, and bear witness to the truth. The Holy Spirit opens my eyes, enlightens my heart, and engraves within me the assurance that God is speaking. God acts first. The Holy Spirit enables me to recognize the mighty power of God. I trust God, and from that trust come hope and obedience. By the word and the Spirit, God opens our eyes and makes us believe in the God who sends angels to help us. So it is that, sometimes seeing and sometimes not seeing, we believe the word as truth."
+        },
+        {
+          "ko": "성경은 말씀하십니다.",
+          "en": "The Bible says:"
+        },
+        {
+          "ko": "\"믿음은 바라는 것들의 실상이요 보지 못하는 것들의 증거니\" (히브리서 11:1)",
+          "en": "\"Now faith is the substance of things hoped for, the evidence of things not seen.\" (Hebrews 11:1)"
+        },
+        {
+          "ko": "4. 우리를 구원하시려고 육신으로 오신 예수님 — 요한복음 1:14",
+          "en": "4. Jesus, Who Came in the Flesh to Save Us — John 1:14",
+          "section": true
+        },
+        {
+          "ko": "사랑하는 형제 자매 여러분, 그렇다면 우리는 천사의 도움을 어떻게 확신할 수 있습니까? 우리는 이 모든 것을 예수 그리스도를 통하여 확신합니다. 천사가 눈에 보이지 않더라도 우리가 믿을 수 있고, 하나님의 사랑과 우리의 구원을 확신할 수 있도록, 주님이 육신으로 우리에게 오셔서 말씀하시고 고난을 받으시고 죽으시고 부활하셨습니다. 그러므로 우리가 주님을 믿으면 주님의 도우심이 사람을 통해서도, 상황을 통해서도, 천사를 통해서도, 또 기적을 통해서도 일어납니다. 그리고 하나님의 그 모든 도우심의 목적은 우리의 구원을 이루시는 것입니다.",
+          "en": "Dear brothers and sisters, how then can we be sure of the help of angels? We are sure of all these things through Jesus Christ. So that we may believe even though the angels are not visible to the eye, and may be sure of God's love and of our salvation, the Lord came to us in the flesh, and spoke, and suffered, and died, and rose again. Therefore, when we believe in the Lord, the Lord's help comes through people, through circumstances, through angels, and through miracles as well. And the purpose of all that help of God is to accomplish our salvation."
+        },
+        {
+          "ko": "예수님이 잡히시던 밤은 도단의 아침과 닮았습니다. 검과 몽치를 든 큰 무리가 예수님 한 분을 잡으러 왔습니다. 엘리사 한 사람을 잡으려고 군대가 왔던 것과 같습니다. 곁에 있던 한 사람이 검을 빼자 예수님이 말씀하셨습니다. 네 검을 도로 집에 꽂으라 하시고, 이어서 이렇게 말씀하셨습니다.",
+          "en": "The night Jesus was arrested resembles the morning at Dothan. A great multitude with swords and staves came to seize Jesus alone. It is like the army that came to seize the one man Elisha. When one of those who stood by drew his sword, Jesus spoke. He said, Put up again thy sword into his place, and then went on to say:"
+        },
+        {
+          "ko": "\"너는 내가 내 아버지께 구하여 지금 열 두 영 더되는 천사를 보내시게 할 수 없는 줄로 아느냐\" (마태복음 26:53)",
+          "en": "\"Thinkest thou that I cannot now pray to my Father, and he shall presently give me more than twelve legions of angels?\" (Matthew 26:53)"
+        },
+        {
+          "ko": "\"내가 만일 그렇게 하면 이런 일이 있으리라 한 성경이 어떻게 이루어지리요 하시더라\" (마태복음 26:54)",
+          "en": "\"But how then shall the scriptures be fulfilled, that thus it must be?\" (Matthew 26:54)"
+        },
+        {
+          "ko": "영은 로마 군대의 군단을 가리키는 말입니다. 한 군단이 수천 명입니다. 사환은 여호와께서 눈을 열어 주셔야 하늘의 군대를 보았습니다. 주님은 영안이 이미 열려 계신 육신으로 오셨으나 하나님이십니다. 그래서 주님을 잡으러 온 무리 앞에서 주님은 열두 영도 더 되는 천사를 말씀하신 것입니다. 도단의 산을 가득 채웠던 그보다도 더 거대하고 위대한 하나님의 군대를, 예수님은 그 밤에 아버지께 구하기만 하시면 얼마든지 부르실 수 있었습니다. 그런데 예수님은 이를 전혀 구하지 않으셨습니다. 오히려 주님이 하실 수 있다고 그렇게 하면 성경이 어떻게 이루어지겠느냐고 반문하셨습니다. 그 말씀은 예수님이 우리 모두의 죄를 지고 죽으셔야 한다는 성경의 예언을 이루셔야 한다는 말씀입니다. 엘리사는 하늘의 군대에 둘러싸여 건짐을 받았습니다. 예수님은 그 군대를 부르지 않으시고 오히려 십자가로 가신 것입니다. 이는 오로지 우리를 구원하시려는 것이었습니다. 예수님이 그 밤에 군대를 부르시고 로마군을 물리치셨다면 우리는 우리 죄 가운데 그대로 있었을 것입니다. 죄로부터 구원받지 못하고 죄의 노예로 살다 영원히 죽었을 것입니다. 그러므로 예수님이 천군을 부르지 않으셨기 때문에 우리가 구원받고 산 것입니다. 예수님은 우리 죄를 지고 우리 대신 죽으셨고, 하나님은 그 예수님을 죽은 자 가운데서 살리셨습니다. 그러므로 우리의 구원은 나 대신 죽으시고 부활하신 예수님 안에 있는 것입니다.",
+          "en": "A ‘legion’ is the word for a division of the Roman army. One legion numbered several thousand men. The servant saw the host of heaven only when the LORD opened his eyes. The Lord came in the flesh, yet He is God, whose spiritual eyes were already open. That is why, before the multitude that came to seize Him, the Lord spoke of more than twelve legions of angels. That night Jesus could have called, as many as He pleased, an army of God still more vast and mighty than the one that had filled the mountain at Dothan, if He had only asked the Father. Yet Jesus did not ask for this at all. Rather, He asked in return how the Scriptures would be fulfilled if He did so simply because He could. Those words mean that Jesus had to fulfill the prophecy of Scripture that He must bear the sins of us all and die. Elisha was surrounded by the host of heaven and was delivered. Jesus did not call that host; instead He went to the cross. This was solely in order to save us. If Jesus had called the host that night and driven off the Roman soldiers, we would have remained in our sins just as we were. Unsaved from sin, we would have lived as slaves of sin and died forever. Therefore it is because Jesus did not call the heavenly host that we have been saved and live. Jesus bore our sins and died in our place, and God raised that Jesus from the dead. Therefore our salvation is in Jesus, who died in my place and rose again."
+        },
+        {
+          "ko": "사랑하는 형제 자매 여러분, 우리는 주님과 같지 않습니다. 우리는 영안이 어두워 사환처럼 천사를 눈으로 본 사람이 많지 않습니다. 그럼에도 주님은 우리를 도우십니다. 그리고 우리의 영안이 어두워 보이지 않는 것을 믿지 못하는 우리가 믿을 수 있도록, 주님이 육신이 되시어 우리에게 오셨습니다.",
+          "en": "Dear brothers and sisters, we are not like the Lord. Our spiritual eyes are dim, and not many of us have seen angels with our eyes as the servant did. Even so, the Lord helps us. And so that we, whose spiritual eyes are dim and who cannot believe what is unseen, might believe, the Lord became flesh and came to us."
+        },
+        {
+          "ko": "성경은 말씀하십니다.",
+          "en": "The Bible says:"
+        },
+        {
+          "ko": "\"말씀이 육신이 되어 우리 가운데 거하시매 우리가 그 영광을 보니 아버지의 독생자의 영광이요 은혜와 진리가 충만하더라\" (요한복음 1:14)",
+          "en": "\"And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.\" (John 1:14)"
+        },
+        {
+          "ko": "하늘의 군대를 볼 눈이 어두운 우리에게, 하나님의 거룩하신 독생자 아들이 우리 눈에 보이고 손에 잡히는 사람으로 오신 것입니다. 하나님이 우리 귀에 들리는 말로 말씀하시고 우리와 같이 걸으시고 먹으시고 기뻐하시고 슬퍼하셨습니다. 그리고 살아 계신 하나님이 사람들이 보는 앞에서 사람들에게 고난을 받으시고 십자가에서 죽으셨습니다. 그러나 사흘 만에 무덤에서 부활하셔서 제자들에게 부활하신 자기를 보이셨습니다. 그리고 그 일을 보고 들은 사람들이 성령의 감화 감동으로 목숨을 다해 이 하나님의 역사를 성경에 기록하여 우리에게 전한 것입니다. 그래서 영안이 어두운 우리도 예수님을 말씀으로 말씀을 통해 살아 계신 말씀의 역사로 믿을 수 있는 것입니다.",
+          "en": "To us, whose eyes are too dim to see the host of heaven, the holy, only begotten Son of God came as a man whom our eyes can see and our hands can touch. God spoke in words our ears can hear, and walked as we do, and ate, and rejoiced, and grieved. And the living God, before the eyes of men, suffered at the hands of men and died on the cross. But on the third day He rose from the tomb and showed Himself, risen, to His disciples. And those who saw and heard these things, moved and inspired by the Holy Spirit, recorded this work of God in the Scriptures with all their lives and handed it on to us. That is why even we, whose spiritual eyes are dim, can believe in Jesus by the word, through the word, by the working of the living Word."
+        },
+        {
+          "ko": "주님을 믿는 사람에게 주님의 도우심은 여러 길로 옵니다. 사환에게는 엘리사라는 한 사람을 통해서 왔습니다. 아브라함의 종에게는 가는 길의 상황을 통해서 왔습니다. 엘리야에게는 천사를 통해서 왔습니다. 도단 성에서는 기적으로 왔습니다. 주님은 오늘도 그렇게 도우십니다. 곁에 있는 한 사람을 보내어 도우십니다. 상황을 통해서 도우십니다. 우리 눈에 보이지 않는 천사를 보내어 도우십니다. 또 기적으로도 도우십니다. 그리고 지나온 길을 돌아보면 고백하게 됩니다. 나를 여기까지 붙드신 분이 하나님이셨습니다. 내가 모든 것을 붙잡고 있었다고 생각했던 때에도 하나님이 나를 붙들고 계셨습니다. 그때 그 사람을 보내신 분도, 그때 그 상황을 지나가게 하신 분도, 보이지 않는 천사로 나를 지키신 분도 하나님이셨습니다.",
+          "en": "To those who believe in the Lord, the Lord's help comes by many ways. To the servant it came through one person, Elisha. To Abraham's servant it came through the circumstances along his way. To Elijah it came through an angel. At the city of Dothan it came by a miracle. The Lord helps in the same ways today. He helps by sending one person to our side. He helps through circumstances. He helps by sending angels unseen by our eyes. And He helps by miracles as well. And when we look back over the road we have traveled, we come to confess: the One who has held me up to this point was God. Even at the times when I thought I was holding everything together, God was holding me. The One who sent that person at that time, the One who brought me through that situation at that time, and the One who kept me by unseen angels was God."
+        },
+        {
+          "ko": "그러나 그 모든 도우심의 목적은 하나입니다. 우리의 구원을 이루시는 것입니다. 앞에서 읽은 히브리서의 말씀대로, 천사들은 구원 얻을 후사들을 위하여 섬기라고 보내심을 받습니다. 겟세마네에서 사자가 하늘로부터 나타나 예수님께 힘을 도왔을 때에, 그러나 그 천사는 주님의 잔을 옮기지 않았습니다. 예수님은 십자가의 고난과 죽음이라는 그 잔을 받으셨고, 주님의 십자가에서 이루신 대속의 죽음과 부활로 우리에게 구원의 길이 열린 것입니다.",
+          "en": "But the purpose of all that help is one. It is to accomplish our salvation. As the passage from Hebrews we read earlier says, the angels are sent forth to minister for them who shall be heirs of salvation. In Gethsemane, when an angel appeared from heaven and strengthened Jesus, that angel nevertheless did not take the Lord's cup away. Jesus received that cup, the suffering and death of the cross, and by the atoning death the Lord accomplished on the cross and by His resurrection, the way of salvation was opened to us."
+        },
+        {
+          "ko": "그리고 이 구원이 예수 그리스도를 믿는 우리의 것임을 우리 안에서 증거하시는 분이 계십니다.",
+          "en": "And there is One who bears witness within us that this salvation belongs to us who believe in Jesus Christ."
+        },
+        {
+          "ko": "성경은 말씀하십니다.",
+          "en": "The Bible says:"
+        },
+        {
+          "ko": "\"성령이 친히 우리 영으로 더불어 우리가 하나님의 자녀인 것을 증거하시나니\" (로마서 8:16)",
+          "en": "\"The Spirit itself beareth witness with our spirit, that we are the children of God:\" (Romans 8:16)"
+        },
+        {
+          "ko": "천사는 우리를 우리 밖에서 섬깁니다. 그러나 성령 하나님은 우리 안에 내주하여 계십니다. 그러므로 우리의 구원의 확신은 나를 위해 죽으신 예수님과 내 안에서 증거하시는 성령에게서 오는 것입니다. 우리는 예수님도 눈으로 뵙지 못했습니다. 그러나, 성령께서는 우리 안에서 빛 되시며 생명 되시는 예수 그리스도를 믿게 하시고 사랑하게 하십니다.",
+          "en": "Angels minister to us from outside us. But God the Holy Spirit dwells within us. Therefore our assurance of salvation comes from Jesus, who died for me, and from the Holy Spirit, who bears witness within me. We have not seen Jesus with our eyes either. Yet the Holy Spirit, within us, causes us to believe in and to love Jesus Christ, who is light and who is life."
+        },
+        {
+          "ko": "베드로는 그런 성도들에게 이렇게 썼습니다.",
+          "en": "To such saints Peter wrote:"
+        },
+        {
+          "ko": "\"예수를 너희가 보지 못하였으나 사랑하는도다 이제도 보지 못하나 믿고 말할 수 없는 영광스러운 즐거움으로 기뻐하니\" (베드로전서 1:8)",
+          "en": "\"Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory:\" (1 Peter 1:8)"
+        },
+        {
+          "ko": "\"믿음의 결국 곧 영혼의 구원을 받음이라\" (베드로전서 1:9)",
+          "en": "\"Receiving the end of your faith, even the salvation of your souls.\" (1 Peter 1:9)"
+        },
+        {
+          "ko": "맺음 · 보이지 않아도, 우리와 함께한 자가 더 많습니다",
+          "en": "Conclusion · Though Unseen, They That Be with Us Are More",
+          "section": true
+        },
+        {
+          "ko": "사랑하는 형제 자매 여러분, 오늘 예배를 마치고 돌아가도 우리를 에워싼 세상의 일들은 그대로 있을 수 있습니다. 사환의 눈이 열린 뒤에도 아람 군대는 그대로 성을 에워싸고 있었습니다. 달라진 것은 사환이 알게 되었다는 것입니다. 저 세상 군대보다 더 많고 위대한 하나님의 천군의 군대가 자기를 두르고 있음을 깨닫게 된 것입니다.",
+          "en": "Dear brothers and sisters, when we finish worship today and go home, the things of the world that surround us may still be just as they were. Even after the servant's eyes were opened, the Syrian army was still surrounding the city as before. What changed was that the servant came to know. He came to realize that God's heavenly host, more numerous and mightier than that worldly army, was all around him."
+        },
+        {
+          "ko": "오늘 우리의 영안이 어두워 우리를 둘러싼 하나님의 불말과 불병거가 보이지 않을 수 있습니다. 그러나 우리는 압니다. 눈으로 보아서가 아니라, 하나님이 말씀하셨고 성령께서 믿게 하시기 때문에 압니다. 보이지 않아도 하나님의 천사들의 군단이 우리를 둘러싸고 돕고 있습니다. 나를 지키시는 분은 나를 사랑하시는 하나님이시기 때문입니다. 하나님은 나 하나를 지키시는 일에 하늘의 군대를 아끼지 않으십니다. 독생자도 아끼지 않으신 하나님 아버지께서 아끼실 것이 없기 때문입니다. 우리는 육신으로 오셔서 나를 위해 죽으시고 부활하신 예수님이 계시기에 낙심하지 않습니다. 나의 구원은 오직 예수 그리스도 안에 있습니다. 주님은 사람을 통해서도, 상황을 통해서도, 천사를 통해서도, 기적을 통해서도 나를 도우시고, 그 모든 도우심으로 나의 구원을 이루십니다. 또한 내 안에는 내가 하나님의 자녀인 것을 증거하시는 성령이 계십니다. 그러므로 우리는 더 이상 혼자가 아닙니다.",
+          "en": "Today our spiritual eyes may be dim, so that we do not see God's horses and chariots of fire around us. But we know. We know, not because we have seen with our eyes, but because God has spoken and the Holy Spirit makes us believe. Though unseen, the legions of God's angels surround us and help us. For the One who keeps me is the God who loves me. God does not spare the host of heaven in keeping even me alone. For God the Father, who did not spare even His only begotten Son, has nothing that He would withhold. We do not lose heart, because we have Jesus, who came in the flesh, died for me, and rose again. My salvation is in Jesus Christ alone. The Lord helps me through people, through circumstances, through angels, and through miracles, and by all that help He accomplishes my salvation. And within me is the Holy Spirit, who bears witness that I am a child of God. Therefore we are no longer alone."
+        },
+        {
+          "ko": "사환에게는 산에 가득한 여호와의 천군 군대가 둘러 있었습니다. 우리에게는 그 군대를 보내시는 하나님이 성령으로 언제나 우리 안에 내주하고 계십니다.",
+          "en": "Around the servant stood the heavenly host of the LORD, filling the mountain. As for us, the God who sends that host dwells within us always by the Holy Spirit."
+        },
+        {
+          "ko": "성경은 말씀하십니다.",
+          "en": "The Bible says:"
+        },
+        {
+          "ko": "\"자녀들아 너희는 하나님께 속하였고 또 저희를 이기었나니 이는 너희 안에 계신 이가 세상에 있는 이보다 크심이라\" (요한일서 4:4)",
+          "en": "\"Ye are of God, little children, and have overcome them: because greater is he that is in you, than he that is in the world.\" (1 John 4:4)"
+        },
+        {
+          "ko": "보이지 않아도 하늘의 군대를 보내어 여러분을 지키시고 여러분의 구원을 이루시는 하나님께서, 말씀과 성령으로 여러분의 눈을 여시고, 에워싸인 아침마다 두려움 대신 믿음과 새 힘을 주시기를 예수 그리스도의 이름으로 축원 드립니다.",
+          "en": "May God, who, though unseen, sends the host of heaven to keep you and accomplishes your salvation, open your eyes by the word and the Spirit, and on every morning when you are surrounded give you faith and new strength in place of fear. I bless you in the name of Jesus Christ."
+        }
+      ]
     }
   ]
 };
