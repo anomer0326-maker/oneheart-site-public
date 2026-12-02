@@ -4,241 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>성경 읽기 · Bible Reading · 한마음침례교회</title>
-<meta name="description" content="한마음침례교회 성경 읽기 — 평일 260일에 구약·신약·시편·잠언을 함께 읽습니다. 개역한글과 영어 BSB를 나란히 보며, 각자 자기 속도로 진도를 기록할 수 있습니다.">
-<link rel="icon" type="image/png" href="favicon.png">
+<meta name="description" content="한마음침례교회 성경 읽기 — 평일 260일에 구약·신약·시편·잠언을 함께 읽습니다. 개역한글과 영어 BSB를 절마다 나란히 보며, 각자 자기 속도로 진도를 기록할 수 있습니다.">
+<link rel="icon" type="image/png" href="/favicon.png">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-S23G4J640B"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S23G4J640B');</script>
-
 <link rel="canonical" href="https://oneheartchurchcolumbus.org/bible.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="한마음침례교회 One Heart Baptist Church">
 <meta property="og:title" content="성경 읽기 · 한마음침례교회">
 <meta property="og:description" content="평일 260일 성경 읽기 · 개역한글과 영어 BSB 대역 · 각자 자기 속도로">
 <meta property="og:url" content="https://oneheartchurchcolumbus.org/bible.html">
-<meta property="og:image" content="https://oneheartchurchcolumbus.org/og-image-v2.jpg">
+<meta property="og:image" content="https://oneheartchurchcolumbus.org/bible/og-bible.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="성경 읽기 · 한마음침례교회">
-<meta name="twitter:description" content="평일 260일 성경 읽기 · 개역한글 · BSB">
-<meta name="twitter:image" content="https://oneheartchurchcolumbus.org/og-image-v2.jpg">
-
+<meta name="twitter:description" content="평일 260일 성경 읽기 · 개역한글과 영어 BSB 대역 · 각자 자기 속도로">
+<meta name="twitter:image" content="https://oneheartchurchcolumbus.org/bible/og-bible.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<style>
-/* VOICE: 교회 홈페이지 안의 조용한 한 페이지, 말씀을 읽는 책 지면
-   IDEA: 교회가 나눠 주는 성경 통독표 + 한영 대역 성경의 본문 지면
-   PICTURE: 읽을 날의 큰 가는 숫자(가는 선 긴 그림자)와 260칸 통독 체크표
-   COLOUR and TYPE: 사이트의 세이지·크림·차콜, 고운바탕(한글 본문·제목) + Pretendard(영어·안내)
-   LAYOUT: 사이트 메뉴 → 흰 머리띠 → 넓은 화면은 왼쪽 안내 칸 + 대역 두 단, 폰은 위아래 */
-:root{color-scheme:light;
---bg:#f4f2ed;--paper:#fff;--brown:#3a4744;
---soft:#5b645d;--ink:#46514c;--sage:#97b3ae;
---accent:#4a6a62;--deep:#38564f;--line:#e3ddd3;
---cream2:#ebe7df;--on:#fff;
---kf:"Gowun Batang",serif;--sf:"Pretendard",system-ui,sans-serif;--ks:18px}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:70px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 var(--sf);-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-x:clip}
-a{color:var(--accent);text-decoration:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
-button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-/* 사이트 메뉴 (교회 홈페이지와 같은 모양) */
-header.nav{background:rgba(255,255,255,.92);border-bottom:1px solid var(--line)}
-.nav-in{max-width:1180px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:12px;font-family:var(--kf);font-weight:700;font-size:1.3rem;line-height:1;color:var(--brown);letter-spacing:-.02em}
-.brand-mark{height:42px;width:auto;display:block}
-.brand small{display:block;font:700 .65rem var(--sf);color:var(--accent);letter-spacing:.12em;margin-top:5px}
-.nav-in nav a{color:var(--brown);font-weight:500;font-size:.95rem;margin-left:22px;white-space:nowrap}
-.nav-in nav a.on{color:var(--accent);box-shadow:inset 0 -2px var(--sage)}
-/* 머리띠 */
-.head{background:var(--paper);border-bottom:5px solid var(--sage);text-align:center;padding:40px 24px 0}
-.head h1{font:700 2.1rem/1.2 var(--kf);color:var(--brown);margin:0;letter-spacing:-.02em}
-.head .sub{color:var(--accent);font-size:.82rem;font-weight:700;letter-spacing:.15em;margin:6px 0 14px}
-.head .intro{max-width:34em;margin:0 auto;font-size:.95rem;line-height:1.7;color:var(--soft);text-wrap:balance}
-.head .sample{font-size:.8rem;color:var(--soft);margin:8px 0 0;opacity:.85}
-.tabs{display:flex;justify-content:center;gap:34px;margin-top:22px}
-.tabs a{color:var(--soft);font-weight:500;padding:10px 2px 12px;border-bottom:3px solid transparent;margin-bottom:-5px;min-height:44px}
-.tabs a.on{color:var(--brown);border-bottom-color:var(--accent)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-main.wrap{padding-top:34px;padding-bottom:70px}
-[data-view]{display:none}[data-view].show{display:block}
-/* 읽기 화면 */
-.rl{display:grid;grid-template-columns:250px minmax(0,1fr);gap:56px;align-items:start}
-.side{position:sticky;top:18px}
-.numrow{display:flex;align-items:flex-end;gap:10px;margin:-6px 0 6px}
-.numrow svg{display:block;overflow:visible;font:100 112px var(--sf)}
-.numrow .sa text{fill:var(--sage);stroke:var(--sage);stroke-width:1}
-.numrow .sb text{fill:var(--bg)}
-.numrow .sf{fill:var(--accent)}
-.numrow .u{font:700 1.15rem var(--kf);color:var(--brown);padding-bottom:16px}
-.facts{margin:0 0 16px;font-size:.85rem;line-height:1.5}
-.facts div{display:grid;grid-template-columns:5.6em 1fr;gap:8px;padding:3px 0}
-.facts dt{color:var(--soft)}.facts dd{margin:0;color:var(--brown);font-variant-numeric:tabular-nums}
-.parts{list-style:none;margin:0;padding:0;border-top:2px solid var(--sage)}
-.parts li{border-bottom:1px solid var(--line)}
-.parts button{display:grid;grid-template-columns:28px 3.2em 1fr;align-items:center;gap:8px;width:100%;text-align:left;padding:9px 0;min-height:44px}
-.parts .k{font:700 1rem var(--kf);color:var(--brown)}
-.parts .r{font-size:.86rem;color:var(--soft);font-variant-numeric:tabular-nums}
-.ck{width:20px;height:20px;border-radius:50%;border:1.5px solid var(--sage);display:grid;place-items:center;font-size:12px;line-height:1;color:transparent}
-.ck.y{background:var(--accent);border-color:var(--accent);color:var(--on);box-shadow:0 0 0 1.5px var(--paper),0 0 0 2px var(--accent)}
-.status{font-size:.9rem;line-height:1.65;color:var(--ink);margin:14px 0 0}
-.status .fix{display:block;color:var(--accent);font-weight:500;margin-top:6px;text-decoration:underline;text-underline-offset:3px}
-.church{font-size:.82rem;color:var(--soft);margin:10px 0 0;line-height:1.55}
-.church button{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
-.daynav{display:flex;justify-content:space-between;margin-top:16px;font-size:.88rem}
-.daynav button{color:var(--accent);min-height:44px;padding:0 2px}
-.daynav button:disabled{color:var(--line);cursor:default}
-.viewing{font-size:.82rem;background:var(--cream2);padding:8px 10px;margin-top:12px;line-height:1.5}
-.viewing button{color:var(--accent);text-decoration:underline}
-.bar{display:none}
-/* 본문 */
-.part{margin-bottom:56px}
-.ph{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-top:2px solid var(--sage);padding-top:12px;margin-bottom:6px}
-.ph .k{font:700 1.45rem var(--kf);color:var(--brown)}
-.ph .e{font-size:.85rem;color:var(--soft)}
-.ph .r{margin-left:auto;font-size:.9rem;color:var(--soft);font-variant-numeric:tabular-nums}
-.chh{display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);margin:30px 0 14px;padding-top:12px}
-.chh .cn{font:100 2.9rem/.9 var(--sf);color:var(--accent);font-variant-numeric:tabular-nums;min-width:1.2em}
-.chh b{display:block;font:700 1.05rem/1.3 var(--kf);color:var(--brown)}
-.chh i{font-style:normal;font-size:.82rem;color:var(--soft)}
-.v{display:grid;grid-template-columns:2.3em minmax(0,1fr) minmax(0,1fr);column-gap:30px;margin:0 0 .7em}
-.v .n{grid-column:1;grid-row:1;text-align:right;font-size:.78rem;font-weight:500;color:var(--accent);font-variant-numeric:tabular-nums;padding-top:.45em;line-height:1.4}
-.v p{margin:0}
-.v .ko{grid-column:2;grid-row:1;font:400 var(--ks)/1.85 var(--kf);color:var(--brown)}
-.v .en{grid-column:3;grid-row:1;font-size:calc(var(--ks)*.84);line-height:1.65;color:var(--soft);padding-top:.15em}
-.v .en.miss{font-style:italic;opacity:.75}
-.sc{font-size:.8em;letter-spacing:.05em}
-.v .ko.note{color:var(--soft);font-size:calc(var(--ks)*.86)}
-.pt{font-size:.82em;color:var(--soft)}
-.kn{font-size:.72em;color:var(--soft)}
-.hd{display:grid;grid-template-columns:2.3em minmax(0,1fr) minmax(0,1fr);column-gap:30px;margin:1.1em 0 .35em}
-.hd span{grid-column:3;font-size:.8rem;font-weight:500;color:var(--accent);line-height:1.4}
-#text[data-first=en] .v .en,#text[data-first=en] .hd span{grid-column:2}
-#text[data-first=en] .v .ko{grid-column:3}
-#text[data-lang=ko] .en,#text[data-lang=ko] .hd{display:none}
-#text[data-lang=en] .ko{display:none}
-#text[data-lang=ko] .v,#text[data-lang=en] .v,#text[data-lang=en] .hd{grid-template-columns:2.3em minmax(0,38em)}
-#text[data-lang=en] .v .en,#text[data-lang=en] .hd span,#text[data-lang=ko] .v .ko{grid-column:2}
-#text[data-lang=en] .v .en{font-size:var(--ks);color:var(--ink)}
-.cols{display:grid;grid-template-columns:2.3em minmax(0,1fr) minmax(0,1fr);column-gap:30px;align-items:center;margin:0 0 22px;padding-bottom:10px;border-bottom:1px solid var(--line);font-size:.82rem;color:var(--soft)}
-.cols .lk,.cols .le{grid-row:1}.cols .lk{grid-column:2}.cols .le{grid-column:3}
-.cols b{font-weight:700;color:var(--brown)}
-#text[data-first=en] .cols .lk{grid-column:3}#text[data-first=en] .cols .le{grid-column:2}
-#text[data-lang=ko] .cols,#text[data-lang=en] .cols{display:none}
-.swap{grid-column:1;grid-row:1;justify-self:end;width:40px;height:40px;border:1px solid var(--sage);border-radius:50%;color:var(--accent);font-size:1.05rem;line-height:1;display:grid;place-items:center}
-.swap:hover{background:var(--cream2)}
-.sidesw{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:.85rem;color:var(--accent);min-height:40px;text-decoration:underline;text-underline-offset:3px}
-.pdone{display:flex;align-items:center;gap:10px;margin:22px 0 0 calc(2.3em + 30px);padding:10px 0;min-height:44px;color:var(--accent);font-weight:500;font-size:.95rem}
-.endday{text-align:center;border-top:2px solid var(--sage);padding-top:30px}
-.btn{display:inline-block;padding:14px 34px;border-radius:30px;font-weight:700;font-size:1rem;background:var(--accent);color:var(--on);box-shadow:0 4px 14px rgba(74,106,98,.2)}
-.btn:hover{background:var(--deep)}
-.endday p{font-size:.9rem;color:var(--soft);margin:12px 0 0}
-.empty{padding:40px 0;color:var(--soft);line-height:1.7}
-/* 읽기표 */
-.plan{max-width:860px;margin:0 auto}
-.ptop{display:grid;grid-template-columns:auto 1fr;gap:10px 40px;align-items:end;margin-bottom:22px}
-.big{font:100 4.6rem/.9 var(--sf);color:var(--accent);font-variant-numeric:tabular-nums}
-.big small{font:700 1.1rem var(--kf);color:var(--brown);margin-left:6px}
-.meter{height:6px;background:var(--line);margin:10px 0 8px}.meter i{display:block;height:100%;background:var(--accent)}
-.pmeta{font-size:.88rem;color:var(--soft);line-height:1.6}
-.legend{display:flex;gap:20px;flex-wrap:wrap;font-size:.8rem;color:var(--soft);margin:0 0 12px}
-.legend span{display:inline-flex;align-items:center;gap:6px}
-.sw{width:14px;height:14px;border:1px solid var(--sage);display:inline-block}
-.sw.d{background:var(--accent);border-color:var(--accent)}.sw.t{box-shadow:inset 0 0 0 2px var(--accent)}
-.rows{border-top:2px solid var(--sage)}
-.wk{display:grid;grid-template-columns:4.6em 1fr 1fr;gap:14px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
-.wk .l{font-size:.75rem;color:var(--soft);font-variant-numeric:tabular-nums}
-.g5{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
-.cell{height:40px;border:1px solid var(--line);background:var(--paper);font-size:.78rem;font-variant-numeric:tabular-nums;color:var(--soft)}
-.cell.d{background:var(--accent);border-color:var(--accent);color:var(--on)}
-.cell.p{background:linear-gradient(to top,var(--sage) 40%,var(--paper) 40%)}
-.cell.t{box-shadow:inset 0 0 0 2px var(--accent);color:var(--brown);font-weight:700}
-.cell.na{opacity:.55}
-.cell.sel{outline:2px solid var(--brown);outline-offset:1px}
-.detail{border-top:2px solid var(--sage);border-bottom:1px solid var(--line);padding:14px 0;margin:0 0 18px;min-height:96px}
-.detail h3{font:700 1.15rem var(--kf);color:var(--brown);margin:0 0 2px}
-.detail .ref{font-size:.95rem;color:var(--ink);font-variant-numeric:tabular-nums}
-.detail .dm{font-size:.82rem;color:var(--soft);margin-top:4px}
-.detail .acts{display:flex;gap:22px;margin-top:6px}
-.detail .acts button{color:var(--accent);font-weight:500;min-height:40px;text-decoration:underline;text-underline-offset:3px}
-/* 내 설정 */
-.opts{max-width:720px;margin:0 auto;border-top:2px solid var(--sage)}
-.op{display:grid;grid-template-columns:9em 1fr;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
-.op h3{font:700 1.02rem/1.5 var(--kf);color:var(--brown);margin:0}
-.op h3 small{display:block;font:400 .78rem/1.5 var(--sf);color:var(--soft);margin-top:2px}
-.seg{display:flex;flex-wrap:wrap;gap:4px 22px}
-.seg button{min-height:40px;color:var(--soft);font-weight:500;border-bottom:2px solid transparent}
-.seg button.on{color:var(--brown);border-bottom-color:var(--accent)}
-.wd{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
-.wd button{width:40px;height:40px;border:1px solid var(--line);border-radius:50%;font-size:.9rem;color:var(--soft);background:var(--paper)}
-.wd button.on{background:var(--accent);border-color:var(--accent);color:var(--on)}
-.op input[type=date],.op input[type=text]{font:16px var(--sf);color:var(--brown);background:var(--paper);border:1px solid var(--line);padding:8px 10px;min-height:44px;width:100%;max-width:22em}
-.op .note{font-size:.82rem;color:var(--soft);line-height:1.6;margin:8px 0 0}
-.op .act{color:var(--accent);font-weight:500;text-decoration:underline;text-underline-offset:3px;min-height:40px;margin-right:18px}
-.op .act.warn{color:#9a4f3f}
-.prev{font:400 var(--ks)/1.8 var(--kf);color:var(--brown);margin-top:10px}
-.code{font:500 .9rem/1.5 ui-monospace,monospace;word-break:break-all;background:var(--cream2);padding:8px 10px;margin:6px 0;color:var(--brown)}
-/* 바닥글 */
-footer{background:var(--cream2);color:var(--soft);text-align:center;padding:44px 22px;font-size:.9rem;line-height:1.9;border-top:4px solid var(--sage)}
-footer .fb{font:700 1.25rem var(--kf);color:var(--brown);margin-bottom:6px}
-footer .src{max-width:40em;margin:14px auto 0;font-size:.8rem;line-height:1.65}
-@media(max-width:1099px){
- .rl{grid-template-columns:minmax(0,1fr);gap:0}
- .side{position:static;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 26px;align-items:end;margin-bottom:26px}
- .side .numrow{grid-row:1/span 1}.side .facts{margin:0 0 14px}
- .side .parts,.side .status,.side .church,.side .daynav,.side .viewing{grid-column:1/-1}
- .bar{display:flex;position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);gap:4px 18px;align-items:center;padding:8px 0;margin-bottom:18px;overflow-x:auto;white-space:nowrap}
- .bar b{font:700 .95rem var(--kf);color:var(--brown);margin-right:4px}
- .bar button{display:inline-flex;align-items:center;gap:6px;font-size:.88rem;color:var(--soft);min-height:36px}
- .bar .ck{width:16px;height:16px;font-size:10px}
-}
-@media(max-width:899px){
- .v,.hd{grid-template-columns:2em minmax(0,1fr);column-gap:12px;margin-bottom:1em}
- .v .ko,.v .en{grid-column:2}.v .ko{grid-row:1}.v .en{grid-row:2;padding-top:.3em}
- #text[data-first=en] .v .en{grid-column:2;grid-row:1;padding-top:0}#text[data-first=en] .v .ko{grid-column:2;grid-row:2;padding-top:.3em}
- .hd span,#text[data-first=en] .hd span{grid-column:2}
- #text[data-lang=ko] .v,#text[data-lang=en] .v{grid-template-columns:2em minmax(0,1fr)}
- #text[data-lang=en] .v .en{grid-row:1;padding-top:0}
- .pdone{margin-left:calc(2em + 12px)}
- .cols{grid-template-columns:2em minmax(0,1fr);column-gap:12px}
- .cols .lk,#text[data-first=en] .cols .lk{grid-column:2;grid-row:1}.cols .le,#text[data-first=en] .cols .le{grid-column:2;grid-row:2}
- #text[data-first=en] .cols .le{grid-row:1}#text[data-first=en] .cols .lk{grid-row:2}
- .swap{grid-row:1/span 2;justify-self:start;width:32px;height:32px;font-size:.95rem}
-}
-@media(max-width:760px){
- body{font-size:16px}
- .nav-in{flex-direction:column;align-items:stretch;gap:7px;padding:9px 14px}
- .brand{font-size:1.05rem;gap:9px}.brand-mark{height:34px}
- .nav-in nav{display:flex;gap:18px;overflow-x:auto;white-space:nowrap}.nav-in nav a{margin:0;font-size:.9rem}
- .head{padding:30px 18px 0}.head h1{font-size:1.75rem}
- .tabs{gap:24px}
- .wrap{padding:0 16px}
- main.wrap{padding-top:24px}
- .numrow svg{font-size:92px}
- .op{grid-template-columns:1fr;gap:8px}
- .wk{grid-template-columns:1fr;gap:5px}.wk .l{padding-top:4px}
- .ptop{grid-template-columns:1fr}
- .big{font-size:3.8rem}
-}
-@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-</style>
+<link rel="stylesheet" href="/bible/app.css?v=1">
 </head>
 <body>
 <header class="nav"><div class="nav-in">
- <a class="brand" href="index.html"><img class="brand-mark" src="cross-cut.png" alt=""><span>한마음침례교회<small>ONE HEART BAPTIST CHURCH</small></span></a>
+ <a class="brand" href="/index.html"><img class="brand-mark" src="/cross-cut.png" alt=""><span>한마음침례교회<small>ONE HEART BAPTIST CHURCH</small></span></a>
  <nav>
-  <a href="index.html#home">홈</a>
-  <a href="index.html#pastor">담임목사 인사말</a>
-  <a href="index.html#times">예배</a>
-  <a href="index.html#word">이번 주 말씀</a>
-  <a href="sermons.html">설교</a>
-  <a href="bulletin.html">주보</a>
-  <a class="on" href="bible.html" aria-current="page">성경 읽기</a>
-  <a href="index.html#visit">오시는 길</a>
+  <a href="/index.html#home">홈</a>
+  <a href="/index.html#pastor">담임목사 인사말</a>
+  <a href="/index.html#times">예배</a>
+  <a href="/index.html#word">이번 주 말씀</a>
+  <a href="/sermons.html">설교</a>
+  <a href="/bulletin.html">주보</a>
+  <a class="on" href="/bible.html" aria-current="page">성경 읽기</a>
+  <a href="/index.html#visit">오시는 길</a>
  </nav>
 </div></header>
 
@@ -254,7 +56,7 @@ footer .src{max-width:40em;margin:14px auto 0;font-size:.8rem;line-height:1.65}
 </div>
 
 <main class="wrap">
- <section data-view="read">
+ <section data-view="read" class="show">
   <div class="rl">
    <aside class="side" id="side"></aside>
    <div>
@@ -265,6 +67,7 @@ footer .src{max-width:40em;margin:14px auto 0;font-size:.8rem;line-height:1.65}
  </section>
  <section data-view="plan"><div class="plan" id="planBox"></div></section>
  <section data-view="options"><div class="opts" id="optsBox"></div></section>
+<noscript><ol class="plan-links"><li><a href="/bible/day-001/">1일째 · 창 1–3 · 마 1:1–2:12 · 시 1 · 잠 1:1–7</a></li><li><a href="/bible/day-002/">2일째 · 창 4–7 · 마 2:13–3:17 · 시 2 · 잠 1:8–9</a></li><li><a href="/bible/day-003/">3일째 · 창 8–11 · 마 4:1–5:12 · 시 3 · 잠 1:10–13</a></li><li><a href="/bible/day-004/">4일째 · 창 12–15 · 마 5:13–37 · 시 4 · 잠 1:14–19</a></li><li><a href="/bible/day-005/">5일째 · 창 16–18 · 마 5:38–6:21 · 시 5 · 잠 1:20–21</a></li><li><a href="/bible/day-006/">6일째 · 창 19–21 · 마 6:22–7:14 · 시 6 · 잠 1:22–23</a></li><li><a href="/bible/day-007/">7일째 · 창 22:1–24:14 · 마 7:15–8:17 · 시 7:1–9 · 잠 1:24–27</a></li><li><a href="/bible/day-008/">8일째 · 창 24:15–25:34 · 마 8:18–9:15 · 시 7:10–17 · 잠 1:28–31</a></li><li><a href="/bible/day-009/">9일째 · 창 26–27 · 마 9:16–10:15 · 시 8 · 잠 1:32–33</a></li><li><a href="/bible/day-010/">10일째 · 창 28–30 · 마 10:16–42 · 시 9:1–10 · 잠 2:1–5</a></li><li><a href="/bible/day-011/">11일째 · 창 31–32 · 마 11 · 시 9:11–20 · 잠 2:6–8</a></li><li><a href="/bible/day-012/">12일째 · 창 33–35 · 마 12:1–32 · 시 10:1–11 · 잠 2:9–15</a></li><li><a href="/bible/day-013/">13일째 · 창 36–38 · 마 12:33–13:9 · 시 10:12–18 · 잠 2:16–19</a></li><li><a href="/bible/day-014/">14일째 · 창 39:1–41:45 · 마 13:10–35 · 시 11 · 잠 2:20–22</a></li><li><a href="/bible/day-015/">15일째 · 창 41:46–43:34 · 마 13:36–14:12 · 시 12 · 잠 3:1–4</a></li><li><a href="/bible/day-016/">16일째 · 창 44–46 · 마 14:13–15:9 · 시 13 · 잠 3:5–8</a></li><li><a href="/bible/day-017/">17일째 · 창 47–49 · 마 15:10–39 · 시 14 · 잠 3:9–12</a></li><li><a href="/bible/day-018/">18일째 · 창 50; 출 1–3 · 마 16 · 시 15 · 잠 3:13–18</a></li><li><a href="/bible/day-019/">19일째 · 출 4–6 · 마 17 · 시 16 · 잠 3:19–20</a></li><li><a href="/bible/day-020/">20일째 · 출 7–8 · 마 18 · 시 17 · 잠 3:21–26</a></li><li><a href="/bible/day-021/">21일째 · 출 9–11 · 마 19 · 시 18:1–6 · 잠 3:27–30</a></li><li><a href="/bible/day-022/">22일째 · 출 12–13 · 마 20 · 시 18:7–15 · 잠 3:31–35</a></li><li><a href="/bible/day-023/">23일째 · 출 14:1–16:21 · 마 21:1–27 · 시 18:16–24 · 잠 4:1–4</a></li><li><a href="/bible/day-024/">24일째 · 출 16:22–19:25 · 마 21:28–22:14 · 시 18:25–34 · 잠 4:5–9</a></li><li><a href="/bible/day-025/">25일째 · 출 20–22 · 마 22:15–46 · 시 18:35–50 · 잠 4:10–12</a></li><li><a href="/bible/day-026/">26일째 · 출 23:1–25:22 · 마 23 · 시 19 · 잠 4:13–15</a></li><li><a href="/bible/day-027/">27일째 · 출 25:23–28:14 · 마 24:1–35 · 시 20 · 잠 4:16–19</a></li><li><a href="/bible/day-028/">28일째 · 출 28:15–29:46 · 마 24:36–25:13 · 시 21 · 잠 4:20–23</a></li><li><a href="/bible/day-029/">29일째 · 출 30–32 · 마 25:14–46 · 시 22:1–8 · 잠 4:24–27</a></li><li><a href="/bible/day-030/">30일째 · 출 33–34 · 마 26:1–35 · 시 22:9–18 · 잠 5:1–6</a></li><li><a href="/bible/day-031/">31일째 · 출 35–37 · 마 26:36–68 · 시 22:19–31 · 잠 5:7–10</a></li><li><a href="/bible/day-032/">32일째 · 출 38–39 · 마 26:69–27:26 · 시 23 · 잠 5:11–14</a></li><li><a href="/bible/day-033/">33일째 · 출 40; 레 1–2 · 마 27:27–66 · 시 24 · 잠 5:15–17</a></li><li><a href="/bible/day-034/">34일째 · 레 3–5 · 마 28; 막 1:1–15 · 시 25:1–7 · 잠 5:18–20</a></li><li><a href="/bible/day-035/">35일째 · 레 6–7 · 막 1:16–45 · 시 25:8–22 · 잠 5:21–23</a></li><li><a href="/bible/day-036/">36일째 · 레 8–10 · 막 2 · 시 26 · 잠 6:1–3</a></li><li><a href="/bible/day-037/">37일째 · 레 11:1–13:46 · 막 3 · 시 27:1–6 · 잠 6:4–5</a></li><li><a href="/bible/day-038/">38일째 · 레 13:47–14:57 · 막 4 · 시 27:7–14 · 잠 6:6–11</a></li><li><a href="/bible/day-039/">39일째 · 레 15–16 · 막 5 · 시 28 · 잠 6:12–15</a></li><li><a href="/bible/day-040/">40일째 · 레 17–19 · 막 6:1–29 · 시 29 · 잠 6:16–19</a></li><li><a href="/bible/day-041/">41일째 · 레 20–22 · 막 6:30–56 · 시 30 · 잠 6:20–24</a></li><li><a href="/bible/day-042/">42일째 · 레 23–24 · 막 7 · 시 31:1–8 · 잠 6:25–29</a></li><li><a href="/bible/day-043/">43일째 · 레 25:1–26:13 · 막 8 · 시 31:9–16 · 잠 6:30–35</a></li><li><a href="/bible/day-044/">44일째 · 레 26:14–27:34 · 막 9:1–32 · 시 31:17–24 · 잠 7:1–5</a></li><li><a href="/bible/day-045/">45일째 · 민 1:1–3:13 · 막 9:33–10:16 · 시 32 · 잠 7:6–9</a></li><li><a href="/bible/day-046/">46일째 · 민 3:14–4:49 · 막 10:17–52 · 시 33:1–9 · 잠 7:10–13</a></li><li><a href="/bible/day-047/">47일째 · 민 5–6 · 막 11 · 시 33:10–22 · 잠 7:14–17</a></li><li><a href="/bible/day-048/">48일째 · 민 7 · 막 12:1–34 · 시 34:1–11 · 잠 7:18–20</a></li><li><a href="/bible/day-049/">49일째 · 민 8–10 · 막 12:35–13:23 · 시 34:12–22 · 잠 7:21–23</a></li><li><a href="/bible/day-050/">50일째 · 민 11–13 · 막 13:24–14:16 · 시 35:1–8 · 잠 7:24–27</a></li><li><a href="/bible/day-051/">51일째 · 민 14–15 · 막 14:17–52 · 시 35:9–16 · 잠 8:1–3</a></li><li><a href="/bible/day-052/">52일째 · 민 16:1–18:7 · 막 14:53–15:15 · 시 35:17–28 · 잠 8:4–6</a></li><li><a href="/bible/day-053/">53일째 · 민 18:8–20:29 · 막 15:16–47 · 시 36 · 잠 8:7–11</a></li><li><a href="/bible/day-054/">54일째 · 민 21–22 · 막 16; 눅 1:1–4 · 시 37:1–9 · 잠 8:12–16</a></li><li><a href="/bible/day-055/">55일째 · 민 23–25 · 눅 1:5–38 · 시 37:10–19 · 잠 8:17–21</a></li><li><a href="/bible/day-056/">56일째 · 민 26–27 · 눅 1:39–80 · 시 37:20–29 · 잠 8:22–26</a></li><li><a href="/bible/day-057/">57일째 · 민 28–30 · 눅 2:1–35 · 시 37:30–40 · 잠 8:27–29</a></li><li><a href="/bible/day-058/">58일째 · 민 31–32 · 눅 2:36–3:20 · 시 38:1–8 · 잠 8:30–31</a></li><li><a href="/bible/day-059/">59일째 · 민 33–35 · 눅 3:21–4:15 · 시 38:9–22 · 잠 8:32–36</a></li><li><a href="/bible/day-060/">60일째 · 민 36; 신 1 · 눅 4:16–44 · 시 39 · 잠 9:1–6</a></li><li><a href="/bible/day-061/">61일째 · 신 2–3 · 눅 5:1–26 · 시 40:1–5 · 잠 9:7–9</a></li><li><a href="/bible/day-062/">62일째 · 신 4:1–5:21 · 눅 5:27–6:19 · 시 40:6–17 · 잠 9:10–12</a></li><li><a href="/bible/day-063/">63일째 · 신 5:22–7:26 · 눅 6:20–49 · 시 41 · 잠 9:13–18</a></li><li><a href="/bible/day-064/">64일째 · 신 8–9 · 눅 7:1–35 · 시 42 · 잠 10:1–4</a></li><li><a href="/bible/day-065/">65일째 · 신 10:1–12:28 · 눅 7:36–8:15 · 시 43 · 잠 10:5–7</a></li><li><a href="/bible/day-066/">66일째 · 신 12:29–15:23 · 눅 8:16–39 · 시 44:1–3 · 잠 10:8–10</a></li><li><a href="/bible/day-067/">67일째 · 신 16–18 · 눅 8:40–9:17 · 시 44:4–12 · 잠 10:11–13</a></li><li><a href="/bible/day-068/">68일째 · 신 19–21 · 눅 9:18–45 · 시 44:13–26 · 잠 10:14–16</a></li><li><a href="/bible/day-069/">69일째 · 신 22–24 · 눅 9:46–10:16 · 시 45:1–7 · 잠 10:17–19</a></li><li><a href="/bible/day-070/">70일째 · 신 25:1–28:14 · 눅 10:17–42 · 시 45:8–17 · 잠 10:20–23</a></li><li><a href="/bible/day-071/">71일째 · 신 28:15–29:29 · 눅 11:1–28 · 시 46 · 잠 10:24–26</a></li><li><a href="/bible/day-072/">72일째 · 신 30–31 · 눅 11:29–54 · 시 47 · 잠 10:27–29</a></li><li><a href="/bible/day-073/">73일째 · 신 32–33 · 눅 12:1–31 · 시 48 · 잠 10:30–32</a></li><li><a href="/bible/day-074/">74일째 · 신 34; 수 1–3 · 눅 12:32–59 · 시 49:1–12 · 잠 11:1–4</a></li><li><a href="/bible/day-075/">75일째 · 수 4–6 · 눅 13 · 시 49:13–20 · 잠 11:5–7</a></li><li><a href="/bible/day-076/">76일째 · 수 7–8 · 눅 14 · 시 50:1–15 · 잠 11:8–10</a></li><li><a href="/bible/day-077/">77일째 · 수 9–10 · 눅 15 · 시 50:16–23 · 잠 11:11–13</a></li><li><a href="/bible/day-078/">78일째 · 수 11–13 · 눅 16 · 시 51:1–9 · 잠 11:14–17</a></li><li><a href="/bible/day-079/">79일째 · 수 14–17 · 눅 17 · 시 51:10–19 · 잠 11:18–20</a></li><li><a href="/bible/day-080/">80일째 · 수 18–20 · 눅 18:1–34 · 시 52 · 잠 11:21–23</a></li><li><a href="/bible/day-081/">81일째 · 수 21–22 · 눅 18:35–19:27 · 시 53 · 잠 11:24–26</a></li><li><a href="/bible/day-082/">82일째 · 수 23–24; 삿 1:1–7 · 눅 19:28–20:18 · 시 54 · 잠 11:27–31</a></li><li><a href="/bible/day-083/">83일째 · 삿 1:8–3:31 · 눅 20:19–47 · 시 55:1–11 · 잠 12:1–4</a></li><li><a href="/bible/day-084/">84일째 · 삿 4:1–6:10 · 눅 21 · 시 55:12–23 · 잠 12:5–7</a></li><li><a href="/bible/day-085/">85일째 · 삿 6:11–7:25 · 눅 22:1–38 · 시 56 · 잠 12:8–10</a></li><li><a href="/bible/day-086/">86일째 · 삿 8:1–9:49 · 눅 22:39–71 · 시 57 · 잠 12:11–13</a></li><li><a href="/bible/day-087/">87일째 · 삿 9:50–11:40 · 눅 23:1–43 · 시 58 · 잠 12:14–16</a></li><li><a href="/bible/day-088/">88일째 · 삿 12–15 · 눅 23:44–24:12 · 시 59:1–8 · 잠 12:17–20</a></li><li><a href="/bible/day-089/">89일째 · 삿 16:1–18:13 · 눅 24:13–53 · 시 59:9–17 · 잠 12:21–24</a></li><li><a href="/bible/day-090/">90일째 · 삿 18:14–20:17 · 요 1:1–34 · 시 60 · 잠 12:25–28</a></li><li><a href="/bible/day-091/">91일째 · 삿 20:18–21:25; 룻 1 · 요 1:35–2:25 · 시 61 · 잠 13:1–3</a></li><li><a href="/bible/day-092/">92일째 · 룻 2–4 · 요 3 · 시 62 · 잠 13:4–7</a></li><li><a href="/bible/day-093/">93일째 · 삼상 1–2 · 요 4:1–38 · 시 63 · 잠 13:8–11</a></li><li><a href="/bible/day-094/">94일째 · 삼상 3–6 · 요 4:39–5:15 · 시 64 · 잠 13:12–14</a></li><li><a href="/bible/day-095/">95일째 · 삼상 7–9 · 요 5:16–47 · 시 65 · 잠 13:15–18</a></li><li><a href="/bible/day-096/">96일째 · 삼상 10–12 · 요 6:1–21 · 시 66:1–9 · 잠 13:19–22</a></li><li><a href="/bible/day-097/">97일째 · 삼상 13:1–14:36 · 요 6:22–58 · 시 66:10–20 · 잠 13:23–25</a></li><li><a href="/bible/day-098/">98일째 · 삼상 14:37–16:23 · 요 6:59–7:24 · 시 67 · 잠 14:1–3</a></li><li><a href="/bible/day-099/">99일째 · 삼상 17–18 · 요 7:25–53 · 시 68:1–6 · 잠 14:4–6</a></li><li><a href="/bible/day-100/">100일째 · 삼상 19–20 · 요 8:1–29 · 시 68:7–14 · 잠 14:7–10</a></li><li><a href="/bible/day-101/">101일째 · 삼상 21–23 · 요 8:30–59 · 시 68:15–23 · 잠 14:11–13</a></li><li><a href="/bible/day-102/">102일째 · 삼상 24–25 · 요 9:1–34 · 시 68:24–35 · 잠 14:14–16</a></li><li><a href="/bible/day-103/">103일째 · 삼상 26–29 · 요 9:35–10:21 · 시 69:1–4 · 잠 14:17–20</a></li><li><a href="/bible/day-104/">104일째 · 삼상 30–31; 삼하 1 · 요 10:22–11:16 · 시 69:5–12 · 잠 14:21–23</a></li><li><a href="/bible/day-105/">105일째 · 삼하 2–3 · 요 11:17–57 · 시 69:13–18 · 잠 14:24–26</a></li><li><a href="/bible/day-106/">106일째 · 삼하 4–6 · 요 12:1–36 · 시 69:19–28 · 잠 14:27–30</a></li><li><a href="/bible/day-107/">107일째 · 삼하 7–10 · 요 12:37–13:17 · 시 69:29–36 · 잠 14:31–35</a></li><li><a href="/bible/day-108/">108일째 · 삼하 11–12 · 요 13:18–14:14 · 시 70 · 잠 15:1–4</a></li><li><a href="/bible/day-109/">109일째 · 삼하 13–14 · 요 14:15–15:8 · 시 71:1–8 · 잠 15:5–8</a></li><li><a href="/bible/day-110/">110일째 · 삼하 15–16 · 요 15:9–16:16 · 시 71:9–16 · 잠 15:9–12</a></li><li><a href="/bible/day-111/">111일째 · 삼하 17–18 · 요 16:17–17:5 · 시 71:17–24 · 잠 15:13–16</a></li><li><a href="/bible/day-112/">112일째 · 삼하 19–20 · 요 17:6–26 · 시 72:1–7 · 잠 15:17–19</a></li><li><a href="/bible/day-113/">113일째 · 삼하 21:1–23:7 · 요 18:1–27 · 시 72:8–20 · 잠 15:20–23</a></li><li><a href="/bible/day-114/">114일째 · 삼하 23:8–24:25; 왕상 1:1–27 · 요 18:28–19:15 · 시 73:1–12 · 잠 15:24–26</a></li><li><a href="/bible/day-115/">115일째 · 왕상 1:28–2:46 · 요 19:16–42 · 시 73:13–28 · 잠 15:27–29</a></li><li><a href="/bible/day-116/">116일째 · 왕상 3–5 · 요 20 · 시 74:1–7 · 잠 15:30–33</a></li><li><a href="/bible/day-117/">117일째 · 왕상 6–7 · 요 21 · 시 74:8–23 · 잠 16:1–3</a></li><li><a href="/bible/day-118/">118일째 · 왕상 8 · 행 1 · 시 75 · 잠 16:4–6</a></li><li><a href="/bible/day-119/">119일째 · 왕상 9:1–11:13 · 행 2:1–36 · 시 76 · 잠 16:7–10</a></li><li><a href="/bible/day-120/">120일째 · 왕상 11:14–12:33 · 행 2:37–3:26 · 시 77:1–10 · 잠 16:11–14</a></li><li><a href="/bible/day-121/">121일째 · 왕상 13–14 · 행 4 · 시 77:11–20 · 잠 16:15–17</a></li><li><a href="/bible/day-122/">122일째 · 왕상 15–16 · 행 5:1–32 · 시 78:1–8 · 잠 16:18–21</a></li><li><a href="/bible/day-123/">123일째 · 왕상 17–18 · 행 5:33–6:15 · 시 78:9–16 · 잠 16:22–24</a></li><li><a href="/bible/day-124/">124일째 · 왕상 19–20 · 행 7:1–29 · 시 78:17–22 · 잠 16:25–28</a></li><li><a href="/bible/day-125/">125일째 · 왕상 21:1–22:40 · 행 7:30–60 · 시 78:23–31 · 잠 16:29–33</a></li><li><a href="/bible/day-126/">126일째 · 왕상 22:41–53; 왕하 1–2 · 행 8 · 시 78:32–39 · 잠 17:1–3</a></li><li><a href="/bible/day-127/">127일째 · 왕하 3–4 · 행 9:1–30 · 시 78:40–48 · 잠 17:4–6</a></li><li><a href="/bible/day-128/">128일째 · 왕하 5–6 · 행 9:31–10:16 · 시 78:49–58 · 잠 17:7–10</a></li><li><a href="/bible/day-129/">129일째 · 왕하 7–8 · 행 10:17–48 · 시 78:59–72 · 잠 17:11–14</a></li><li><a href="/bible/day-130/">130일째 · 왕하 9–10 · 행 11 · 시 79 · 잠 17:15–18</a></li><li><a href="/bible/day-131/">131일째 · 왕하 11–13 · 행 12 · 시 80:1–7 · 잠 17:19–21</a></li><li><a href="/bible/day-132/">132일째 · 왕하 14–15 · 행 13:1–41 · 시 80:8–19 · 잠 17:22–24</a></li><li><a href="/bible/day-133/">133일째 · 왕하 16–17 · 행 13:42–14:20 · 시 81:1–10 · 잠 17:25–28</a></li><li><a href="/bible/day-134/">134일째 · 왕하 18–19 · 행 14:21–15:21 · 시 81:11–16 · 잠 18:1–4</a></li><li><a href="/bible/day-135/">135일째 · 왕하 20–22 · 행 15:22–16:10 · 시 82 · 잠 18:5–8</a></li><li><a href="/bible/day-136/">136일째 · 왕하 23–24 · 행 16:11–40 · 시 83 · 잠 18:9–11</a></li><li><a href="/bible/day-137/">137일째 · 왕하 25; 대상 1–2 · 행 17:1–21 · 시 84 · 잠 18:12–15</a></li><li><a href="/bible/day-138/">138일째 · 대상 3–5 · 행 17:22–18:17 · 시 85 · 잠 18:16–19</a></li><li><a href="/bible/day-139/">139일째 · 대상 6–7 · 행 18:18–19:20 · 시 86:1–10 · 잠 18:20–24</a></li><li><a href="/bible/day-140/">140일째 · 대상 8:1–11:9 · 행 19:21–20:6 · 시 86:11–17 · 잠 19:1–4</a></li><li><a href="/bible/day-141/">141일째 · 대상 11:10–13:14 · 행 20:7–38 · 시 87 · 잠 19:5–7</a></li><li><a href="/bible/day-142/">142일째 · 대상 14–16 · 행 21:1–26 · 시 88:1–5 · 잠 19:8–11</a></li><li><a href="/bible/day-143/">143일째 · 대상 17–19 · 행 21:27–22:21 · 시 88:6–18 · 잠 19:12–14</a></li><li><a href="/bible/day-144/">144일째 · 대상 20–23 · 행 22:22–23:11 · 시 89:1–7 · 잠 19:15–17</a></li><li><a href="/bible/day-145/">145일째 · 대상 24–26 · 행 23:12–24:9 · 시 89:8–18 · 잠 19:18–20</a></li><li><a href="/bible/day-146/">146일째 · 대상 27:1–29:20 · 행 24:10–25:9 · 시 89:19–26 · 잠 19:21–23</a></li><li><a href="/bible/day-147/">147일째 · 대상 29:21–30; 대하 1–4 · 행 25:10–27 · 시 89:27–32 · 잠 19:24–26</a></li><li><a href="/bible/day-148/">148일째 · 대하 5–6 · 행 26 · 시 89:33–41 · 잠 19:27–29</a></li><li><a href="/bible/day-149/">149일째 · 대하 7–9 · 행 27:1–26 · 시 89:42–52 · 잠 20:1–3</a></li><li><a href="/bible/day-150/">150일째 · 대하 10–13 · 행 27:27–28:10 · 시 90:1–10 · 잠 20:4–6</a></li><li><a href="/bible/day-151/">151일째 · 대하 14–17 · 행 28:11–31; 롬 1:1–7 · 시 90:11–17 · 잠 20:7–10</a></li><li><a href="/bible/day-152/">152일째 · 대하 18–20 · 롬 1:8–32 · 시 91:1–8 · 잠 20:11–13</a></li><li><a href="/bible/day-153/">153일째 · 대하 21–23 · 롬 2 · 시 91:9–16 · 잠 20:14–16</a></li><li><a href="/bible/day-154/">154일째 · 대하 24–25 · 롬 3 · 시 92 · 잠 20:17–20</a></li><li><a href="/bible/day-155/">155일째 · 대하 26:1–29:19 · 롬 4 · 시 93 · 잠 20:21–24</a></li><li><a href="/bible/day-156/">156일째 · 대하 29:20–31:21 · 롬 5 · 시 94:1–11 · 잠 20:25–27</a></li><li><a href="/bible/day-157/">157일째 · 대하 32–33 · 롬 6:1–7:6 · 시 94:12–23 · 잠 20:28–30</a></li><li><a href="/bible/day-158/">158일째 · 대하 34–35 · 롬 7:7–8:11 · 시 95 · 잠 21:1–4</a></li><li><a href="/bible/day-159/">159일째 · 대하 36; 스 1–2 · 롬 8:12–39 · 시 96 · 잠 21:5–7</a></li><li><a href="/bible/day-160/">160일째 · 스 3–5 · 롬 9 · 시 97 · 잠 21:8–10</a></li><li><a href="/bible/day-161/">161일째 · 스 6:1–8:20 · 롬 10:1–11:10 · 시 98 · 잠 21:11–13</a></li><li><a href="/bible/day-162/">162일째 · 스 8:21–10:44; 느 1 · 롬 11:11–36 · 시 99 · 잠 21:14–16</a></li><li><a href="/bible/day-163/">163일째 · 느 2–4 · 롬 12–13 · 시 100 · 잠 21:17–19</a></li><li><a href="/bible/day-164/">164일째 · 느 5–7 · 롬 14 · 시 101 · 잠 21:20–22</a></li><li><a href="/bible/day-165/">165일째 · 느 8–9 · 롬 15 · 시 102:1–7 · 잠 21:23–26</a></li><li><a href="/bible/day-166/">166일째 · 느 10–12 · 롬 16; 고전 1:1–9 · 시 102:8–17 · 잠 21:27–31</a></li><li><a href="/bible/day-167/">167일째 · 느 13; 에 1 · 고전 1:10–2:16 · 시 102:18–28 · 잠 22:1–3</a></li><li><a href="/bible/day-168/">168일째 · 에 2–4 · 고전 3:1–4:13 · 시 103:1–10 · 잠 22:4–6</a></li><li><a href="/bible/day-169/">169일째 · 에 5–8 · 고전 4:14–6:8 · 시 103:11–22 · 잠 22:7–10</a></li><li><a href="/bible/day-170/">170일째 · 에 9–10; 욥 1–2 · 고전 6:9–7:16 · 시 104:1–9 · 잠 22:11–13</a></li><li><a href="/bible/day-171/">171일째 · 욥 3–7 · 고전 7:17–40 · 시 104:10–18 · 잠 22:14–16</a></li><li><a href="/bible/day-172/">172일째 · 욥 8–12 · 고전 8:1–9:18 · 시 104:19–26 · 잠 22:17–21</a></li><li><a href="/bible/day-173/">173일째 · 욥 13–17 · 고전 9:19–10:22 · 시 104:27–35 · 잠 22:22–25</a></li><li><a href="/bible/day-174/">174일째 · 욥 18–22 · 고전 10:23–11:16 · 시 105:1–11 · 잠 22:26–29</a></li><li><a href="/bible/day-175/">175일째 · 욥 23–29 · 고전 11:17–12:11 · 시 105:12–22 · 잠 23:1–3</a></li><li><a href="/bible/day-176/">176일째 · 욥 30–33 · 고전 12:12–13:13 · 시 105:23–36 · 잠 23:4–5</a></li><li><a href="/bible/day-177/">177일째 · 욥 34–38 · 고전 14:1–25 · 시 105:37–45 · 잠 23:6–8</a></li><li><a href="/bible/day-178/">178일째 · 욥 39–42; 전 1 · 고전 14:26–15:19 · 시 106:1–12 · 잠 23:9–12</a></li><li><a href="/bible/day-179/">179일째 · 전 2–5 · 고전 15:20–58 · 시 106:13–23 · 잠 23:13–16</a></li><li><a href="/bible/day-180/">180일째 · 전 6–9 · 고전 16; 고후 1:1–11 · 시 106:24–33 · 잠 23:17–18</a></li><li><a href="/bible/day-181/">181일째 · 전 10–12; 아 1–3 · 고후 1:12–2:17 · 시 106:34–48 · 잠 23:19–21</a></li><li><a href="/bible/day-182/">182일째 · 아 4–8 · 고후 3–4 · 시 107:1–9 · 잠 23:22–25</a></li><li><a href="/bible/day-183/">183일째 · 사 1–4 · 고후 5:1–6:13 · 시 107:10–16 · 잠 23:26–28</a></li><li><a href="/bible/day-184/">184일째 · 사 5–8 · 고후 6:14–7:16 · 시 107:17–27 · 잠 23:29–31</a></li><li><a href="/bible/day-185/">185일째 · 사 9–12 · 고후 8 · 시 107:28–43 · 잠 23:32–35</a></li><li><a href="/bible/day-186/">186일째 · 사 13–16 · 고후 9–10 · 시 108 · 잠 24:1–4</a></li><li><a href="/bible/day-187/">187일째 · 사 17–21 · 고후 11 · 시 109:1–5 · 잠 24:5–7</a></li><li><a href="/bible/day-188/">188일째 · 사 22–25 · 고후 12 · 시 109:6–15 · 잠 24:8–12</a></li><li><a href="/bible/day-189/">189일째 · 사 26–29 · 고후 13; 갈 1 · 시 109:16–20 · 잠 24:13–14</a></li><li><a href="/bible/day-190/">190일째 · 사 30–33 · 갈 2 · 시 109:21–31 · 잠 24:15–16</a></li><li><a href="/bible/day-191/">191일째 · 사 34:1–37:20 · 갈 3 · 시 110 · 잠 24:17–22</a></li><li><a href="/bible/day-192/">192일째 · 사 37:21–40:31 · 갈 4 · 시 111 · 잠 24:23–25</a></li><li><a href="/bible/day-193/">193일째 · 사 41–43 · 갈 5:1–6:10 · 시 112 · 잠 24:26–29</a></li><li><a href="/bible/day-194/">194일째 · 사 44–46 · 갈 6:11–18; 엡 1 · 시 113 · 잠 24:30–34</a></li><li><a href="/bible/day-195/">195일째 · 사 47–49 · 엡 2:1–3:13 · 시 114 · 잠 25:1–3</a></li><li><a href="/bible/day-196/">196일째 · 사 50–53 · 엡 3:14–4:32 · 시 115:1–8 · 잠 25:4–5</a></li><li><a href="/bible/day-197/">197일째 · 사 54–58 · 엡 5 · 시 115:9–18 · 잠 25:6–7</a></li><li><a href="/bible/day-198/">198일째 · 사 59–62 · 엡 6; 빌 1:1–11 · 시 116:1–8 · 잠 25:8–10</a></li><li><a href="/bible/day-199/">199일째 · 사 63:1–66:14 · 빌 1:12–2:11 · 시 116:9–19 · 잠 25:11–13</a></li><li><a href="/bible/day-200/">200일째 · 사 66:15–24; 렘 1–2 · 빌 2:12–3:11 · 시 117:1–118:9 · 잠 25:14–16</a></li><li><a href="/bible/day-201/">201일째 · 렘 3:1–5:13 · 빌 3:12–4:23 · 시 118:10–18 · 잠 25:17–19</a></li><li><a href="/bible/day-202/">202일째 · 렘 5:14–7:34 · 골 1 · 시 118:19–29 · 잠 25:20–22</a></li><li><a href="/bible/day-203/">203일째 · 렘 8–10 · 골 2 · 시 119:1–8 · 잠 25:23–25</a></li><li><a href="/bible/day-204/">204일째 · 렘 11–13 · 골 3:1–4:6 · 시 119:9–16 · 잠 25:26–28</a></li><li><a href="/bible/day-205/">205일째 · 렘 14–16 · 골 4:7–18; 살전 1 · 시 119:17–24 · 잠 26:1–3</a></li><li><a href="/bible/day-206/">206일째 · 렘 17–19 · 살전 2–3 · 시 119:25–32 · 잠 26:4–6</a></li><li><a href="/bible/day-207/">207일째 · 렘 20–22 · 살전 4:1–5:11 · 시 119:33–40 · 잠 26:7–9</a></li><li><a href="/bible/day-208/">208일째 · 렘 23:1–25:14 · 살전 5:12–28; 살후 1:1–2:12 · 시 119:41–48 · 잠 26:10–12</a></li><li><a href="/bible/day-209/">209일째 · 렘 25:15–27:22 · 살후 2:13–3:18; 딤전 1:1–11 · 시 119:49–56 · 잠 26:13–16</a></li><li><a href="/bible/day-210/">210일째 · 렘 28–30 · 딤전 1:12–3:16 · 시 119:57–64 · 잠 26:17–19</a></li><li><a href="/bible/day-211/">211일째 · 렘 31:1–32:25 · 딤전 4:1–5:16 · 시 119:65–72 · 잠 26:20–22</a></li><li><a href="/bible/day-212/">212일째 · 렘 32:26–34:22 · 딤전 5:17–6:21 · 시 119:73–80 · 잠 26:23–26</a></li><li><a href="/bible/day-213/">213일째 · 렘 35–37 · 딤후 1:1–2:13 · 시 119:81–88 · 잠 26:27–28</a></li><li><a href="/bible/day-214/">214일째 · 렘 38–40 · 딤후 2:14–3:17 · 시 119:89–96 · 잠 27:1–3</a></li><li><a href="/bible/day-215/">215일째 · 렘 41–43 · 딤후 4; 딛 1 · 시 119:97–104 · 잠 27:4–7</a></li><li><a href="/bible/day-216/">216일째 · 렘 44–46 · 딛 2–3 · 시 119:105–112 · 잠 27:8–9</a></li><li><a href="/bible/day-217/">217일째 · 렘 47:1–49:22 · 몬 1; 히 1 · 시 119:113–120 · 잠 27:10–11</a></li><li><a href="/bible/day-218/">218일째 · 렘 49:23–50:46 · 히 2–3 · 시 119:121–128 · 잠 27:12–14</a></li><li><a href="/bible/day-219/">219일째 · 렘 51 · 히 4–5 · 시 119:129–144 · 잠 27:15–18</a></li><li><a href="/bible/day-220/">220일째 · 렘 52; 애 1 · 히 6:1–7:10 · 시 119:145–152 · 잠 27:19–21</a></li><li><a href="/bible/day-221/">221일째 · 애 2–3 · 히 7:11–8:13 · 시 119:153–160 · 잠 27:22–24</a></li><li><a href="/bible/day-222/">222일째 · 애 4–5; 겔 1–2 · 히 9 · 시 119:161–176 · 잠 27:25–27</a></li><li><a href="/bible/day-223/">223일째 · 겔 3–5 · 히 10 · 시 120 · 잠 28:1–3</a></li><li><a href="/bible/day-224/">224일째 · 겔 6–9 · 히 11:1–29 · 시 121 · 잠 28:4–6</a></li><li><a href="/bible/day-225/">225일째 · 겔 10–12 · 히 11:30–12:17 · 시 122 · 잠 28:7–9</a></li><li><a href="/bible/day-226/">226일째 · 겔 13–15 · 히 12:18–13:19 · 시 123 · 잠 28:10–12</a></li><li><a href="/bible/day-227/">227일째 · 겔 16:1–17:10 · 히 13:20–25; 약 1 · 시 124 · 잠 28:13–15</a></li><li><a href="/bible/day-228/">228일째 · 겔 17:11–20:9 · 약 2 · 시 125 · 잠 28:16–18</a></li><li><a href="/bible/day-229/">229일째 · 겔 20:10–21:32 · 약 3–4 · 시 126 · 잠 28:19–21</a></li><li><a href="/bible/day-230/">230일째 · 겔 22–23 · 약 5; 벧전 1:1–2 · 시 127 · 잠 28:22–24</a></li><li><a href="/bible/day-231/">231일째 · 겔 24–26 · 벧전 1:3–25 · 시 128 · 잠 28:25–28</a></li><li><a href="/bible/day-232/">232일째 · 겔 27–29 · 벧전 2 · 시 129 · 잠 29:1–3</a></li><li><a href="/bible/day-233/">233일째 · 겔 30–32 · 벧전 3 · 시 130 · 잠 29:4–6</a></li><li><a href="/bible/day-234/">234일째 · 겔 33–34 · 벧전 4–5 · 시 131:1–132:5 · 잠 29:7–9</a></li><li><a href="/bible/day-235/">235일째 · 겔 35–37 · 벧후 1 · 시 132:6–18 · 잠 29:10–13</a></li><li><a href="/bible/day-236/">236일째 · 겔 38:1–40:16 · 벧후 2 · 시 133–134 · 잠 29:14–17</a></li><li><a href="/bible/day-237/">237일째 · 겔 40:17–42:20 · 벧후 3; 요일 1 · 시 135:1–7 · 잠 29:18–20</a></li><li><a href="/bible/day-238/">238일째 · 겔 43–44 · 요일 2 · 시 135:8–21 · 잠 29:21–24</a></li><li><a href="/bible/day-239/">239일째 · 겔 45–47 · 요일 3 · 시 136:1–12 · 잠 29:25–27</a></li><li><a href="/bible/day-240/">240일째 · 겔 48; 단 1:1–2:23 · 요일 4:1–5:8 · 시 136:13–26 · 잠 30:1–3</a></li><li><a href="/bible/day-241/">241일째 · 단 2:24–3:30 · 요일 5:9–21; 요이 1 · 시 137 · 잠 30:4–6</a></li><li><a href="/bible/day-242/">242일째 · 단 4:1–5:12 · 요삼 1; 유 1:1–16 · 시 138 · 잠 30:7–9</a></li><li><a href="/bible/day-243/">243일째 · 단 5:13–7:12 · 유 1:17–25; 계 1 · 시 139:1–12 · 잠 30:10–12</a></li><li><a href="/bible/day-244/">244일째 · 단 7:13–9:19 · 계 2 · 시 139:13–24 · 잠 30:13–14</a></li><li><a href="/bible/day-245/">245일째 · 단 9:20–11:35 · 계 3 · 시 140 · 잠 30:15–16</a></li><li><a href="/bible/day-246/">246일째 · 단 11:36–12:13; 호 1–3 · 계 4–5 · 시 141 · 잠 30:17–19</a></li><li><a href="/bible/day-247/">247일째 · 호 4–9 · 계 6 · 시 142 · 잠 30:20–23</a></li><li><a href="/bible/day-248/">248일째 · 호 10–14; 욜 1 · 계 7:1–8:5 · 시 143 · 잠 30:24–28</a></li><li><a href="/bible/day-249/">249일째 · 욜 2–3; 암 1 · 계 8:6–9:21 · 시 144:1–8 · 잠 30:29–31</a></li><li><a href="/bible/day-250/">250일째 · 암 2–5 · 계 10:1–11:14 · 시 144:9–15 · 잠 30:32–33</a></li><li><a href="/bible/day-251/">251일째 · 암 6–9 · 계 11:15–12:17 · 시 145:1–7 · 잠 31:1–3</a></li><li><a href="/bible/day-252/">252일째 · 옵 1; 욘 1–4; 미 1 · 계 13 · 시 145:8–13 · 잠 31:4–5</a></li><li><a href="/bible/day-253/">253일째 · 미 2–6 · 계 14 · 시 145:14–21 · 잠 31:6–9</a></li><li><a href="/bible/day-254/">254일째 · 미 7; 나 1–3 · 계 15–16 · 시 146 · 잠 31:10–14</a></li><li><a href="/bible/day-255/">255일째 · 합 1–3; 습 1–2 · 계 17 · 시 147:1–9 · 잠 31:15–17</a></li><li><a href="/bible/day-256/">256일째 · 습 3; 학 1–2 · 계 18 · 시 147:10–20 · 잠 31:18–19</a></li><li><a href="/bible/day-257/">257일째 · 슥 1–6 · 계 19 · 시 148:1–6 · 잠 31:20–24</a></li><li><a href="/bible/day-258/">258일째 · 슥 7–11 · 계 20 · 시 148:7–14 · 잠 31:25–26</a></li><li><a href="/bible/day-259/">259일째 · 슥 12–14 · 계 21 · 시 149 · 잠 31:27–29</a></li><li><a href="/bible/day-260/">260일째 · 말 1–4 · 계 22 · 시 150 · 잠 31:30–31</a></li></ol></noscript>
 </main>
 
 <footer>
@@ -273,180 +76,7 @@ footer .src{max-width:40em;margin:14px auto 0;font-size:.8rem;line-height:1.65}
  담임목사 유병훈 (Rev. Byong H. Yoo) · 오직예수 Only Jesus
  <p class="src">한글 본문: 성경전서 개역한글판 (대한성서공회) · 영어 본문과 소제목: Berean Standard Bible (BSB), public domain · 읽기표: 한마음침례교회 평일 260일 읽기표</p>
 </footer>
-
-<script>
-{
-const LABELS=["창 1–3 · 마 1:1–2:12 · 시 1 · 잠 1:1–7", "창 4–7 · 마 2:13–3:17 · 시 2 · 잠 1:8–9", "창 8–11 · 마 4:1–5:12 · 시 3 · 잠 1:10–13", "창 12–15 · 마 5:13–37 · 시 4 · 잠 1:14–19", "창 16–18 · 마 5:38–6:21 · 시 5 · 잠 1:20–21", "창 19–21 · 마 6:22–7:14 · 시 6 · 잠 1:22–23", "창 22:1–24:14 · 마 7:15–8:17 · 시 7:1–9 · 잠 1:24–27", "창 24:15–25:34 · 마 8:18–9:15 · 시 7:10–17 · 잠 1:28–31", "창 26–27 · 마 9:16–10:15 · 시 8 · 잠 1:32–33", "창 28–30 · 마 10:16–42 · 시 9:1–10 · 잠 2:1–5", "창 31–32 · 마 11 · 시 9:11–20 · 잠 2:6–8", "창 33–35 · 마 12:1–32 · 시 10:1–11 · 잠 2:9–15", "창 36–38 · 마 12:33–13:9 · 시 10:12–18 · 잠 2:16–19", "창 39:1–41:45 · 마 13:10–35 · 시 11 · 잠 2:20–22", "창 41:46–43:34 · 마 13:36–14:12 · 시 12 · 잠 3:1–4", "창 44–46 · 마 14:13–15:9 · 시 13 · 잠 3:5–8", "창 47–49 · 마 15:10–39 · 시 14 · 잠 3:9–12", "창 50; 출 1–3 · 마 16 · 시 15 · 잠 3:13–18", "출 4–6 · 마 17 · 시 16 · 잠 3:19–20", "출 7–8 · 마 18 · 시 17 · 잠 3:21–26", "출 9–11 · 마 19 · 시 18:1–6 · 잠 3:27–30", "출 12–13 · 마 20 · 시 18:7–15 · 잠 3:31–35", "출 14:1–16:21 · 마 21:1–27 · 시 18:16–24 · 잠 4:1–4", "출 16:22–19:25 · 마 21:28–22:14 · 시 18:25–34 · 잠 4:5–9", "출 20–22 · 마 22:15–46 · 시 18:35–50 · 잠 4:10–12", "출 23:1–25:22 · 마 23 · 시 19 · 잠 4:13–15", "출 25:23–28:14 · 마 24:1–35 · 시 20 · 잠 4:16–19", "출 28:15–29:46 · 마 24:36–25:13 · 시 21 · 잠 4:20–23", "출 30–32 · 마 25:14–46 · 시 22:1–8 · 잠 4:24–27", "출 33–34 · 마 26:1–35 · 시 22:9–18 · 잠 5:1–6", "출 35–37 · 마 26:36–68 · 시 22:19–31 · 잠 5:7–10", "출 38–39 · 마 26:69–27:26 · 시 23 · 잠 5:11–14", "출 40; 레 1–2 · 마 27:27–66 · 시 24 · 잠 5:15–17", "레 3–5 · 마 28; 막 1:1–15 · 시 25:1–7 · 잠 5:18–20", "레 6–7 · 막 1:16–45 · 시 25:8–22 · 잠 5:21–23", "레 8–10 · 막 2 · 시 26 · 잠 6:1–3", "레 11:1–13:46 · 막 3 · 시 27:1–6 · 잠 6:4–5", "레 13:47–14:57 · 막 4 · 시 27:7–14 · 잠 6:6–11", "레 15–16 · 막 5 · 시 28 · 잠 6:12–15", "레 17–19 · 막 6:1–29 · 시 29 · 잠 6:16–19", "레 20–22 · 막 6:30–56 · 시 30 · 잠 6:20–24", "레 23–24 · 막 7 · 시 31:1–8 · 잠 6:25–29", "레 25:1–26:13 · 막 8 · 시 31:9–16 · 잠 6:30–35", "레 26:14–27:34 · 막 9:1–32 · 시 31:17–24 · 잠 7:1–5", "민 1:1–3:13 · 막 9:33–10:16 · 시 32 · 잠 7:6–9", "민 3:14–4:49 · 막 10:17–52 · 시 33:1–9 · 잠 7:10–13", "민 5–6 · 막 11 · 시 33:10–22 · 잠 7:14–17", "민 7 · 막 12:1–34 · 시 34:1–11 · 잠 7:18–20", "민 8–10 · 막 12:35–13:23 · 시 34:12–22 · 잠 7:21–23", "민 11–13 · 막 13:24–14:16 · 시 35:1–8 · 잠 7:24–27", "민 14–15 · 막 14:17–52 · 시 35:9–16 · 잠 8:1–3", "민 16:1–18:7 · 막 14:53–15:15 · 시 35:17–28 · 잠 8:4–6", "민 18:8–20:29 · 막 15:16–47 · 시 36 · 잠 8:7–11", "민 21–22 · 막 16; 눅 1:1–4 · 시 37:1–9 · 잠 8:12–16", "민 23–25 · 눅 1:5–38 · 시 37:10–19 · 잠 8:17–21", "민 26–27 · 눅 1:39–80 · 시 37:20–29 · 잠 8:22–26", "민 28–30 · 눅 2:1–35 · 시 37:30–40 · 잠 8:27–29", "민 31–32 · 눅 2:36–3:20 · 시 38:1–8 · 잠 8:30–31", "민 33–35 · 눅 3:21–4:15 · 시 38:9–22 · 잠 8:32–36", "민 36; 신 1 · 눅 4:16–44 · 시 39 · 잠 9:1–6", "신 2–3 · 눅 5:1–26 · 시 40:1–5 · 잠 9:7–9", "신 4:1–5:21 · 눅 5:27–6:19 · 시 40:6–17 · 잠 9:10–12", "신 5:22–7:26 · 눅 6:20–49 · 시 41 · 잠 9:13–18", "신 8–9 · 눅 7:1–35 · 시 42 · 잠 10:1–4", "신 10:1–12:28 · 눅 7:36–8:15 · 시 43 · 잠 10:5–7", "신 12:29–15:23 · 눅 8:16–39 · 시 44:1–3 · 잠 10:8–10", "신 16–18 · 눅 8:40–9:17 · 시 44:4–12 · 잠 10:11–13", "신 19–21 · 눅 9:18–45 · 시 44:13–26 · 잠 10:14–16", "신 22–24 · 눅 9:46–10:16 · 시 45:1–7 · 잠 10:17–19", "신 25:1–28:14 · 눅 10:17–42 · 시 45:8–17 · 잠 10:20–23", "신 28:15–29:29 · 눅 11:1–28 · 시 46 · 잠 10:24–26", "신 30–31 · 눅 11:29–54 · 시 47 · 잠 10:27–29", "신 32–33 · 눅 12:1–31 · 시 48 · 잠 10:30–32", "신 34; 수 1–3 · 눅 12:32–59 · 시 49:1–12 · 잠 11:1–4", "수 4–6 · 눅 13 · 시 49:13–20 · 잠 11:5–7", "수 7–8 · 눅 14 · 시 50:1–15 · 잠 11:8–10", "수 9–10 · 눅 15 · 시 50:16–23 · 잠 11:11–13", "수 11–13 · 눅 16 · 시 51:1–9 · 잠 11:14–17", "수 14–17 · 눅 17 · 시 51:10–19 · 잠 11:18–20", "수 18–20 · 눅 18:1–34 · 시 52 · 잠 11:21–23", "수 21–22 · 눅 18:35–19:27 · 시 53 · 잠 11:24–26", "수 23–24; 삿 1:1–7 · 눅 19:28–20:18 · 시 54 · 잠 11:27–31", "삿 1:8–3:31 · 눅 20:19–47 · 시 55:1–11 · 잠 12:1–4", "삿 4:1–6:10 · 눅 21 · 시 55:12–23 · 잠 12:5–7", "삿 6:11–7:25 · 눅 22:1–38 · 시 56 · 잠 12:8–10", "삿 8:1–9:49 · 눅 22:39–71 · 시 57 · 잠 12:11–13", "삿 9:50–11:40 · 눅 23:1–43 · 시 58 · 잠 12:14–16", "삿 12–15 · 눅 23:44–24:12 · 시 59:1–8 · 잠 12:17–20", "삿 16:1–18:13 · 눅 24:13–53 · 시 59:9–17 · 잠 12:21–24", "삿 18:14–20:17 · 요 1:1–34 · 시 60 · 잠 12:25–28", "삿 20:18–21:25; 룻 1 · 요 1:35–2:25 · 시 61 · 잠 13:1–3", "룻 2–4 · 요 3 · 시 62 · 잠 13:4–7", "삼상 1–2 · 요 4:1–38 · 시 63 · 잠 13:8–11", "삼상 3–6 · 요 4:39–5:15 · 시 64 · 잠 13:12–14", "삼상 7–9 · 요 5:16–47 · 시 65 · 잠 13:15–18", "삼상 10–12 · 요 6:1–21 · 시 66:1–9 · 잠 13:19–22", "삼상 13:1–14:36 · 요 6:22–58 · 시 66:10–20 · 잠 13:23–25", "삼상 14:37–16:23 · 요 6:59–7:24 · 시 67 · 잠 14:1–3", "삼상 17–18 · 요 7:25–53 · 시 68:1–6 · 잠 14:4–6", "삼상 19–20 · 요 8:1–29 · 시 68:7–14 · 잠 14:7–10", "삼상 21–23 · 요 8:30–59 · 시 68:15–23 · 잠 14:11–13", "삼상 24–25 · 요 9:1–34 · 시 68:24–35 · 잠 14:14–16", "삼상 26–29 · 요 9:35–10:21 · 시 69:1–4 · 잠 14:17–20", "삼상 30–31; 삼하 1 · 요 10:22–11:16 · 시 69:5–12 · 잠 14:21–23", "삼하 2–3 · 요 11:17–57 · 시 69:13–18 · 잠 14:24–26", "삼하 4–6 · 요 12:1–36 · 시 69:19–28 · 잠 14:27–30", "삼하 7–10 · 요 12:37–13:17 · 시 69:29–36 · 잠 14:31–35", "삼하 11–12 · 요 13:18–14:14 · 시 70 · 잠 15:1–4", "삼하 13–14 · 요 14:15–15:8 · 시 71:1–8 · 잠 15:5–8", "삼하 15–16 · 요 15:9–16:16 · 시 71:9–16 · 잠 15:9–12", "삼하 17–18 · 요 16:17–17:5 · 시 71:17–24 · 잠 15:13–16", "삼하 19–20 · 요 17:6–26 · 시 72:1–7 · 잠 15:17–19", "삼하 21:1–23:7 · 요 18:1–27 · 시 72:8–20 · 잠 15:20–23", "삼하 23:8–24:25; 왕상 1:1–27 · 요 18:28–19:15 · 시 73:1–12 · 잠 15:24–26", "왕상 1:28–2:46 · 요 19:16–42 · 시 73:13–28 · 잠 15:27–29", "왕상 3–5 · 요 20 · 시 74:1–7 · 잠 15:30–33", "왕상 6–7 · 요 21 · 시 74:8–23 · 잠 16:1–3", "왕상 8 · 행 1 · 시 75 · 잠 16:4–6", "왕상 9:1–11:13 · 행 2:1–36 · 시 76 · 잠 16:7–10", "왕상 11:14–12:33 · 행 2:37–3:26 · 시 77:1–10 · 잠 16:11–14", "왕상 13–14 · 행 4 · 시 77:11–20 · 잠 16:15–17", "왕상 15–16 · 행 5:1–32 · 시 78:1–8 · 잠 16:18–21", "왕상 17–18 · 행 5:33–6:15 · 시 78:9–16 · 잠 16:22–24", "왕상 19–20 · 행 7:1–29 · 시 78:17–22 · 잠 16:25–28", "왕상 21:1–22:40 · 행 7:30–60 · 시 78:23–31 · 잠 16:29–33", "왕상 22:41–53; 왕하 1–2 · 행 8 · 시 78:32–39 · 잠 17:1–3", "왕하 3–4 · 행 9:1–30 · 시 78:40–48 · 잠 17:4–6", "왕하 5–6 · 행 9:31–10:16 · 시 78:49–58 · 잠 17:7–10", "왕하 7–8 · 행 10:17–48 · 시 78:59–72 · 잠 17:11–14", "왕하 9–10 · 행 11 · 시 79 · 잠 17:15–18", "왕하 11–13 · 행 12 · 시 80:1–7 · 잠 17:19–21", "왕하 14–15 · 행 13:1–41 · 시 80:8–19 · 잠 17:22–24", "왕하 16–17 · 행 13:42–14:20 · 시 81:1–10 · 잠 17:25–28", "왕하 18–19 · 행 14:21–15:21 · 시 81:11–16 · 잠 18:1–4", "왕하 20–22 · 행 15:22–16:10 · 시 82 · 잠 18:5–8", "왕하 23–24 · 행 16:11–40 · 시 83 · 잠 18:9–11", "왕하 25; 대상 1–2 · 행 17:1–21 · 시 84 · 잠 18:12–15", "대상 3–5 · 행 17:22–18:17 · 시 85 · 잠 18:16–19", "대상 6–7 · 행 18:18–19:20 · 시 86:1–10 · 잠 18:20–24", "대상 8:1–11:9 · 행 19:21–20:6 · 시 86:11–17 · 잠 19:1–4", "대상 11:10–13:14 · 행 20:7–38 · 시 87 · 잠 19:5–7", "대상 14–16 · 행 21:1–26 · 시 88:1–5 · 잠 19:8–11", "대상 17–19 · 행 21:27–22:21 · 시 88:6–18 · 잠 19:12–14", "대상 20–23 · 행 22:22–23:11 · 시 89:1–7 · 잠 19:15–17", "대상 24–26 · 행 23:12–24:9 · 시 89:8–18 · 잠 19:18–20", "대상 27:1–29:20 · 행 24:10–25:9 · 시 89:19–26 · 잠 19:21–23", "대상 29:21–30; 대하 1–4 · 행 25:10–27 · 시 89:27–32 · 잠 19:24–26", "대하 5–6 · 행 26 · 시 89:33–41 · 잠 19:27–29", "대하 7–9 · 행 27:1–26 · 시 89:42–52 · 잠 20:1–3", "대하 10–13 · 행 27:27–28:10 · 시 90:1–10 · 잠 20:4–6", "대하 14–17 · 행 28:11–31; 롬 1:1–7 · 시 90:11–17 · 잠 20:7–10", "대하 18–20 · 롬 1:8–32 · 시 91:1–8 · 잠 20:11–13", "대하 21–23 · 롬 2 · 시 91:9–16 · 잠 20:14–16", "대하 24–25 · 롬 3 · 시 92 · 잠 20:17–20", "대하 26:1–29:19 · 롬 4 · 시 93 · 잠 20:21–24", "대하 29:20–31:21 · 롬 5 · 시 94:1–11 · 잠 20:25–27", "대하 32–33 · 롬 6:1–7:6 · 시 94:12–23 · 잠 20:28–30", "대하 34–35 · 롬 7:7–8:11 · 시 95 · 잠 21:1–4", "대하 36; 스 1–2 · 롬 8:12–39 · 시 96 · 잠 21:5–7", "스 3–5 · 롬 9 · 시 97 · 잠 21:8–10", "스 6:1–8:20 · 롬 10:1–11:10 · 시 98 · 잠 21:11–13", "스 8:21–10:44; 느 1 · 롬 11:11–36 · 시 99 · 잠 21:14–16", "느 2–4 · 롬 12–13 · 시 100 · 잠 21:17–19", "느 5–7 · 롬 14 · 시 101 · 잠 21:20–22", "느 8–9 · 롬 15 · 시 102:1–7 · 잠 21:23–26", "느 10–12 · 롬 16; 고전 1:1–9 · 시 102:8–17 · 잠 21:27–31", "느 13; 에 1 · 고전 1:10–2:16 · 시 102:18–28 · 잠 22:1–3", "에 2–4 · 고전 3:1–4:13 · 시 103:1–10 · 잠 22:4–6", "에 5–8 · 고전 4:14–6:8 · 시 103:11–22 · 잠 22:7–10", "에 9–10; 욥 1–2 · 고전 6:9–7:16 · 시 104:1–9 · 잠 22:11–13", "욥 3–7 · 고전 7:17–40 · 시 104:10–18 · 잠 22:14–16", "욥 8–12 · 고전 8:1–9:18 · 시 104:19–26 · 잠 22:17–21", "욥 13–17 · 고전 9:19–10:22 · 시 104:27–35 · 잠 22:22–25", "욥 18–22 · 고전 10:23–11:16 · 시 105:1–11 · 잠 22:26–29", "욥 23–29 · 고전 11:17–12:11 · 시 105:12–22 · 잠 23:1–3", "욥 30–33 · 고전 12:12–13:13 · 시 105:23–36 · 잠 23:4–5", "욥 34–38 · 고전 14:1–25 · 시 105:37–45 · 잠 23:6–8", "욥 39–42; 전 1 · 고전 14:26–15:19 · 시 106:1–12 · 잠 23:9–12", "전 2–5 · 고전 15:20–58 · 시 106:13–23 · 잠 23:13–16", "전 6–9 · 고전 16; 고후 1:1–11 · 시 106:24–33 · 잠 23:17–18", "전 10–12; 아 1–3 · 고후 1:12–2:17 · 시 106:34–48 · 잠 23:19–21", "아 4–8 · 고후 3–4 · 시 107:1–9 · 잠 23:22–25", "사 1–4 · 고후 5:1–6:13 · 시 107:10–16 · 잠 23:26–28", "사 5–8 · 고후 6:14–7:16 · 시 107:17–27 · 잠 23:29–31", "사 9–12 · 고후 8 · 시 107:28–43 · 잠 23:32–35", "사 13–16 · 고후 9–10 · 시 108 · 잠 24:1–4", "사 17–21 · 고후 11 · 시 109:1–5 · 잠 24:5–7", "사 22–25 · 고후 12 · 시 109:6–15 · 잠 24:8–12", "사 26–29 · 고후 13; 갈 1 · 시 109:16–20 · 잠 24:13–14", "사 30–33 · 갈 2 · 시 109:21–31 · 잠 24:15–16", "사 34:1–37:20 · 갈 3 · 시 110 · 잠 24:17–22", "사 37:21–40:31 · 갈 4 · 시 111 · 잠 24:23–25", "사 41–43 · 갈 5:1–6:10 · 시 112 · 잠 24:26–29", "사 44–46 · 갈 6:11–18; 엡 1 · 시 113 · 잠 24:30–34", "사 47–49 · 엡 2:1–3:13 · 시 114 · 잠 25:1–3", "사 50–53 · 엡 3:14–4:32 · 시 115:1–8 · 잠 25:4–5", "사 54–58 · 엡 5 · 시 115:9–18 · 잠 25:6–7", "사 59–62 · 엡 6; 빌 1:1–11 · 시 116:1–8 · 잠 25:8–10", "사 63:1–66:14 · 빌 1:12–2:11 · 시 116:9–19 · 잠 25:11–13", "사 66:15–24; 렘 1–2 · 빌 2:12–3:11 · 시 117:1–118:9 · 잠 25:14–16", "렘 3:1–5:13 · 빌 3:12–4:23 · 시 118:10–18 · 잠 25:17–19", "렘 5:14–7:34 · 골 1 · 시 118:19–29 · 잠 25:20–22", "렘 8–10 · 골 2 · 시 119:1–8 · 잠 25:23–25", "렘 11–13 · 골 3:1–4:6 · 시 119:9–16 · 잠 25:26–28", "렘 14–16 · 골 4:7–18; 살전 1 · 시 119:17–24 · 잠 26:1–3", "렘 17–19 · 살전 2–3 · 시 119:25–32 · 잠 26:4–6", "렘 20–22 · 살전 4:1–5:11 · 시 119:33–40 · 잠 26:7–9", "렘 23:1–25:14 · 살전 5:12–28; 살후 1:1–2:12 · 시 119:41–48 · 잠 26:10–12", "렘 25:15–27:22 · 살후 2:13–3:18; 딤전 1:1–11 · 시 119:49–56 · 잠 26:13–16", "렘 28–30 · 딤전 1:12–3:16 · 시 119:57–64 · 잠 26:17–19", "렘 31:1–32:25 · 딤전 4:1–5:16 · 시 119:65–72 · 잠 26:20–22", "렘 32:26–34:22 · 딤전 5:17–6:21 · 시 119:73–80 · 잠 26:23–26", "렘 35–37 · 딤후 1:1–2:13 · 시 119:81–88 · 잠 26:27–28", "렘 38–40 · 딤후 2:14–3:17 · 시 119:89–96 · 잠 27:1–3", "렘 41–43 · 딤후 4; 딛 1 · 시 119:97–104 · 잠 27:4–7", "렘 44–46 · 딛 2–3 · 시 119:105–112 · 잠 27:8–9", "렘 47:1–49:22 · 몬 1; 히 1 · 시 119:113–120 · 잠 27:10–11", "렘 49:23–50:46 · 히 2–3 · 시 119:121–128 · 잠 27:12–14", "렘 51 · 히 4–5 · 시 119:129–144 · 잠 27:15–18", "렘 52; 애 1 · 히 6:1–7:10 · 시 119:145–152 · 잠 27:19–21", "애 2–3 · 히 7:11–8:13 · 시 119:153–160 · 잠 27:22–24", "애 4–5; 겔 1–2 · 히 9 · 시 119:161–176 · 잠 27:25–27", "겔 3–5 · 히 10 · 시 120 · 잠 28:1–3", "겔 6–9 · 히 11:1–29 · 시 121 · 잠 28:4–6", "겔 10–12 · 히 11:30–12:17 · 시 122 · 잠 28:7–9", "겔 13–15 · 히 12:18–13:19 · 시 123 · 잠 28:10–12", "겔 16:1–17:10 · 히 13:20–25; 약 1 · 시 124 · 잠 28:13–15", "겔 17:11–20:9 · 약 2 · 시 125 · 잠 28:16–18", "겔 20:10–21:32 · 약 3–4 · 시 126 · 잠 28:19–21", "겔 22–23 · 약 5; 벧전 1:1–2 · 시 127 · 잠 28:22–24", "겔 24–26 · 벧전 1:3–25 · 시 128 · 잠 28:25–28", "겔 27–29 · 벧전 2 · 시 129 · 잠 29:1–3", "겔 30–32 · 벧전 3 · 시 130 · 잠 29:4–6", "겔 33–34 · 벧전 4–5 · 시 131:1–132:5 · 잠 29:7–9", "겔 35–37 · 벧후 1 · 시 132:6–18 · 잠 29:10–13", "겔 38:1–40:16 · 벧후 2 · 시 133–134 · 잠 29:14–17", "겔 40:17–42:20 · 벧후 3; 요일 1 · 시 135:1–7 · 잠 29:18–20", "겔 43–44 · 요일 2 · 시 135:8–21 · 잠 29:21–24", "겔 45–47 · 요일 3 · 시 136:1–12 · 잠 29:25–27", "겔 48; 단 1:1–2:23 · 요일 4:1–5:8 · 시 136:13–26 · 잠 30:1–3", "단 2:24–3:30 · 요일 5:9–21; 요이 1 · 시 137 · 잠 30:4–6", "단 4:1–5:12 · 요삼 1; 유 1:1–16 · 시 138 · 잠 30:7–9", "단 5:13–7:12 · 유 1:17–25; 계 1 · 시 139:1–12 · 잠 30:10–12", "단 7:13–9:19 · 계 2 · 시 139:13–24 · 잠 30:13–14", "단 9:20–11:35 · 계 3 · 시 140 · 잠 30:15–16", "단 11:36–12:13; 호 1–3 · 계 4–5 · 시 141 · 잠 30:17–19", "호 4–9 · 계 6 · 시 142 · 잠 30:20–23", "호 10–14; 욜 1 · 계 7:1–8:5 · 시 143 · 잠 30:24–28", "욜 2–3; 암 1 · 계 8:6–9:21 · 시 144:1–8 · 잠 30:29–31", "암 2–5 · 계 10:1–11:14 · 시 144:9–15 · 잠 30:32–33", "암 6–9 · 계 11:15–12:17 · 시 145:1–7 · 잠 31:1–3", "옵 1; 욘 1–4; 미 1 · 계 13 · 시 145:8–13 · 잠 31:4–5", "미 2–6 · 계 14 · 시 145:14–21 · 잠 31:6–9", "미 7; 나 1–3 · 계 15–16 · 시 146 · 잠 31:10–14", "합 1–3; 습 1–2 · 계 17 · 시 147:1–9 · 잠 31:15–17", "습 3; 학 1–2 · 계 18 · 시 147:10–20 · 잠 31:18–19", "슥 1–6 · 계 19 · 시 148:1–6 · 잠 31:20–24", "슥 7–11 · 계 20 · 시 148:7–14 · 잠 31:25–26", "슥 12–14 · 계 21 · 시 149 · 잠 31:27–29", "말 1–4 · 계 22 · 시 150 · 잠 31:30–31"];
-const N=260,AVAIL=260,CHURCH='2026-11-30',KEY='ohbc-bible-v1';
-const PART=[['구약','Old Testament'],['신약','New Testament'],['시편','Psalms'],['잠언','Proverbs']];
-const WD=['일','월','화','수','목','금','토'];
-const $=s=>document.querySelector(s);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const pad=n=>String(n).padStart(2,'0');
-const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
-const parse=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
-const today=()=>{const t=new Date();return new Date(t.getFullYear(),t.getMonth(),t.getDate())};
-const add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
-const fmt=d=>`${d.getMonth()+1}월 ${d.getDate()}일 (${WD[d.getDay()]})`;
-const fmtY=d=>`${d.getFullYear()}년 ${fmt(d)}`;
-const def=()=>({v:1,start:ymd(today()),days:[1,2,3,4,5],parts:{},fin:{},lang:'both',first:'ko',size:0,view:null,sel:null});
-let S=def();
-try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===1)S=Object.assign(def(),s)}catch(e){}
-S.view=null;
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-const isR=d=>S.days.includes(d.getDay());
-const mask=n=>S.parts[n]||0;
-const done=n=>mask(n)===15;
-const nextDay=()=>{for(let i=1;i<=N;i++)if(!done(i))return i;return N+1};
-const doneCount=()=>{let c=0;for(let i=1;i<=N;i++)if(done(i))c++;return c};
-const count=(a,b,days)=>{let c=0;for(let d=new Date(a);d<=b;d=add(d,1))if((days||S.days).includes(d.getDay()))c++;return c};
-const nthDate=(from,n)=>{let d=new Date(from),c=0;for(let k=0;k<1200;k++){if(isR(d)&&++c===n)return d;d=add(d,1)}return null};
-const planDate=n=>nthDate(parse(S.start),n);
-let cur=null;
-const viewDay=()=>cur||Math.min(S.view||nextDay(),N);
-
-function churchLine(){
- const t=today(),wd=t.getDay()>0&&t.getDay()<6,c=count(parse(CHURCH),t,[1,2,3,4,5]);
- if(c<1)return '';
- const n=Math.min(c,N);
- return wd?`교회 읽기표로는 오늘이 <b>${n}일째</b>입니다. <button data-go="${n}">교회와 같이 읽기</button>`
-          :`교회 읽기표는 주말에 쉽니다. 지난 금요일까지 ${n}일째였습니다.`;
-}
-function status(){
- const t=today(),st=parse(S.start),nx=nextDay();
- if(nx>N)return {m:'260일을 모두 읽으셨습니다. 수고 많으셨습니다.'};
- if(t<st)return {m:`${fmt(st)}부터 시작합니다.`};
- const due=count(st,t),rt=isR(t),dn=nx-1;
- let m,late=0;
- if(dn>=due){const a=dn-due;m=a>0?`계획보다 ${a}일 앞서 있습니다.`:(rt?'오늘 분량까지 다 읽으셨습니다.':'오늘은 쉬는 날입니다. 원하시면 다음 분량을 미리 읽으셔도 됩니다.')}
- else{late=(rt?due-1:due)-dn;m=late>0?`계획보다 ${late}일 늦어졌습니다. 괜찮습니다. 이어서 읽으시면 됩니다.`:'오늘 읽을 차례입니다.'}
- const left=N-doneCount(),from=(rt&&dn>=due)?add(t,1):t,end=left>0?nthDate(from,left):null;
- return {m,late,end};
-}
-function numeral(n){
- const t=String(n),y=96,len=t.length,w=Math.round(58*len+14);
- let g='';for(let k=40;k>=1;k--){const o=(k*.3).toFixed(1);g+=`<text x="${o}" y="${(y+k*.3).toFixed(1)}">${t}</text>`}
- return `<svg width="${w}" height="112" viewBox="0 0 ${w} 112" aria-hidden="true"><g opacity=".45"><g class="sa">${g}</g><g class="sb">${g}</g></g><text class="sf" x="0" y="${y}">${t}</text></svg>`;
-}
-const ck=on=>`<span class="ck${on?' y':''}" aria-hidden="true">✓</span>`;
-const refs=n=>(LABELS[n-1]||'').split(' · ');
-
-function renderSide(){
- const d=viewDay(),nx=nextDay(),m=mask(d),r=refs(d),pd=planDate(d),st=status();
- let h=`<div class="numrow">${numeral(d)}<span class="u">일째</span><span class="sr">${d}일째</span></div>`;
- h+=`<dl class="facts"><div><dt>내 계획</dt><dd>${pd?fmt(pd):'—'}</dd></div><div><dt>읽은 날</dt><dd>${doneCount()} / ${N}일</dd></div>${S.fin[d]?`<div><dt>다 읽은 날</dt><dd>${fmt(parse(S.fin[d]))}</dd></div>`:''}</dl>`;
- h+=`<ol class="parts">${PART.map((p,i)=>`<li><button data-jump="${i}">${ck(m>>i&1)}<span class="k">${p[0]}</span><span class="r">${esc(r[i]||'')}</span></button></li>`).join('')}</ol>`;
- if(d!==nx&&nx<=N)h+=`<p class="viewing">지금 보시는 날은 ${d}일째입니다. 읽을 차례는 ${nx}일째입니다. <button data-go="0">읽을 차례로 가기</button></p>`;
- h+=`<p class="status">${st.m}${st.end?` 이대로 읽으시면 ${fmtY(st.end)}에 마칩니다.`:''}${st.late>0?'<button class="fix" data-replan>오늘부터 다시 맞추기</button>':''}</p>`;
- const cl=churchLine();if(cl)h+=`<p class="church">${cl}</p>`;
- if(S.lang==='both')h+=`<button class="sidesw" data-swap>⇄ 한글·영어 자리 바꾸기</button>`;
- h+=`<div class="daynav"><button data-go="${d-1}" ${d<=1?'disabled':''}>‹ ${d-1>0?d-1+'일째':''}</button><button data-go="${d+1}" ${d>=N?'disabled':''}>${d<N?d+1+'일째':''} ›</button></div>`;
- $('#side').innerHTML=h;
- $('#bar').innerHTML=`<b>${d}일째</b>`+PART.map((p,i)=>`<button data-jump="${i}">${ck(m>>i&1)}${p[0]}</button>`).join('')+(S.lang==='both'?'<button data-swap aria-label="한글과 영어 자리 바꾸기">⇄ 자리</button>':'');
-}
-const cache={};
-async function getDay(n){if(cache[n])return cache[n];const r=await fetch(`bible/${String(n).padStart(3,'0')}.json`);if(!r.ok)throw new Error(r.status);return cache[n]=await r.json()}
-const enFmt=s=>esc(s).replace(/\b(LORD|GOD)\b/g,'<span class="sc">$1</span>');
-function chapter(ch){
- const ps=ch.b==='Psalm',ko=`${ch.k} ${ch.c}${ps?'편':'장'}`,en=`${ps?'Psalm':ch.b} ${ch.c}`;
- let h=`<div class="chh"><span class="cn">${ch.c}</span><span><b>${esc(ko)}</b><i>${esc(en)}</i></span></div>`;
- for(const r of ch.v){
-  if(r.h)for(const s of r.h)h+=`<div class="hd"><span>${esc(s)}</span></div>`;
-  const ko=(r.t?`<span class="pt">${esc(r.t)}</span> `:'')+esc(r.k||'')+(r.kn?` <span class="kn">(개역한글 ${r.kn}절)</span>`:'');
-  const en=r.e?`<p class="en" lang="en">${enFmt(r.e)}</p>`:`<p class="en miss">${r.ex===2?'BSB에서는 앞 절에 함께 있습니다 · joined to the previous verse in the BSB':'이 절은 BSB 본문에 없습니다 · not in the BSB main text'}</p>`;
-  h+=`<div class="v"><span class="n">${r.n}</span><p class="ko${r.kx?' note':''}">${ko}</p>${en}</div>`;
- }
- return h;
-}
-let shown=0;
-async function renderText(force){
- const d=viewDay(),t=$('#text');cur=d;
- t.dataset.lang=S.lang;t.dataset.first=S.first;document.documentElement.style.setProperty('--ks',[18,21,24][S.size]+'px');
- if(d===shown&&!force){markParts();return}
- shown=d;
- t.innerHTML='<p class="empty">본문을 불러오는 중입니다…</p>';
- try{
-  const j=await getDay(d);if(viewDay()!==d)return;
-  t.innerHTML=`<div class="cols"><button class="swap" data-swap aria-label="한글과 영어 자리 바꾸기" title="한글과 영어 자리 바꾸기">⇄</button><span class="lk"><b>개역한글</b> 한글</span><span class="le"><b>BSB</b> English</span></div>`+j.s.map((s,i)=>`<section class="part" id="p${i}"><div class="ph"><span class="k">${s.ko}</span><span class="e">${s.en}</span><span class="r">${esc(s.ref)}</span></div>${s.chs.map(chapter).join('')}<button class="pdone" data-part="${i}"></button></section>`).join('')
-   +`<div class="endday"><button class="btn" id="dayDone"></button><p id="dayNote"></p></div>`;
-  markParts();
-  if(d<AVAIL)getDay(d+1).catch(()=>{});
- }catch(e){t.innerHTML='<p class="empty">본문을 불러오지 못했습니다. 잠시 후 다시 열어 주세요.</p>'}
-}
-function markParts(){
- const d=viewDay(),m=mask(d);
- document.querySelectorAll('.pdone').forEach(b=>{const i=+b.dataset.part,on=m>>i&1;b.innerHTML=ck(on)+(on?`${PART[i][0]} 읽음 · 누르면 해제`:`${PART[i][0]} 다 읽었습니다`)});
- const b=$('#dayDone'),nx=nextDay();if(b){b.textContent=done(d)?(nx<=N?`${nx}일째로 넘어가기 ›`:'260일을 다 읽으셨습니다'):`${d}일째 다 읽었습니다`;b.disabled=done(d)&&nx>N;$('#dayNote').textContent=done(d)?(nx<=N?`${d}일째를 다 읽으셨습니다. 다음 읽을 곳: ${LABELS[nx-1]}`:''):'네 곳을 다 읽으셨으면 눌러 주세요.'}
-}
-function setPart(d,i,on){S.parts[d]=on?(mask(d)|1<<i):(mask(d)&~(1<<i));if(!S.parts[d])delete S.parts[d];if(done(d))S.fin[d]=S.fin[d]||ymd(today());else delete S.fin[d];save()}
-function finishDay(d){
- if(done(d)){go(0);return}
- S.parts[d]=15;S.fin[d]=ymd(today());save();renderSide();markParts();
-}
-function renderPlan(){
- const nx=nextDay(),dc=doneCount(),st=status(),sel=S.sel||Math.min(nx,N);
- let h=`<div class="ptop"><div class="big">${dc}<small>/ ${N}일</small></div><div><div class="meter"><i style="width:${(dc/N*100).toFixed(1)}%"></i></div><p class="pmeta">${st.m}${st.end?` 이대로 읽으시면 ${fmtY(st.end)}에 마칩니다.`:''}</p></div></div>`;
- const pd=planDate(sel),m=mask(sel);
- h+=`<div class="detail"><h3>${sel}일째${done(sel)?' · 읽음':''}</h3><div class="ref">${esc(LABELS[sel-1])}</div><div class="dm">내 계획 ${pd?fmtY(pd):'—'}${S.fin[sel]?` · 다 읽은 날 ${fmt(parse(S.fin[sel]))}`:''}</div><div class="acts"><button data-go="${sel}">이 날 읽기</button><button data-toggle="${sel}">${done(sel)?'읽음 해제':'읽음으로 표시'}</button></div></div>`;
- h+=`<div class="legend"><span><i class="sw d"></i>읽음</span><span><i class="sw" style="background:linear-gradient(to top,var(--sage) 40%,var(--paper) 40%)"></i>일부 읽음</span><span><i class="sw t"></i>읽을 차례</span></div><div class="rows">`;
- for(let r=0;r<N/10;r++){
-  const g=a=>`<div class="g5">${Array.from({length:5},(_,k)=>{const n=a+k,c=done(n)?'d':(mask(n)?'p':'');return `<button class="cell ${c}${n===nx?' t':''}${n===sel?' sel':''}" data-sel="${n}" aria-label="${n}일째${done(n)?' 읽음':''}">${n}</button>`}).join('')}</div>`;
-  h+=`<div class="wk"><span class="l">${r*10+1}–${r*10+10}일째</span>${g(r*10+1)}${g(r*10+6)}</div>`;
- }
- $('#planBox').innerHTML=h+'</div>';
-}
-const segs=(key,list)=>`<div class="seg">${list.map(([v,l])=>`<button class="${S[key]===v?'on':''}" data-set="${key}" data-val="${v}">${l}</button>`).join('')}</div>`;
-function code(){let x='';for(let i=1;i<=N;i++)x+=mask(i).toString(16);return `OH1.${S.start.replace(/-/g,'')}.${S.days.join('')}.${x.replace(/0+$/,'')}`}
-function renderOpts(){
- const mode=S.days.join('')==='12345'?'wd':(S.days.length===7?'all':'cu');
- $('#optsBox').innerHTML=`
- <div class="op"><h3>읽는 요일<small>쉬는 날은 계획에서 빠집니다</small></h3><div><div class="seg">${[['wd','평일 (월~금)'],['all','매일'],['cu','직접 고르기']].map(([v,l])=>`<button class="${mode===v?'on':''}" data-mode="${v}">${l}</button>`).join('')}</div>${mode==='cu'?`<div class="wd">${WD.map((w,i)=>`<button class="${S.days.includes(i)?'on':''}" data-wd="${i}" aria-label="${w}요일">${w}</button>`).join('')}</div>`:''}</div></div>
- <div class="op"><h3>시작한 날<small>1일째를 읽은 날</small></h3><div><input type="date" id="start" value="${S.start}"><p class="note">교회 읽기표는 2026년 11월 30일(월)에 시작해 평일마다 하루씩 읽습니다.<br><button class="act" data-church>교회 읽기표와 같게 맞추기</button></p></div></div>
- <div class="op"><h3>본문 보기</h3><div>${segs('lang',[['both','한글·영어 나란히'],['ko','한글만'],['en','영어만']])}</div></div>
- ${S.lang==='both'?`<div class="op"><h3>한글·영어 자리<small>읽는 중에도 ⇄ 버튼으로 바꿀 수 있습니다</small></h3><div>${segs('first',[['ko','한글 왼쪽 · 영어 오른쪽'],['en','영어 왼쪽 · 한글 오른쪽']])}<p class="note">휴대폰처럼 화면이 좁으면 왼쪽에 고른 말이 위로, 오른쪽 말이 아래로 갑니다.</p></div></div>`:''}
- <div class="op"><h3>글자 크기</h3><div>${segs('size',[[0,'보통'],[1,'크게'],[2,'아주 크게']])}<p class="prev" style="--ks:${[18,21,24][S.size]}px">태초에 하나님이 천지를 창조하시니라</p></div></div>
- <div class="op"><h3>다른 기기로 옮기기<small>로그인 없이 진도를 옮깁니다</small></h3><div><div class="code" id="code">${code()}</div><button class="act" id="copy">코드 복사</button><span class="note" id="copied"></span><p class="note">다른 휴대폰이나 컴퓨터에서 이 페이지를 열고 아래 칸에 붙여 넣으세요.</p><input type="text" id="paste" placeholder="OH1. 으로 시작하는 코드" autocomplete="off"><p class="note"><button class="act" id="apply">이 코드로 진도 가져오기</button><span id="applyMsg"></span></p></div></div>
- <div class="op"><h3>처음부터 다시</h3><div><button class="act warn" id="reset">읽은 기록 모두 지우기</button><p class="note">기록은 이 기기의 브라우저에만 저장됩니다. 브라우저 기록을 지우면 진도도 지워지니, 옮기기 코드를 따로 적어 두시면 안전합니다.</p></div></div>`;
-}
-function replan(){
- const t=today(),nx=nextDay(),target=isR(t)?nx:nx-1;
- if(target<=0){S.start=ymd(t)}else{let d=t,c=0;for(let k=0;k<1200;k++){if(isR(d)&&++c===target){S.start=ymd(d);break}d=add(d,-1)}}
- save();renderAll();
-}
-function renderAll(){renderSide();renderText();const v=route();if(v==='plan')renderPlan();if(v==='options')renderOpts()}
-function route(){const h=location.hash.slice(1);return ['read','plan','options'].includes(h)?h:'read'}
-function show(){
- const v=route();
- document.querySelectorAll('[data-view]').forEach(s=>s.classList.toggle('show',s.dataset.view===v));
- document.querySelectorAll('[data-tab]').forEach(a=>a.classList.toggle('on',a.dataset.tab===v));
- if(v==='plan')renderPlan();if(v==='options')renderOpts();if(v==='read'){renderSide();renderText()}
-}
-function go(n){cur=null;S.view=n?Math.max(1,Math.min(N,n)):null;if(S.view===nextDay())S.view=null;save();if(route()!=='read')location.hash='read';else{renderSide();renderText();window.scrollTo({top:$('main').offsetTop-10})}}
-document.addEventListener('click',e=>{
- const b=e.target.closest('button');if(!b)return;const D=b.dataset;
- if(D.jump!==undefined){const p=document.getElementById('p'+D.jump);if(p)p.scrollIntoView();return}
- if(D.go!==undefined){go(+D.go);return}
- if(D.part!==undefined){const d=viewDay(),i=+D.part;setPart(d,i,!(mask(d)>>i&1));renderSide();markParts();return}
- if(D.swap!==undefined){S.first=S.first==='ko'?'en':'ko';save();renderText();return}
- if(b.id==='dayDone'){finishDay(viewDay());return}
- if(D.replan!==undefined){replan();return}
- if(D.sel){S.sel=+D.sel;save();renderPlan();return}
- if(D.toggle){const n=+D.toggle;if(done(n)){delete S.parts[n];delete S.fin[n]}else{S.parts[n]=15;S.fin[n]=ymd(today())}save();renderPlan();renderSide();markParts();return}
- if(D.mode){S.days=D.mode==='wd'?[1,2,3,4,5]:D.mode==='all'?[0,1,2,3,4,5,6]:(S.days.length===7||S.days.join('')==='12345'?[1,3,5]:S.days);save();renderOpts();renderSide();return}
- if(D.wd!==undefined){const i=+D.wd,has=S.days.includes(i);if(has&&S.days.length===1)return;S.days=has?S.days.filter(x=>x!==i):[...S.days,i].sort();save();renderOpts();renderSide();return}
- if(D.church!==undefined){S.start=CHURCH;S.days=[1,2,3,4,5];save();renderOpts();renderSide();return}
- if(D.set){S[D.set]=D.set==='size'?+D.val:D.val;save();renderOpts();renderText();renderSide();return}
- if(b.id==='copy'){const c=code(),m=$('#copied');try{navigator.clipboard.writeText(c).then(()=>m.textContent=' 복사했습니다',()=>m.textContent=' 코드를 길게 눌러 복사하세요')}catch(x){m.textContent=' 코드를 길게 눌러 복사하세요'}return}
- if(b.id==='apply'){const v=($('#paste').value||'').trim(),m=$('#applyMsg'),p=v.split('.');
-  if(p.length<3||p[0]!=='OH1'||!/^\d{8}$/.test(p[1])||!/^[0-6]{1,7}$/.test(p[2])||(p[3]&&!/^[0-9a-f]{0,260}$/.test(p[3]))){m.textContent=' 코드가 맞지 않습니다. 다시 확인해 주세요.';return}
-  S.start=`${p[1].slice(0,4)}-${p[1].slice(4,6)}-${p[1].slice(6)}`;S.days=[...new Set(p[2].split('').map(Number))].sort();S.parts={};S.fin={};
-  (p[3]||'').split('').forEach((h,i)=>{const v=parseInt(h,16);if(v)S.parts[i+1]=v});S.view=null;cur=null;save();renderOpts();renderSide();renderText(true);$('#applyMsg').textContent=' 진도를 가져왔습니다.';return}
- if(b.id==='reset'){if(b.dataset.sure){const keep={lang:S.lang,first:S.first,size:S.size};S=Object.assign(def(),keep);cur=null;save();renderOpts();renderSide();renderText(true)}else{b.dataset.sure=1;b.textContent='정말 지울까요? 한 번 더 누르면 지워집니다'}return}
-});
-document.addEventListener('change',e=>{if(e.target.id==='start'&&e.target.value){S.start=e.target.value;save();renderSide()}});
-window.addEventListener('hashchange',show);
-show();
-}
-</script>
+<script src="/bible/plan.js?v=1"></script>
+<script src="/bible/app.js?v=1"></script>
 </body>
 </html>

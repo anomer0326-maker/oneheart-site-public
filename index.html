@@ -343,6 +343,20 @@
     .newcomer { padding: 40px 24px; }
     .newcomer h3 { font-size: 1.6rem; }
   }
+
+  /* 2026-12-02 매일 성경 읽기 (이번 주 말씀 아래) */
+  .daily { margin-top: 56px; text-align: center; }
+  .daily .sec-sub { margin-bottom: 6px; }
+  .daily-title { font-family: "Gowun Batang", serif; font-size: 1.6rem; font-weight: 700; color: var(--brown); margin: 0 0 18px; }
+  .daily-card { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 22px; max-width: 720px; margin: 0 auto; text-align: left; background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--gold); border-radius: 14px; padding: 22px 26px; color: var(--ink); transition: border-top-color .25s, transform .25s; }
+  .daily-card:hover { border-top-color: var(--accent); transform: translateY(-3px); }
+  .daily-num { font: 100 4.2rem/0.9 "Pretendard", sans-serif; color: var(--accent); min-width: 1.3em; text-align: center; font-variant-numeric: tabular-nums; }
+  .daily-body { display: flex; flex-direction: column; gap: 4px; }
+  .daily-k { font-family: "Gowun Batang", serif; font-weight: 700; color: var(--brown); font-size: 1.1rem; }
+  .daily-ref { font-size: .98rem; color: var(--ink); line-height: 1.5; }
+  .daily-note { font-size: .82rem; color: var(--brown-soft); line-height: 1.5; }
+  .daily-go { font-weight: 700; color: var(--accent); white-space: nowrap; }
+  @media(max-width:600px){ .daily-card { grid-template-columns: auto 1fr; gap: 14px; padding: 18px; } .daily-go { grid-column: 1 / -1; text-align: right; } .daily-num { font-size: 3.2rem; } }
 </style>
 </head>
 <body>
@@ -455,6 +469,29 @@
     <div style="text-align:center;">
       <a class="hero-cta" href="sermons.html" style="margin-top:32px;">지난 설교 모두 보기 →</a>
     </div>
+    <div class="daily">
+      <p class="sec-sub">Daily Bible Reading</p>
+      <h3 class="daily-title">매일 성경 읽기</h3>
+      <a class="daily-card" href="bible.html" id="dailyCard">
+        <span class="daily-num" id="dailyNum">260</span>
+        <span class="daily-body">
+          <span class="daily-k" id="dailyK">평일 260일 성경 읽기</span>
+          <span class="daily-ref" id="dailyRef">하루에 구약·신약·시편·잠언 네 곳을 함께 읽습니다</span>
+          <span class="daily-note">개역한글과 영어 BSB를 나란히 · 각자 자기 속도로</span>
+        </span>
+        <span class="daily-go">읽기 →</span>
+      </a>
+    </div>
+    <script src="bible/plan.js?v=1"></script>
+    <script>
+    (function(){try{var P=window.OHBC_PLAN;if(!P)return;var t=new Date();t=new Date(t.getFullYear(),t.getMonth(),t.getDate());
+      var s=P.start.split('-'),x=new Date(+s[0],+s[1]-1,+s[2]),c=0;for(;x<=t;x.setDate(x.getDate()+1)){var w=x.getDay();if(w>0&&w<6)c++;}
+      var wk=t.getDay()>0&&t.getDay()<6,n=wk?c:c+1;if(n<1||n>P.labels.length)return;
+      document.getElementById('dailyNum').textContent=n;
+      document.getElementById('dailyK').textContent=(wk?'오늘 교회 읽기표 · ':'월요일 교회 읽기표 · ')+n+'일째';
+      document.getElementById('dailyRef').textContent=P.labels[n-1];
+      document.getElementById('dailyCard').href='bible/day-'+('00'+n).slice(-3)+'/';}catch(e){}})();
+    </script>
   </div>
 </section>
 
