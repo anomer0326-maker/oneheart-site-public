@@ -5,6 +5,8 @@ const durl=n=>'/bible/day-'+String(n).padStart(3,'0')+'/';
 const N=260,AVAIL=260,CHURCH=window.OHBC_PLAN.start,KEY='ohbc-bible-v1';
 const PART=[['구약','Old Testament'],['신약','New Testament'],['시편','Psalms'],['잠언','Proverbs']];
 const WD=['일','월','화','수','목','금','토'];
+const MODES=[['both','ko','한글·영어','한·영'],['both','en','영어·한글','영·한'],['en','en','영어만','영'],['ko','ko','한글만','한']];
+const SWAPT='누를 때마다 바뀝니다: 한글·영어 → 영어·한글 → 영어만 → 한글만';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
@@ -28,6 +30,8 @@ const count=(a,b,days)=>{let c=0;for(let d=new Date(a);d<=b;d=add(d,1))if((days|
 const nthDate=(from,n)=>{let d=new Date(from),c=0;for(let k=0;k<1200;k++){if(isR(d)&&++c===n)return d;d=add(d,1)}return null};
 const planDate=n=>nthDate(parse(S.start),n);
 let cur=null;
+const modeIdx=()=>S.lang==='both'?(S.first==='en'?1:0):(S.lang==='en'?2:3);
+function keepPlace(fn){let a=null,off=0;for(const v of document.querySelectorAll('#text .v')){const r=v.getBoundingClientRect();if(r.bottom>90){a=v;off=r.top;break}}fn();if(a){const r=a.getBoundingClientRect();window.scrollBy({top:r.top-off,behavior:'instant'})}}
 const viewDay=()=>cur||DAY||Math.min(nextDay(),N);
 
 function churchLine(){
@@ -64,10 +68,10 @@ function renderSide(){
  if(d!==nx&&nx<=N)h+=`<p class="viewing">지금 보시는 날은 ${d}일째입니다. 읽을 차례는 ${nx}일째입니다. <button data-go="0">읽을 차례로 가기</button></p>`;
  h+=`<p class="status">${st.m}${st.end?` 이대로 읽으시면 ${fmtY(st.end)}에 마칩니다.`:''}${st.late>0?'<button class="fix" data-replan>오늘부터 다시 맞추기</button>':''}</p>`;
  const cl=churchLine();if(cl)h+=`<p class="church">${cl}</p>`;
- if(S.lang==='both')h+=`<button class="sidesw" data-swap>⇄ 한글·영어 자리 바꾸기</button>`;
+ h+=`<button class="sidesw" data-swap title="${SWAPT}">⇄ 보기 바꾸기 · 지금 ${MODES[modeIdx()][2]}</button>`;
  h+=`<div class="daynav"><button data-go="${d-1}" ${d<=1?'disabled':''}>‹ ${d-1>0?d-1+'일째':''}</button><button data-go="${d+1}" ${d>=N?'disabled':''}>${d<N?d+1+'일째':''} ›</button></div>`;
  $('#side').innerHTML=h;
- $('#bar').innerHTML=`<b>${d}일째</b>`+PART.map((p,i)=>`<button data-jump="${i}">${ck(m>>i&1)}${p[0]}</button>`).join('')+(S.lang==='both'?'<button data-swap aria-label="한글과 영어 자리 바꾸기">⇄ 자리</button>':'');
+ $('#bar').innerHTML=`<b>${d}일째</b>`+PART.map((p,i)=>`<button data-jump="${i}">${ck(m>>i&1)}${p[0]}</button>`).join('')+`<button data-swap aria-label="보기 바꾸기" title="${SWAPT}">⇄ ${MODES[modeIdx()][3]}</button>`;
 }
 const cache={};
 async function getDay(n){if(cache[n])return cache[n];const r=await fetch(`/bible/${String(n).padStart(3,'0')}.json`);if(!r.ok)throw new Error(r.status);return cache[n]=await r.json()}
@@ -92,7 +96,7 @@ async function renderText(force){
  t.innerHTML='<p class="empty">본문을 불러오는 중입니다…</p>';
  try{
   const j=await getDay(d);if(viewDay()!==d)return;
-  t.innerHTML=`<div class="cols"><button class="swap" data-swap aria-label="한글과 영어 자리 바꾸기" title="한글과 영어 자리 바꾸기">⇄</button><span class="lk"><b>개역한글</b> 한글</span><span class="le"><b>BSB</b> English</span></div>`+j.s.map((s,i)=>`<section class="part" id="p${i}"><div class="ph"><span class="k">${s.ko}</span><span class="e">${s.en}</span><span class="r">${esc(s.ref)}</span></div>${s.chs.map(chapter).join('')}<button class="pdone" data-part="${i}"></button></section>`).join('')
+  t.innerHTML=`<div class="cols"><button class="swap" data-swap aria-label="보기 바꾸기" title="${SWAPT}">⇄</button><span class="lk"><b>개역한글</b> 한글</span><span class="le"><b>BSB</b> English</span></div>`+j.s.map((s,i)=>`<section class="part" id="p${i}"><div class="ph"><span class="k">${s.ko}</span><span class="e">${s.en}</span><span class="r">${esc(s.ref)}</span></div>${s.chs.map(chapter).join('')}<button class="pdone" data-part="${i}"></button></section>`).join('')
    +`<div class="endday"><button class="btn" id="dayDone"></button><p id="dayNote"></p></div>`+pn(d);
   markParts();
   if(d<AVAIL)getDay(d+1).catch(()=>{});
@@ -128,8 +132,8 @@ function renderOpts(){
  $('#optsBox').innerHTML=`
  <div class="op"><h3>읽는 요일<small>쉬는 날은 계획에서 빠집니다</small></h3><div><div class="seg">${[['wd','평일 (월~금)'],['all','매일'],['cu','직접 고르기']].map(([v,l])=>`<button class="${mode===v?'on':''}" data-mode="${v}">${l}</button>`).join('')}</div>${mode==='cu'?`<div class="wd">${WD.map((w,i)=>`<button class="${S.days.includes(i)?'on':''}" data-wd="${i}" aria-label="${w}요일">${w}</button>`).join('')}</div>`:''}</div></div>
  <div class="op"><h3>시작한 날<small>1일째를 읽은 날</small></h3><div><input type="date" id="start" value="${S.start}"><p class="note">교회 읽기표는 2026년 11월 30일(월)에 시작해 평일마다 하루씩 읽습니다.<br><button class="act" data-church>교회 읽기표와 같게 맞추기</button></p></div></div>
- <div class="op"><h3>본문 보기</h3><div>${segs('lang',[['both','한글·영어 나란히'],['ko','한글만'],['en','영어만']])}</div></div>
- ${S.lang==='both'?`<div class="op"><h3>한글·영어 자리<small>읽는 중에도 ⇄ 버튼으로 바꿀 수 있습니다</small></h3><div>${segs('first',[['ko','한글 왼쪽 · 영어 오른쪽'],['en','영어 왼쪽 · 한글 오른쪽']])}<p class="note">휴대폰처럼 화면이 좁으면 왼쪽에 고른 말이 위로, 오른쪽 말이 아래로 갑니다.</p></div></div>`:''}
+ <div class="op"><h3>본문 보기</h3><div>${segs('lang',[['both','한글·영어 나란히'],['ko','한글만'],['en','영어만']])}<p class="note">본문 위 ⇄ 버튼을 누를 때마다 한글·영어 → 영어·한글 → 영어만 → 한글만 순서로 바뀌고, 그다음은 다시 처음으로 돌아갑니다.</p></div></div>
+ ${S.lang==='both'?`<div class="op"><h3>한글·영어 자리<small>본문 위 ⇄ 버튼으로도 바꿀 수 있습니다</small></h3><div>${segs('first',[['ko','한글 왼쪽 · 영어 오른쪽'],['en','영어 왼쪽 · 한글 오른쪽']])}<p class="note">휴대폰처럼 화면이 좁으면 왼쪽에 고른 말이 위로, 오른쪽 말이 아래로 갑니다.</p></div></div>`:''}
  <div class="op"><h3>글자 크기</h3><div>${segs('size',[[0,'보통'],[1,'크게'],[2,'아주 크게']])}<p class="prev" style="--ks:${[18,21,24][S.size]}px">태초에 하나님이 천지를 창조하시니라</p></div></div>
  <div class="op"><h3>다른 기기로 옮기기<small>로그인 없이 진도를 옮깁니다</small></h3><div><div class="code" id="code">${code()}</div><button class="act" id="copy">코드 복사</button><span class="note" id="copied"></span><p class="note">다른 휴대폰이나 컴퓨터에서 이 페이지를 열고 아래 칸에 붙여 넣으세요.</p><input type="text" id="paste" placeholder="OH1. 으로 시작하는 코드" autocomplete="off"><p class="note"><button class="act" id="apply">이 코드로 진도 가져오기</button><span id="applyMsg"></span></p></div></div>
  <div class="op"><h3>처음부터 다시</h3><div><button class="act warn" id="reset">읽은 기록 모두 지우기</button><p class="note">기록은 이 기기의 브라우저에만 저장됩니다. 브라우저 기록을 지우면 진도도 지워지니, 옮기기 코드를 따로 적어 두시면 안전합니다.</p></div></div>`;
@@ -153,7 +157,7 @@ document.addEventListener('click',e=>{
  if(D.jump!==undefined){const p=document.getElementById('p'+D.jump);if(p)p.scrollIntoView();return}
  if(D.go!==undefined){go(+D.go);return}
  if(D.part!==undefined){const d=viewDay(),i=+D.part;setPart(d,i,!(mask(d)>>i&1));renderSide();markParts();return}
- if(D.swap!==undefined){S.first=S.first==='ko'?'en':'ko';save();renderText();return}
+ if(D.swap!==undefined){const i=(modeIdx()+1)%4;keepPlace(()=>{S.lang=MODES[i][0];S.first=MODES[i][1];save();renderText();renderSide()});return}
  if(b.id==='dayDone'){finishDay(viewDay());return}
  if(D.replan!==undefined){replan();return}
  if(D.sel){S.sel=+D.sel;save();renderPlan();return}
