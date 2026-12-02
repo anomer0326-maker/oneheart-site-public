@@ -306,7 +306,27 @@
   }
 
   let RAWDATA=null, isMember=false;
-  function onData(data){ RAWDATA=data; evaluate(); }
+  // 설교 정적 페이지 주소 (/sermons/<날짜>-<책-장>/) — build_sermons.ps1 의 SlugifyRef 와 같은 규칙 (2026-12-02)
+  function sermonSlugs(list){
+    const m={}, seen={};
+    (list||[]).slice().sort((a,b)=>b.date.localeCompare(a.date)).forEach(s=>{
+      let b=String(s.scripture_ref_en||'').split(':')[0].trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+      let sl=s.date+'-'+(b||'sermon');
+      if(seen[sl]) sl=sl+'-'+String(s.id).slice(-2);
+      m[s.id]=sl; seen[sl]=1;
+    });
+    return m;
+  }
+  // 2026-12-02: 이 슬라이드 화면의 정본 주소는 설교 정적 페이지다 — 구글이 두 주소를 한 설교로 묶게 canonical 을 단다.
+  function setCanonical(data){
+    try{
+      const sl=sermonSlugs(data.sermons)[id]; if(!sl) return;
+      let l=document.querySelector('link[rel="canonical"]');
+      if(!l){ l=document.createElement('link'); l.rel='canonical'; document.head.appendChild(l); }
+      l.href='https://oneheartchurchcolumbus.org/sermons/'+sl+'/';
+    }catch(e){}
+  }
+  function onData(data){ RAWDATA=data; setCanonical(data); evaluate(); }
   function onErr(){ stage.innerHTML='<div class="empty">설교를 불러오지 못했습니다.<br>sermons-data.js 파일이 같은 폴더에 있는지 확인해 주세요.</div>'; }
 
   function publicIds(data){

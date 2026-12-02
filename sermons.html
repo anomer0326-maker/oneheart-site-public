@@ -178,13 +178,25 @@
 
 <script src="sermons-data.js?v=2026-11-29"></script>
 <script>
-  let SERMONS = [];
+  let SERMONS = [], SLUGS = {};
+  // 설교 정적 페이지 주소 (/sermons/<날짜>-<책-장>/) — build_sermons.ps1 의 SlugifyRef 와 같은 규칙 (2026-12-02)
+  function sermonSlugs(list){
+    const m={}, seen={};
+    (list||[]).slice().sort((a,b)=>b.date.localeCompare(a.date)).forEach(s=>{
+      let b=String(s.scripture_ref_en||'').split(':')[0].trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+      let sl=s.date+'-'+(b||'sermon');
+      if(seen[sl]) sl=sl+'-'+String(s.id).slice(-2);
+      m[s.id]=sl; seen[sl]=1;
+    });
+    return m;
+  }
   const listEl = document.getElementById('list');
   const countEl = document.getElementById('count');
   const qEl = document.getElementById('q');
 
   function onData(data){
     SERMONS = (data.sermons||[]).slice().sort((a,b)=> b.date.localeCompare(a.date));
+    SLUGS = sermonSlugs(SERMONS);
     applyFilter();
   }
   function onErr(){
@@ -213,7 +225,9 @@
   }
 
   function cardHTML(s){
-    return `<a class="card" href="sermon.html?id=${encodeURIComponent(s.id)}">
+    // 2026-12-02: 카드는 설교 정적 페이지로 (구글 색인용 정본 주소). 슬라이드는 그 페이지 안의 버튼으로 간다.
+    const href = SLUGS[s.id] ? `sermons/${SLUGS[s.id]}/` : `sermon.html?id=${encodeURIComponent(s.id)}`;
+    return `<a class="card" href="${href}">
         <div class="date">${fmt(s.date)}</div>
         <div class="title">${s.title_ko}<span class="en">${s.title_en||''}</span></div>
         <div class="meta">${s.scripture_ref_ko||''}${s.scripture_ref_en? ' · '+s.scripture_ref_en:''} · ${s.preacher_ko||''}</div>

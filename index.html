@@ -593,7 +593,8 @@
          <h3>${s.title_ko}<span class="en">${s.title_en}</span></h3>
          <div class="ref">${s.scripture_ref_ko} · ${s.scripture_ref_en} · ${s.preacher_ko}</div>
          <div class="scr">${scrKo}<details class="bi-en" open><summary>영어로 보기 · Read in English</summary><div class="en">${scrEn}</div></details></div>
-         <a class="more" href="sermon.html?id=${encodeURIComponent(s.id)}">설교 슬라이드 보기 · View Sermon Slides →</a>
+         <a class="more" href="sermons/${s.date}-${(String(s.scripture_ref_en||'').split(':')[0].trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''))||'sermon'}/">설교 전문 보기 · Read the Sermon →</a>
+         <a class="more2" href="sermon.html?id=${encodeURIComponent(s.id)}">슬라이드로 보기 · View as Slides</a>
          <a class="more2" href="cards.html?id=${encodeURIComponent(s.id)}">이미지 카드 받기 ↓</a>`;
       setupBiEn();
   }

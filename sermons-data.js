@@ -1226,6 +1226,70 @@ window.SERMONS_DATA = {
           "ko": "우리가 주님의 말씀을 듣고 순종의 물을 채울 때, 주님은 우리의 순종을 은혜의 포도주로 바꾸시고, 그 기쁨을 통해 우리를 다시 예수 그리스도를 믿는 강한 믿음의 자리로 이끌어 가실 것입니다.",
           "en": "When we hear the Lord’s word and fill the jars with the water of obedience, the Lord turns our obedience into the wine of grace, and through that joy, He leads us once again into a strong and living faith in Jesus Christ."
         }
+      ],
+      "topics": [
+        {
+          "key": "joy",
+          "ko": "기쁨",
+          "en": "Joy"
+        },
+        {
+          "key": "kingdom",
+          "ko": "하나님 나라",
+          "en": "Kingdom of God"
+        },
+        {
+          "key": "faith",
+          "ko": "믿음",
+          "en": "Faith"
+        },
+        {
+          "key": "grace",
+          "ko": "은혜",
+          "en": "Grace"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 2:1–11",
+          "en": "John 2:1–11"
+        },
+        {
+          "ko": "요한복음 2:1–2",
+          "en": "John 2:1–2"
+        },
+        {
+          "ko": "요한복음 2:3",
+          "en": "John 2:3"
+        },
+        {
+          "ko": "요한복음 2:4",
+          "en": "John 2:4"
+        },
+        {
+          "ko": "요한복음 2:5",
+          "en": "John 2:5"
+        },
+        {
+          "ko": "요한복음 2:6",
+          "en": "John 2:6"
+        },
+        {
+          "ko": "요한복음 2:7",
+          "en": "John 2:7"
+        },
+        {
+          "ko": "요한복음 2:8",
+          "en": "John 2:8"
+        },
+        {
+          "ko": "요한복음 2:10",
+          "en": "John 2:10"
+        },
+        {
+          "ko": "요한복음 2:11",
+          "en": "John 2:11"
+        }
       ]
     },
     {
@@ -2570,6 +2634,131 @@ window.SERMONS_DATA = {
           "ko": "“주님 유일한 구원의 길은 주님의 십자가임을 고백합니다. 주님이 나를 살리기 위해 십자가에서 돌아가셨음을 고백합니다, 저를 죽기까지 사랑하신 하나님의 사랑으로 저는 영생을 얻었습니다. 영죽어 마땅한 나를 그럼에도 구원하신 하나님, 그럼에도 나를 지금도 붙드시는 하나님께 감사와 영광을 돌립니다. 아멘.",
           "en": "“Lord, we confess that the only way of salvation is Your cross. We confess that You died on the cross to give us life. By the love of God, who loved us even unto death, we have received eternal life. Though we deserved eternal death, God saved us even so. And even so, He holds us in His hands today. To Him be thanks and glory forever. Amen.”"
         }
+      ],
+      "topics": [
+        {
+          "key": "new-birth",
+          "ko": "거듭남",
+          "en": "New Birth"
+        },
+        {
+          "key": "cross",
+          "ko": "십자가와 속죄",
+          "en": "The Cross and Atonement"
+        },
+        {
+          "key": "love-of-god",
+          "ko": "하나님의 사랑",
+          "en": "The Love of God"
+        },
+        {
+          "key": "judgment",
+          "ko": "심판",
+          "en": "Judgment"
+        },
+        {
+          "key": "faithfulness",
+          "ko": "하나님의 신실하심",
+          "en": "Faithfulness of God"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 3:1–21",
+          "en": "John 3:1–21"
+        },
+        {
+          "ko": "에스겔 36:25",
+          "en": "Ezekiel 36:25"
+        },
+        {
+          "ko": "에스겔 36:26",
+          "en": "Ezekiel 36:26"
+        },
+        {
+          "ko": "에스겔 36:27",
+          "en": "Ezekiel 36:27"
+        },
+        {
+          "ko": "요한복음 3:1",
+          "en": "John 3:1"
+        },
+        {
+          "ko": "요한복음 3:2",
+          "en": "John 3:2"
+        },
+        {
+          "ko": "요한복음 3:3",
+          "en": "John 3:3"
+        },
+        {
+          "ko": "요한복음 3:4",
+          "en": "John 3:4"
+        },
+        {
+          "ko": "요한복음 3:5",
+          "en": "John 3:5"
+        },
+        {
+          "ko": "요한복음 3:12",
+          "en": "John 3:12"
+        },
+        {
+          "ko": "요한복음 3:13",
+          "en": "John 3:13"
+        },
+        {
+          "ko": "요한복음 3:14–15",
+          "en": "John 3:14–15"
+        },
+        {
+          "ko": "요한복음 3:16",
+          "en": "John 3:16"
+        },
+        {
+          "ko": "요한복음 3:17",
+          "en": "John 3:17"
+        },
+        {
+          "ko": "요한복음 3:18",
+          "en": "John 3:18"
+        },
+        {
+          "ko": "요한복음 3:19",
+          "en": "John 3:19"
+        },
+        {
+          "ko": "요한복음 3:20",
+          "en": "John 3:20"
+        },
+        {
+          "ko": "요한복음 3:21",
+          "en": "John 3:21"
+        },
+        {
+          "ko": "요한복음 7:51",
+          "en": "John 7:51"
+        },
+        {
+          "ko": "요한복음 19:39",
+          "en": "John 19:39"
+        },
+        {
+          "ko": "요한복음 19:40",
+          "en": "John 19:40"
+        },
+        {
+          "ko": "로마서 11:25–26",
+          "en": "Romans 11:25–26"
+        },
+        {
+          "ko": "로마서 11:29",
+          "en": "Romans 11:29"
+        },
+        {
+          "ko": "에베소서 5:13",
+          "en": "Ephesians 5:13"
+        }
       ]
     },
     {
@@ -3613,6 +3802,57 @@ window.SERMONS_DATA = {
         {
           "ko": "그리고 주님은 나의 인생을 부끄러움이 아니라 하나님의 신령한 복으로 채워주시는 것입니다.",
           "en": "And the Lord fills my life not with shame but with the spiritual blessing of God."
+        }
+      ],
+      "topics": [
+        {
+          "key": "worship",
+          "ko": "예배",
+          "en": "Worship"
+        },
+        {
+          "key": "grace",
+          "ko": "은혜",
+          "en": "Grace"
+        },
+        {
+          "key": "eternal-life",
+          "ko": "영생",
+          "en": "Eternal Life"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 4:1–26",
+          "en": "John 4:1–26"
+        },
+        {
+          "ko": "요한복음 4:4",
+          "en": "John 4:4"
+        },
+        {
+          "ko": "요한복음 4:14",
+          "en": "John 4:14"
+        },
+        {
+          "ko": "요한복음 4:20",
+          "en": "John 4:20"
+        },
+        {
+          "ko": "요한복음 4:21",
+          "en": "John 4:21"
+        },
+        {
+          "ko": "요한복음 4:23–24",
+          "en": "John 4:23–24"
+        },
+        {
+          "ko": "요한복음 4:25",
+          "en": "John 4:25"
+        },
+        {
+          "ko": "요한복음 4:26",
+          "en": "John 4:26"
         }
       ]
     },
@@ -4906,6 +5146,53 @@ window.SERMONS_DATA = {
           "ko": "예수님은 육의 목숨을 넘어서 영원한 생명, 영적인 생명인 조에를 주시는 생명의 주이십니다.",
           "en": "Jesus is the Lord of life who gives, beyond the life of the flesh, eternal life—the spiritual life, zoe."
         }
+      ],
+      "topics": [
+        {
+          "key": "faith",
+          "ko": "믿음",
+          "en": "Faith"
+        },
+        {
+          "key": "eternal-life",
+          "ko": "영생",
+          "en": "Eternal Life"
+        },
+        {
+          "key": "sabbath",
+          "ko": "안식",
+          "en": "Sabbath Rest"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 4:46–54",
+          "en": "John 4:46–54"
+        },
+        {
+          "ko": "요한복음 4:15",
+          "en": "John 4:15"
+        },
+        {
+          "ko": "요한복음 4:47",
+          "en": "John 4:47"
+        },
+        {
+          "ko": "요한복음 4:49",
+          "en": "John 4:49"
+        },
+        {
+          "ko": "요한복음 4:50",
+          "en": "John 4:50"
+        },
+        {
+          "ko": "요한복음 4:52",
+          "en": "John 4:52"
+        },
+        {
+          "ko": "요한복음 4:53",
+          "en": "John 4:53"
+        }
       ]
     },
     {
@@ -6141,6 +6428,61 @@ window.SERMONS_DATA = {
           "ko": "이제 우리는 예수 그리스도의 그 안식 안에서, 새로운 생명을 얻은 자답게 나를 향한 하나님의 뜻을 이루기 위하여 힘차게 걸어가는 저와 여러분이 되시기를 주님의 이름으로 축원합니다.",
           "en": "Now, within that rest found in Jesus Christ, as people who have received new life, may you and I walk forward with strength to fulfill the will of God for our lives. I bless you in the name of our Lord."
         }
+      ],
+      "topics": [
+        {
+          "key": "sabbath",
+          "ko": "안식",
+          "en": "Sabbath Rest"
+        },
+        {
+          "key": "law-grace",
+          "ko": "율법과 은혜",
+          "en": "Law and Grace"
+        },
+        {
+          "key": "restoration",
+          "ko": "회복",
+          "en": "Restoration"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 5:1–18",
+          "en": "John 5:1–18"
+        },
+        {
+          "ko": "요한복음 5:5–6",
+          "en": "John 5:5–6"
+        },
+        {
+          "ko": "요한복음 5:7",
+          "en": "John 5:7"
+        },
+        {
+          "ko": "요한복음 5:8",
+          "en": "John 5:8"
+        },
+        {
+          "ko": "요한복음 5:9",
+          "en": "John 5:9"
+        },
+        {
+          "ko": "요한복음 5:10",
+          "en": "John 5:10"
+        },
+        {
+          "ko": "요한복음 5:12",
+          "en": "John 5:12"
+        },
+        {
+          "ko": "요한복음 5:17",
+          "en": "John 5:17"
+        },
+        {
+          "ko": "요한복음 5:39–40",
+          "en": "John 5:39–40"
+        }
       ]
     },
     {
@@ -7056,6 +7398,58 @@ window.SERMONS_DATA = {
           "ko": "하나님께서는 우리의 겨자씨같은 믿음을 사용하셔서 이 세상을 바꾸시고 우리의 인생을 바꾸시기 때문입니다.",
           "en": "For God uses our mustard-seed faith to change this world and to change our lives."
         }
+      ],
+      "topics": [
+        {
+          "key": "discipleship",
+          "ko": "제자도",
+          "en": "Discipleship"
+        },
+        {
+          "key": "union",
+          "ko": "그리스도와의 연합",
+          "en": "Union with Christ"
+        },
+        {
+          "key": "faith",
+          "ko": "믿음",
+          "en": "Faith"
+        },
+        {
+          "key": "eternal-life",
+          "ko": "영생",
+          "en": "Eternal Life"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 6:1–69",
+          "en": "John 6:1–69"
+        },
+        {
+          "ko": "요한복음 6:1–15",
+          "en": "John 6:1–15"
+        },
+        {
+          "ko": "요한복음 6:16–21",
+          "en": "John 6:16–21"
+        },
+        {
+          "ko": "요한복음 6:26–29",
+          "en": "John 6:26–29"
+        },
+        {
+          "ko": "요한복음 6:35",
+          "en": "John 6:35"
+        },
+        {
+          "ko": "요한복음 6:48–58",
+          "en": "John 6:48–58"
+        },
+        {
+          "ko": "요한복음 6:60–69",
+          "en": "John 6:60–69"
+        }
       ]
     },
     {
@@ -7860,6 +8254,86 @@ window.SERMONS_DATA = {
         {
           "ko": "우리 평생의 고백이 다윗과 같이 “내 영혼아 여호와를 송축하라”는 승리의 외침이 되기를, 그리고 우리 주 예수 그리스도의 영광만이 우리 삶에 가득하기를 간절히 축원합니다. 아멘.",
           "en": "May the confession of our whole life, like David’s, become a victorious cry: “Bless the LORD, O my soul.” And may the glory of our Lord Jesus Christ alone fill our lives. Amen."
+        }
+      ],
+      "topics": [
+        {
+          "key": "discernment",
+          "ko": "분별",
+          "en": "Discernment"
+        },
+        {
+          "key": "glory",
+          "ko": "하나님의 영광",
+          "en": "Glory of God"
+        },
+        {
+          "key": "spirit",
+          "ko": "성령",
+          "en": "The Holy Spirit"
+        },
+        {
+          "key": "sanctification",
+          "ko": "성화",
+          "en": "Sanctification"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 7:16–18",
+          "en": "John 7:16–18"
+        },
+        {
+          "ko": "시편 103:1",
+          "en": "Psalm 103:1"
+        },
+        {
+          "ko": "시편 103:2",
+          "en": "Psalm 103:2"
+        },
+        {
+          "ko": "시편 103:3",
+          "en": "Psalm 103:3"
+        },
+        {
+          "ko": "시편 103:4",
+          "en": "Psalm 103:4"
+        },
+        {
+          "ko": "시편 103:5",
+          "en": "Psalm 103:5"
+        },
+        {
+          "ko": "시편 103:6",
+          "en": "Psalm 103:6"
+        },
+        {
+          "ko": "요한복음 7:1",
+          "en": "John 7:1"
+        },
+        {
+          "ko": "요한복음 7:3–4",
+          "en": "John 7:3–4"
+        },
+        {
+          "ko": "요한복음 7:5",
+          "en": "John 7:5"
+        },
+        {
+          "ko": "요한복음 7:12",
+          "en": "John 7:12"
+        },
+        {
+          "ko": "요한복음 7:16–17",
+          "en": "John 7:16–17"
+        },
+        {
+          "ko": "요한복음 7:18",
+          "en": "John 7:18"
+        },
+        {
+          "ko": "요한복음 7:37–38",
+          "en": "John 7:37–38"
         }
       ]
     },
@@ -8725,6 +9199,50 @@ window.SERMONS_DATA = {
         {
           "ko": "이 복된 양심의 법을 따라 살아가는 저와 여러분이 되시기를 주님의 이름으로 축원합니다.",
           "en": "I pray in the name of the Lord that all of you will live by this blessed Law of Conscience. Amen."
+        }
+      ],
+      "topics": [
+        {
+          "key": "conscience",
+          "ko": "양심",
+          "en": "Conscience"
+        },
+        {
+          "key": "law-grace",
+          "ko": "율법과 은혜",
+          "en": "Law and Grace"
+        },
+        {
+          "key": "judgment",
+          "ko": "심판",
+          "en": "Judgment"
+        },
+        {
+          "key": "grace",
+          "ko": "은혜",
+          "en": "Grace"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 8:1–11",
+          "en": "John 8:1–11"
+        },
+        {
+          "ko": "요한복음 8:6–8",
+          "en": "John 8:6–8"
+        },
+        {
+          "ko": "요한복음 8:7–9",
+          "en": "John 8:7–9"
+        },
+        {
+          "ko": "요한복음 8:11",
+          "en": "John 8:11"
+        },
+        {
+          "ko": "로마서 8:7",
+          "en": "Romans 8:7"
         }
       ]
     },
@@ -9606,6 +10124,57 @@ window.SERMONS_DATA = {
         {
           "ko": "혼돈을 뚫고 신성한 질서를 세워가는 여러분의 가정을 통해, 하나님의 나라가 이 땅에 찬란하게 임할 것입니다.",
           "en": "Through your home, which pierces the chaos to establish a holy order, the kingdom of God will come gloriously upon this earth."
+        }
+      ],
+      "topics": [
+        {
+          "key": "marriage",
+          "ko": "결혼",
+          "en": "Marriage"
+        },
+        {
+          "key": "sanctification",
+          "ko": "성화",
+          "en": "Sanctification"
+        },
+        {
+          "key": "suffering",
+          "ko": "고난",
+          "en": "Suffering"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "고린도전서 7:14",
+          "en": "1 Corinthians 7:14"
+        },
+        {
+          "ko": "창세기 2:24",
+          "en": "Genesis 2:24"
+        },
+        {
+          "ko": "욥기 2:9",
+          "en": "Job 2:9"
+        },
+        {
+          "ko": "욥기 42:12",
+          "en": "Job 42:12"
+        },
+        {
+          "ko": "욥기 42:15",
+          "en": "Job 42:15"
+        },
+        {
+          "ko": "사도행전 18:2–3",
+          "en": "Acts 18:2–3"
+        },
+        {
+          "ko": "사도행전 18:26",
+          "en": "Acts 18:26"
+        },
+        {
+          "ko": "에베소서 5:25",
+          "en": "Ephesians 5:25"
         }
       ]
     },
@@ -10493,6 +11062,41 @@ window.SERMONS_DATA = {
         {
           "ko": "그 빛의 연대기를 함께 써 내려가는 복된 성도들이 되시기를 주님의 이름으로 축원합니다.",
           "en": "I pray in the name of the Lord that you will become blessed believers who write this chronicle of light together with Him."
+        }
+      ],
+      "topics": [
+        {
+          "key": "worship",
+          "ko": "예배",
+          "en": "Worship"
+        },
+        {
+          "key": "faith",
+          "ko": "믿음",
+          "en": "Faith"
+        },
+        {
+          "key": "revelation",
+          "ko": "계시",
+          "en": "Revelation"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 9:1–41",
+          "en": "John 9:1–41"
+        },
+        {
+          "ko": "요한복음 9:1–7",
+          "en": "John 9:1–7"
+        },
+        {
+          "ko": "요한복음 9:8–34",
+          "en": "John 9:8–34"
+        },
+        {
+          "ko": "요한복음 9:35–41",
+          "en": "John 9:35–41"
         }
       ]
     },
@@ -11802,6 +12406,58 @@ window.SERMONS_DATA = {
           "ko": "여러분을 그 손에서 빼앗을 수 없습니다.",
           "en": "can snatch you out of His hand."
         }
+      ],
+      "topics": [
+        {
+          "key": "shepherd",
+          "ko": "선한 목자",
+          "en": "The Good Shepherd"
+        },
+        {
+          "key": "eternal-life",
+          "ko": "영생",
+          "en": "Eternal Life"
+        },
+        {
+          "key": "assurance",
+          "ko": "믿음의 확신",
+          "en": "Assurance of Faith"
+        },
+        {
+          "key": "cross",
+          "ko": "십자가와 속죄",
+          "en": "The Cross and Atonement"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 10:1–42",
+          "en": "John 10:1–42"
+        },
+        {
+          "ko": "요한복음 10:1–15",
+          "en": "John 10:1–15"
+        },
+        {
+          "ko": "요한복음 10:18",
+          "en": "John 10:18"
+        },
+        {
+          "ko": "요한복음 10:27",
+          "en": "John 10:27"
+        },
+        {
+          "ko": "요한복음 10:28",
+          "en": "John 10:28"
+        },
+        {
+          "ko": "요한복음 10:29",
+          "en": "John 10:29"
+        },
+        {
+          "ko": "요한복음 10:30",
+          "en": "John 10:30"
+        }
       ]
     },
     {
@@ -12671,6 +13327,50 @@ window.SERMONS_DATA = {
         {
           "ko": "생명의 주님과 함께 부활의 승리 행진을 시작하는 여러분이 되시기를 주님의 이름으로 간절히 축원합니다.",
           "en": "In the name of the Lord, I earnestly pray that you will begin the victorious march of resurrection together with the Lord of life."
+        }
+      ],
+      "topics": [
+        {
+          "key": "resurrection",
+          "ko": "부활",
+          "en": "Resurrection"
+        },
+        {
+          "key": "death",
+          "ko": "죽음",
+          "en": "Death"
+        },
+        {
+          "key": "suffering",
+          "ko": "고난",
+          "en": "Suffering"
+        },
+        {
+          "key": "love-of-god",
+          "ko": "하나님의 사랑",
+          "en": "The Love of God"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 11:1–45",
+          "en": "John 11:1–45"
+        },
+        {
+          "ko": "요한복음 10:17–18",
+          "en": "John 10:17–18"
+        },
+        {
+          "ko": "요한복음 11:1–16",
+          "en": "John 11:1–16"
+        },
+        {
+          "ko": "요한복음 11:17–37",
+          "en": "John 11:17–37"
+        },
+        {
+          "ko": "요한복음 11:38–45",
+          "en": "John 11:38–45"
         }
       ]
     },
@@ -13847,6 +14547,40 @@ window.SERMONS_DATA = {
           "ko": "그 홀로 가신 길이 오늘 우리의 생명입니다!",
           "en": "The path He walked alone is our life today!"
         }
+      ],
+      "topics": [
+        {
+          "key": "cross",
+          "ko": "십자가와 속죄",
+          "en": "The Cross and Atonement"
+        },
+        {
+          "key": "discipleship",
+          "ko": "제자도",
+          "en": "Discipleship"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 12:24–25",
+          "en": "John 12:24–25"
+        },
+        {
+          "ko": "스가랴 9:9",
+          "en": "Zechariah 9:9"
+        },
+        {
+          "ko": "요한복음 12:1–11",
+          "en": "John 12:1–11"
+        },
+        {
+          "ko": "요한복음 12:12–22",
+          "en": "John 12:12–22"
+        },
+        {
+          "ko": "요한복음 12:23–43",
+          "en": "John 12:23–43"
+        }
       ]
     },
     {
@@ -14952,6 +15686,41 @@ window.SERMONS_DATA = {
         {
           "ko": "이 흔들리지 않는 진리에 대한 확신이 여러분을 어떠한 밤 속에서도 승리하게 할 것입니다.",
           "en": "It is confidence in this unshakable truth that will carry you to victory through every kind of night.”"
+        }
+      ],
+      "topics": [
+        {
+          "key": "servanthood",
+          "ko": "섬김",
+          "en": "Servanthood"
+        },
+        {
+          "key": "love-of-god",
+          "ko": "하나님의 사랑",
+          "en": "The Love of God"
+        },
+        {
+          "key": "sanctification",
+          "ko": "성화",
+          "en": "Sanctification"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 13:1–38",
+          "en": "John 13:1–38"
+        },
+        {
+          "ko": "요한복음 13:1–5",
+          "en": "John 13:1–5"
+        },
+        {
+          "ko": "요한복음 13:6–17",
+          "en": "John 13:6–17"
+        },
+        {
+          "ko": "요한복음 13:31–38",
+          "en": "John 13:31–38"
         }
       ]
     },
@@ -16387,6 +17156,94 @@ window.SERMONS_DATA = {
           "ko": "아멘.",
           "en": "Amen."
         }
+      ],
+      "topics": [
+        {
+          "key": "union",
+          "ko": "그리스도와의 연합",
+          "en": "Union with Christ"
+        },
+        {
+          "key": "spirit",
+          "ko": "성령",
+          "en": "The Holy Spirit"
+        },
+        {
+          "key": "fear",
+          "ko": "두려움",
+          "en": "Fear"
+        },
+        {
+          "key": "knowing-god",
+          "ko": "하나님을 아는 지식",
+          "en": "Knowledge of God"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 14:1–21",
+          "en": "John 14:1–21"
+        },
+        {
+          "ko": "요한복음 11:16",
+          "en": "John 11:16"
+        },
+        {
+          "ko": "요한복음 14:1",
+          "en": "John 14:1"
+        },
+        {
+          "ko": "요한복음 14:5",
+          "en": "John 14:5"
+        },
+        {
+          "ko": "요한복음 14:6",
+          "en": "John 14:6"
+        },
+        {
+          "ko": "요한복음 14:8",
+          "en": "John 14:8"
+        },
+        {
+          "ko": "요한복음 14:9",
+          "en": "John 14:9"
+        },
+        {
+          "ko": "요한복음 14:10",
+          "en": "John 14:10"
+        },
+        {
+          "ko": "요한복음 14:12",
+          "en": "John 14:12"
+        },
+        {
+          "ko": "요한복음 14:15",
+          "en": "John 14:15"
+        },
+        {
+          "ko": "요한복음 14:16",
+          "en": "John 14:16"
+        },
+        {
+          "ko": "요한복음 14:17",
+          "en": "John 14:17"
+        },
+        {
+          "ko": "요한복음 14:20",
+          "en": "John 14:20"
+        },
+        {
+          "ko": "요한복음 14:21",
+          "en": "John 14:21"
+        },
+        {
+          "ko": "요한복음 17:21",
+          "en": "John 17:21"
+        },
+        {
+          "ko": "히브리서 10:20",
+          "en": "Hebrews 10:20"
+        }
       ]
     },
     {
@@ -17530,6 +18387,65 @@ window.SERMONS_DATA = {
           "ko": "내가 이것을 너희에게 이름은 내 기쁨이 너희 안에 있어 너희 기쁨을 충만하게 하려 함이라 (요한복음 15:11)",
           "en": "“I have told you this so that my joy may be in you and that your joy may be complete.” John 15:11, NIV"
         }
+      ],
+      "topics": [
+        {
+          "key": "union",
+          "ko": "그리스도와의 연합",
+          "en": "Union with Christ"
+        },
+        {
+          "key": "joy",
+          "ko": "기쁨",
+          "en": "Joy"
+        },
+        {
+          "key": "prayer",
+          "ko": "기도",
+          "en": "Prayer"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 15:1–11",
+          "en": "John 15:1–11"
+        },
+        {
+          "ko": "이사야 5:1–2",
+          "en": "Isaiah 5:1–2"
+        },
+        {
+          "ko": "이사야 5:7",
+          "en": "Isaiah 5:7"
+        },
+        {
+          "ko": "예레미야 2:21",
+          "en": "Jeremiah 2:21"
+        },
+        {
+          "ko": "요한복음 10:30",
+          "en": "John 10:30"
+        },
+        {
+          "ko": "요한복음 14:9",
+          "en": "John 14:9"
+        },
+        {
+          "ko": "요한복음 15:1–3",
+          "en": "John 15:1–3"
+        },
+        {
+          "ko": "요한복음 15:4–6",
+          "en": "John 15:4–6"
+        },
+        {
+          "ko": "요한복음 15:7–11",
+          "en": "John 15:7–11"
+        },
+        {
+          "ko": "에베소서 5:26",
+          "en": "Ephesians 5:26"
+        }
       ]
     },
     {
@@ -18630,6 +19546,62 @@ window.SERMONS_DATA = {
         {
           "ko": "아멘. 기도하겠습니다.",
           "en": "Amen. Let us pray."
+        }
+      ],
+      "topics": [
+        {
+          "key": "love-one-another",
+          "ko": "서로 사랑",
+          "en": "Love One Another"
+        },
+        {
+          "key": "prayer",
+          "ko": "기도",
+          "en": "Prayer"
+        },
+        {
+          "key": "trinity",
+          "ko": "삼위일체",
+          "en": "Trinity"
+        },
+        {
+          "key": "faith",
+          "ko": "믿음",
+          "en": "Faith"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 15:12–17",
+          "en": "John 15:12–17"
+        },
+        {
+          "ko": "창세기 18:17",
+          "en": "Genesis 18:17"
+        },
+        {
+          "ko": "출애굽기 33:11",
+          "en": "Exodus 33:11"
+        },
+        {
+          "ko": "요한복음 15:8",
+          "en": "John 15:8"
+        },
+        {
+          "ko": "요한복음 15:12–13",
+          "en": "John 15:12–13"
+        },
+        {
+          "ko": "요한복음 15:14–15",
+          "en": "John 15:14–15"
+        },
+        {
+          "ko": "요한복음 15:16–17",
+          "en": "John 15:16–17"
+        },
+        {
+          "ko": "고린도후서 2:15",
+          "en": "2 Corinthians 2:15"
         }
       ]
     },
@@ -19999,6 +20971,46 @@ window.SERMONS_DATA = {
           "ko": "그것이 오늘 우리에게 주신 사명입니다.",
           "en": "That is the mission given to us today."
         }
+      ],
+      "topics": [
+        {
+          "key": "persecution",
+          "ko": "세상의 미움",
+          "en": "Hatred of the World"
+        },
+        {
+          "key": "spirit",
+          "ko": "성령",
+          "en": "The Holy Spirit"
+        },
+        {
+          "key": "sin",
+          "ko": "죄",
+          "en": "Sin"
+        },
+        {
+          "key": "love-of-god",
+          "ko": "하나님의 사랑",
+          "en": "The Love of God"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 15:18–27",
+          "en": "John 15:18–27"
+        },
+        {
+          "ko": "요한복음 15:18–21",
+          "en": "John 15:18–21"
+        },
+        {
+          "ko": "요한복음 15:22–25",
+          "en": "John 15:22–25"
+        },
+        {
+          "ko": "요한복음 15:26–27",
+          "en": "John 15:26–27"
+        }
       ]
     },
     {
@@ -21120,6 +22132,62 @@ window.SERMONS_DATA = {
         {
           "ko": "아 멘.",
           "en": "Amen."
+        }
+      ],
+      "topics": [
+        {
+          "key": "suffering",
+          "ko": "고난",
+          "en": "Suffering"
+        },
+        {
+          "key": "spirit",
+          "ko": "성령",
+          "en": "The Holy Spirit"
+        },
+        {
+          "key": "judgment",
+          "ko": "심판",
+          "en": "Judgment"
+        },
+        {
+          "key": "victory",
+          "ko": "그리스도의 승리",
+          "en": "Victory of Christ"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 16장",
+          "en": "John 16"
+        },
+        {
+          "ko": "요한복음 3:36",
+          "en": "John 3:36"
+        },
+        {
+          "ko": "요한복음 16:7",
+          "en": "John 16:7"
+        },
+        {
+          "ko": "요한복음 16:8",
+          "en": "John 16:8"
+        },
+        {
+          "ko": "요한복음 16:11",
+          "en": "John 16:11"
+        },
+        {
+          "ko": "요한복음 16:24",
+          "en": "John 16:24"
+        },
+        {
+          "ko": "요한복음 16:33",
+          "en": "John 16:33"
+        },
+        {
+          "ko": "사도행전 7:60",
+          "en": "Acts 7:60"
         }
       ]
     },
@@ -22467,6 +23535,70 @@ window.SERMONS_DATA = {
           "ko": "아멘.",
           "en": "Amen."
         }
+      ],
+      "topics": [
+        {
+          "key": "second-coming",
+          "ko": "재림과 종말",
+          "en": "Second Coming"
+        },
+        {
+          "key": "cross",
+          "ko": "십자가와 속죄",
+          "en": "The Cross and Atonement"
+        },
+        {
+          "key": "trinity",
+          "ko": "삼위일체",
+          "en": "Trinity"
+        },
+        {
+          "key": "suffering",
+          "ko": "고난",
+          "en": "Suffering"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 17:11",
+          "en": "John 17:11"
+        },
+        {
+          "ko": "마태복음 24:14",
+          "en": "Matthew 24:14"
+        },
+        {
+          "ko": "요한복음 17:4",
+          "en": "John 17:4"
+        },
+        {
+          "ko": "요한복음 17:6",
+          "en": "John 17:6"
+        },
+        {
+          "ko": "요한복음 17:15",
+          "en": "John 17:15"
+        },
+        {
+          "ko": "요한복음 17:18",
+          "en": "John 17:18"
+        },
+        {
+          "ko": "요한복음 17:21",
+          "en": "John 17:21"
+        },
+        {
+          "ko": "요한복음 17:24",
+          "en": "John 17:24"
+        },
+        {
+          "ko": "요한복음 17:26",
+          "en": "John 17:26"
+        },
+        {
+          "ko": "로마서 8:17",
+          "en": "Romans 8:17"
+        }
       ]
     },
     {
@@ -22837,6 +23969,46 @@ window.SERMONS_DATA = {
           "ko": "— 아멘 —",
           "en": "— Amen —"
         }
+      ],
+      "topics": [
+        {
+          "key": "sovereignty",
+          "ko": "하나님의 주권",
+          "en": "Sovereignty of God"
+        },
+        {
+          "key": "cross",
+          "ko": "십자가와 속죄",
+          "en": "The Cross and Atonement"
+        },
+        {
+          "key": "restoration",
+          "ko": "회복",
+          "en": "Restoration"
+        },
+        {
+          "key": "victory",
+          "ko": "그리스도의 승리",
+          "en": "Victory of Christ"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 18:1–40",
+          "en": "John 18:1–40"
+        },
+        {
+          "ko": "요한복음 18:6",
+          "en": "John 18:6"
+        },
+        {
+          "ko": "요한복음 18:18",
+          "en": "John 18:18"
+        },
+        {
+          "ko": "요한복음 18:38",
+          "en": "John 18:38"
+        }
       ]
     },
     {
@@ -23130,6 +24302,117 @@ window.SERMONS_DATA = {
         {
           "ko": "우리 주님의 은혜의 법정에서 주를 믿는 우리를 향해 선포되는 최종 판결은 언제나 이것입니다. “무죄, 그리고 영원한 자유!” 어린 양 예수 그리스도가 흘리신 그 보배로운 피로 말미암아, 우리는 영원히 무죄요 온전한 자유함을 입었습니다. 이 복되고 감격스러운 십자가의 판결이 오늘 이 자리의 우리 모두에게 임하기를 우리 주 예수 그리스도의 이름으로 간절히 축원합니다. 아멘.",
           "en": "In the courtroom of grace of our Lord, the final verdict declared over us who believe in Him is always this: “Not guilty—and eternal freedom!” Because of the precious blood that the Lamb, Jesus Christ, shed, we have been clothed with eternal innocence and complete freedom. I earnestly pray, in the name of our Lord Jesus Christ, that this blessed and moving verdict of the cross may come upon all of us gathered here today. Amen."
+        }
+      ],
+      "topics": [
+        {
+          "key": "cross",
+          "ko": "십자가와 속죄",
+          "en": "The Cross and Atonement"
+        },
+        {
+          "key": "judgment",
+          "ko": "심판",
+          "en": "Judgment"
+        },
+        {
+          "key": "grace",
+          "ko": "은혜",
+          "en": "Grace"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 19:1–30",
+          "en": "John 19:1–30"
+        },
+        {
+          "ko": "창세기 3:18",
+          "en": "Genesis 3:18"
+        },
+        {
+          "ko": "이사야 53:7",
+          "en": "Isaiah 53:7"
+        },
+        {
+          "ko": "마태복음 13:30",
+          "en": "Matthew 13:30"
+        },
+        {
+          "ko": "마태복음 13:39",
+          "en": "Matthew 13:39"
+        },
+        {
+          "ko": "요한복음 1:11",
+          "en": "John 1:11"
+        },
+        {
+          "ko": "요한복음 1:29",
+          "en": "John 1:29"
+        },
+        {
+          "ko": "요한복음 3:18",
+          "en": "John 3:18"
+        },
+        {
+          "ko": "요한복음 3:20",
+          "en": "John 3:20"
+        },
+        {
+          "ko": "요한복음 12:31",
+          "en": "John 12:31"
+        },
+        {
+          "ko": "요한복음 18:38",
+          "en": "John 18:38"
+        },
+        {
+          "ko": "요한복음 19:4",
+          "en": "John 19:4"
+        },
+        {
+          "ko": "요한복음 19:5",
+          "en": "John 19:5"
+        },
+        {
+          "ko": "요한복음 19:6",
+          "en": "John 19:6"
+        },
+        {
+          "ko": "요한복음 19:7",
+          "en": "John 19:7"
+        },
+        {
+          "ko": "요한복음 19:11",
+          "en": "John 19:11"
+        },
+        {
+          "ko": "요한복음 19:12",
+          "en": "John 19:12"
+        },
+        {
+          "ko": "요한복음 19:14",
+          "en": "John 19:14"
+        },
+        {
+          "ko": "요한복음 19:15",
+          "en": "John 19:15"
+        },
+        {
+          "ko": "요한복음 19:30",
+          "en": "John 19:30"
+        },
+        {
+          "ko": "고린도전서 2:8",
+          "en": "1 Corinthians 2:8"
+        },
+        {
+          "ko": "골로새서 2:15",
+          "en": "Colossians 2:15"
+        },
+        {
+          "ko": "베드로전서 1:20",
+          "en": "1 Peter 1:20"
         }
       ]
     },
@@ -23579,6 +24862,77 @@ window.SERMONS_DATA = {
           "ko": "\"내가 주를 보았다 하고 또 주께서 자기에게 이렇게 말씀하셨다.\" 이 고백이 한마음교회의 고백이 되고, 이 교회가 선 자리를 넘어 세상 끝까지 달려가는 부활의 소식이 되기를, 주님의 이름으로 축원합니다. 아멘.",
           "en": "“I have seen the Lord, and He said these things to her.” May this confession become the confession of One Heart Church, and may it become news of the resurrection that runs beyond the place where this church stands, to the ends of the earth. In the name of the Lord I bless you. Amen."
         }
+      ],
+      "topics": [
+        {
+          "key": "resurrection",
+          "ko": "부활",
+          "en": "Resurrection"
+        },
+        {
+          "key": "faith",
+          "ko": "믿음",
+          "en": "Faith"
+        },
+        {
+          "key": "grace",
+          "ko": "은혜",
+          "en": "Grace"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 20:1–18",
+          "en": "John 20:1–18"
+        },
+        {
+          "ko": "요한복음 10:3–4",
+          "en": "John 10:3–4"
+        },
+        {
+          "ko": "요한복음 16:7",
+          "en": "John 16:7"
+        },
+        {
+          "ko": "요한복음 20:1",
+          "en": "John 20:1"
+        },
+        {
+          "ko": "요한복음 20:15",
+          "en": "John 20:15"
+        },
+        {
+          "ko": "요한복음 20:16",
+          "en": "John 20:16"
+        },
+        {
+          "ko": "요한복음 20:18",
+          "en": "John 20:18"
+        },
+        {
+          "ko": "요한복음 21:15",
+          "en": "John 21:15"
+        },
+        {
+          "ko": "로마서 8:34",
+          "en": "Romans 8:34"
+        },
+        {
+          "ko": "고린도전서 13:13",
+          "en": "1 Corinthians 13:13"
+        },
+        {
+          "ko": "갈라디아서 4:9",
+          "en": "Galatians 4:9"
+        },
+        {
+          "ko": "디모데후서 2:19",
+          "en": "2 Timothy 2:19"
+        },
+        {
+          "ko": "요한일서 4:19",
+          "en": "1 John 4:19"
+        }
       ]
     },
     {
@@ -24001,6 +25355,55 @@ window.SERMONS_DATA = {
         {
           "ko": "아멘.",
           "en": "Amen."
+        }
+      ],
+      "topics": [
+        {
+          "key": "resurrection",
+          "ko": "부활",
+          "en": "Resurrection"
+        },
+        {
+          "key": "restoration",
+          "ko": "회복",
+          "en": "Restoration"
+        },
+        {
+          "key": "spirit",
+          "ko": "성령",
+          "en": "The Holy Spirit"
+        },
+        {
+          "key": "forgiveness",
+          "ko": "용서",
+          "en": "Forgiveness"
+        },
+        {
+          "key": "faith",
+          "ko": "믿음",
+          "en": "Faith"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 20:19–31",
+          "en": "John 20:19–31"
+        },
+        {
+          "ko": "요한복음 20:19",
+          "en": "John 20:19"
+        },
+        {
+          "ko": "요한복음 20:20",
+          "en": "John 20:20"
+        },
+        {
+          "ko": "요한복음 20:25",
+          "en": "John 20:25"
+        },
+        {
+          "ko": "요한복음 20:28",
+          "en": "John 20:28"
         }
       ]
     },
@@ -25728,6 +27131,49 @@ window.SERMONS_DATA = {
           "ko": "아멘.",
           "en": "Amen."
         }
+      ],
+      "topics": [
+        {
+          "key": "restoration",
+          "ko": "회복",
+          "en": "Restoration"
+        },
+        {
+          "key": "discipleship",
+          "ko": "제자도",
+          "en": "Discipleship"
+        },
+        {
+          "key": "grace",
+          "ko": "은혜",
+          "en": "Grace"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 21:1–22",
+          "en": "John 21:1–22"
+        },
+        {
+          "ko": "요한복음 21:1–3",
+          "en": "John 21:1–3"
+        },
+        {
+          "ko": "요한복음 21:4–8",
+          "en": "John 21:4–8"
+        },
+        {
+          "ko": "요한복음 21:9",
+          "en": "John 21:9"
+        },
+        {
+          "ko": "요한복음 21:15–17",
+          "en": "John 21:15–17"
+        },
+        {
+          "ko": "요한복음 21:18–22",
+          "en": "John 21:18–22"
+        }
       ]
     },
     {
@@ -26070,6 +27516,126 @@ window.SERMONS_DATA = {
           "ko": "사랑하는 형제 자매 여러분, 하나님을 떠나서는 허무했던 우리가 이제 우리 주 예수 그리스도의 십자가의 보혈로 그리스도께 연합되어, 그분의 의를 옷 입고, 겸손과 감사와 의존으로 날마다 그 포도나무에 붙은 가지로 살아가시기를, 우리 주 예수 그리스도의 이름으로 간절히 축원 드립니다. 아멘.",
           "en": "Beloved brothers and sisters, may you who were empty apart from God now, joined to Christ by the precious blood of the cross of our Lord Jesus Christ, be clothed in his righteousness, and live day by day as branches attached to that vine — in humility, gratitude, and dependence. This I earnestly bless you, in the name of our Lord Jesus Christ. Amen."
         }
+      ],
+      "topics": [
+        {
+          "key": "knowing-god",
+          "ko": "하나님을 아는 지식",
+          "en": "Knowledge of God"
+        },
+        {
+          "key": "creation",
+          "ko": "창조와 인간",
+          "en": "Creation and Humanity"
+        },
+        {
+          "key": "sin",
+          "ko": "죄",
+          "en": "Sin"
+        },
+        {
+          "key": "grace",
+          "ko": "은혜",
+          "en": "Grace"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "예레미야 9:23–24",
+          "en": "Jeremiah 9:23–24"
+        },
+        {
+          "ko": "사도행전 17:27–28",
+          "en": "Acts 17:27–28"
+        },
+        {
+          "ko": "창세기 1:27",
+          "en": "Genesis 1:27"
+        },
+        {
+          "ko": "창세기 18:27",
+          "en": "Genesis 18:27"
+        },
+        {
+          "ko": "열왕기상 19:13",
+          "en": "1 Kings 19:13"
+        },
+        {
+          "ko": "시편 130:3",
+          "en": "Psalm 130:3"
+        },
+        {
+          "ko": "잠언 9:10",
+          "en": "Proverbs 9:10"
+        },
+        {
+          "ko": "전도서 3:11",
+          "en": "Ecclesiastes 3:11"
+        },
+        {
+          "ko": "이사야 6:2",
+          "en": "Isaiah 6:2"
+        },
+        {
+          "ko": "이사야 6:5",
+          "en": "Isaiah 6:5"
+        },
+        {
+          "ko": "이사야 64:6",
+          "en": "Isaiah 64:6"
+        },
+        {
+          "ko": "예레미야 2:13",
+          "en": "Jeremiah 2:13"
+        },
+        {
+          "ko": "예레미야 17:9",
+          "en": "Jeremiah 17:9"
+        },
+        {
+          "ko": "마태복음 5:3",
+          "en": "Matthew 5:3"
+        },
+        {
+          "ko": "누가복음 5:8",
+          "en": "Luke 5:8"
+        },
+        {
+          "ko": "누가복음 15:18–19",
+          "en": "Luke 15:18–19"
+        },
+        {
+          "ko": "요한복음 11:25",
+          "en": "John 11:25"
+        },
+        {
+          "ko": "요한복음 15:5",
+          "en": "John 15:5"
+        },
+        {
+          "ko": "요한복음 17:3",
+          "en": "John 17:3"
+        },
+        {
+          "ko": "사도행전 17:28",
+          "en": "Acts 17:28"
+        },
+        {
+          "ko": "로마서 7:18",
+          "en": "Romans 7:18"
+        },
+        {
+          "ko": "고린도전서 4:7",
+          "en": "1 Corinthians 4:7"
+        },
+        {
+          "ko": "고린도후서 5:21",
+          "en": "2 Corinthians 5:21"
+        },
+        {
+          "ko": "야고보서 2:19",
+          "en": "James 2:19"
+        }
       ]
     },
     {
@@ -26393,6 +27959,158 @@ window.SERMONS_DATA = {
           "ko": "사랑하는 형제 자매 여러분, 오늘 우리는 아테네의 이름 없는 제단 앞에서 시작하여 그리스도의 얼굴 앞에 도착했습니다. 하나님은 자신을 숨기지 않으셨고, 죄인은 그 하나님에게서 숨을 수 없으며, 오직 그리스도의 피만이 우리의 양심을 씻어 살아 계신 하나님을 섬기게 한다는 것을 살펴보았습니다. 하나님은 가까이 계셨고 우리는 멀리 도망했습니다. 그러나 그리스도께서 우리를 다시 데려오셨습니다. 복음은 우리의 웃음을 빼앗지 않습니다. 억지 웃음을 걷어 내고, 용서받은 자의 참된 웃음을 돌려주는 것입니다. 하나님은 가린다고 가려지시지 않으십니다. 죄인은 도망 갈 수 없습니다. 그리스도만이 우리를 깨끗하게 하십니다. 피로 씻긴 양심으로 하나님 앞에서 참으로 웃는 저와 여러분 되시기를 우리 주 예수 그리스도의 이름으로 축원 드립니다. 아멘.",
           "en": "Beloved brothers and sisters, today we began before the nameless altar of Athens and arrived before the face of Christ. We have seen that God did not hide himself; that the sinner cannot hide from that God; and that only the blood of Christ washes our conscience so that we may serve the living God. God was near, and we ran far away. But Christ has brought us back. The gospel does not take our laughter away. It strips off the forced laugh and gives back the true laughter of the forgiven. God cannot be covered over, however hard we try. The sinner cannot run away. Only Christ makes us clean. May you and I be people who laugh truly before God, with a conscience washed in his blood. In the name of our Lord Jesus Christ I bless you. Amen."
         }
+      ],
+      "topics": [
+        {
+          "key": "conscience",
+          "ko": "양심",
+          "en": "Conscience"
+        },
+        {
+          "key": "idolatry",
+          "ko": "우상숭배",
+          "en": "Idolatry"
+        },
+        {
+          "key": "judgment",
+          "ko": "심판",
+          "en": "Judgment"
+        },
+        {
+          "key": "cross",
+          "ko": "십자가와 속죄",
+          "en": "The Cross and Atonement"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "사도행전 17:16",
+          "en": "Acts 17:16"
+        },
+        {
+          "ko": "사도행전 17:22–34",
+          "en": "Acts 17:22–34"
+        },
+        {
+          "ko": "창세기 3:8–10",
+          "en": "Genesis 3:8–10"
+        },
+        {
+          "ko": "시편 139:7",
+          "en": "Psalm 139:7"
+        },
+        {
+          "ko": "이사야 1:11",
+          "en": "Isaiah 1:11"
+        },
+        {
+          "ko": "이사야 53:5",
+          "en": "Isaiah 53:5"
+        },
+        {
+          "ko": "이사야 55:6",
+          "en": "Isaiah 55:6"
+        },
+        {
+          "ko": "이사야 57:21",
+          "en": "Isaiah 57:21"
+        },
+        {
+          "ko": "예레미야 23:24",
+          "en": "Jeremiah 23:24"
+        },
+        {
+          "ko": "다니엘 5:2–4",
+          "en": "Daniel 5:2–4"
+        },
+        {
+          "ko": "다니엘 5:6",
+          "en": "Daniel 5:6"
+        },
+        {
+          "ko": "누가복음 19:40",
+          "en": "Luke 19:40"
+        },
+        {
+          "ko": "사도행전 7:48",
+          "en": "Acts 7:48"
+        },
+        {
+          "ko": "사도행전 17:18",
+          "en": "Acts 17:18"
+        },
+        {
+          "ko": "사도행전 17:22–27",
+          "en": "Acts 17:22–27"
+        },
+        {
+          "ko": "사도행전 17:29",
+          "en": "Acts 17:29"
+        },
+        {
+          "ko": "사도행전 17:30",
+          "en": "Acts 17:30"
+        },
+        {
+          "ko": "사도행전 17:31",
+          "en": "Acts 17:31"
+        },
+        {
+          "ko": "사도행전 17:32",
+          "en": "Acts 17:32"
+        },
+        {
+          "ko": "사도행전 17:34",
+          "en": "Acts 17:34"
+        },
+        {
+          "ko": "사도행전 24:25",
+          "en": "Acts 24:25"
+        },
+        {
+          "ko": "로마서 1:18",
+          "en": "Romans 1:18"
+        },
+        {
+          "ko": "로마서 1:20",
+          "en": "Romans 1:20"
+        },
+        {
+          "ko": "로마서 1:23",
+          "en": "Romans 1:23"
+        },
+        {
+          "ko": "로마서 8:1",
+          "en": "Romans 8:1"
+        },
+        {
+          "ko": "고린도전서 1:21",
+          "en": "1 Corinthians 1:21"
+        },
+        {
+          "ko": "고린도후서 3:18",
+          "en": "2 Corinthians 3:18"
+        },
+        {
+          "ko": "고린도후서 4:6",
+          "en": "2 Corinthians 4:6"
+        },
+        {
+          "ko": "고린도후서 5:21",
+          "en": "2 Corinthians 5:21"
+        },
+        {
+          "ko": "히브리서 9:11–12",
+          "en": "Hebrews 9:11–12"
+        },
+        {
+          "ko": "히브리서 9:14",
+          "en": "Hebrews 9:14"
+        },
+        {
+          "ko": "베드로전서 3:21",
+          "en": "1 Peter 3:21"
+        }
       ]
     },
     {
@@ -26657,6 +28375,146 @@ window.SERMONS_DATA = {
         {
           "ko": "오늘 말씀 앞에서 내 마음이 굳고, 얕고, 나뉘어 있음을 보셨습니까? 스스로 고치려 하지 마십시오. 그러나 물러서지도 마십시오. “주님, 제 마음 밭을 갈아엎어 주십시오” — 이 기도를 드리는 바로 지금이, 바로 천국 말씀의 씨가 뿌려지는 때입니다. 우리의 인생을 갈아엎으셔서 좋은 밭 되게 하신 주님께서, 오늘도 우리 안에 남은 돌들을 골라내고 계십니다. 그 손길에 우리 마음을 맡겨 드리는 저와 여러분 되시기를 예수 그리스도의 이름으로 축원 드립니다.",
           "en": "Before today's word, have you seen that your heart is hard, shallow, and divided? Do not try to fix it yourself. But do not back away either. “Lord, plow up the field of my heart” — the very moment you pray this prayer is the moment the seed of the kingdom word is being sown. The Lord who plowed up our lives and made them good soil is, today too, clearing out the stones that remain in us. May you and I entrust our hearts to that hand — I bless you in the name of Jesus Christ."
+        }
+      ],
+      "topics": [
+        {
+          "key": "grace",
+          "ko": "은혜",
+          "en": "Grace"
+        },
+        {
+          "key": "sanctification",
+          "ko": "성화",
+          "en": "Sanctification"
+        },
+        {
+          "key": "scripture",
+          "ko": "성경 말씀",
+          "en": "Scripture"
+        },
+        {
+          "key": "kingdom",
+          "ko": "하나님 나라",
+          "en": "Kingdom of God"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "마태복음 13:3–9",
+          "en": "Matthew 13:3–9"
+        },
+        {
+          "ko": "출애굽기 32:5",
+          "en": "Exodus 32:5"
+        },
+        {
+          "ko": "시편 14:1",
+          "en": "Psalm 14:1"
+        },
+        {
+          "ko": "시편 50:21–23",
+          "en": "Psalm 50:21–23"
+        },
+        {
+          "ko": "전도서 3:11",
+          "en": "Ecclesiastes 3:11"
+        },
+        {
+          "ko": "예레미야 24:7",
+          "en": "Jeremiah 24:7"
+        },
+        {
+          "ko": "에스겔 36:26",
+          "en": "Ezekiel 36:26"
+        },
+        {
+          "ko": "요나 1:5",
+          "en": "Jonah 1:5"
+        },
+        {
+          "ko": "마태복음 13:3",
+          "en": "Matthew 13:3"
+        },
+        {
+          "ko": "마태복음 13:4",
+          "en": "Matthew 13:4"
+        },
+        {
+          "ko": "마태복음 13:5",
+          "en": "Matthew 13:5"
+        },
+        {
+          "ko": "마태복음 13:6",
+          "en": "Matthew 13:6"
+        },
+        {
+          "ko": "마태복음 13:7",
+          "en": "Matthew 13:7"
+        },
+        {
+          "ko": "마태복음 13:8",
+          "en": "Matthew 13:8"
+        },
+        {
+          "ko": "마태복음 13:9",
+          "en": "Matthew 13:9"
+        },
+        {
+          "ko": "마태복음 13:11",
+          "en": "Matthew 13:11"
+        },
+        {
+          "ko": "마태복음 13:19",
+          "en": "Matthew 13:19"
+        },
+        {
+          "ko": "마태복음 13:20–21",
+          "en": "Matthew 13:20–21"
+        },
+        {
+          "ko": "마태복음 13:23",
+          "en": "Matthew 13:23"
+        },
+        {
+          "ko": "사도행전 16:14",
+          "en": "Acts 16:14"
+        },
+        {
+          "ko": "로마서 1:18",
+          "en": "Romans 1:18"
+        },
+        {
+          "ko": "로마서 1:19",
+          "en": "Romans 1:19"
+        },
+        {
+          "ko": "로마서 8:7",
+          "en": "Romans 8:7"
+        },
+        {
+          "ko": "로마서 10:1–2",
+          "en": "Romans 10:1–2"
+        },
+        {
+          "ko": "고린도전서 3:5–7",
+          "en": "1 Corinthians 3:5–7"
+        },
+        {
+          "ko": "빌립보서 2:13",
+          "en": "Philippians 2:13"
+        },
+        {
+          "ko": "디모데후서 3:2–5",
+          "en": "2 Timothy 3:2–5"
+        },
+        {
+          "ko": "디도서 1:16",
+          "en": "Titus 1:16"
+        },
+        {
+          "ko": "야고보서 2:19",
+          "en": "James 2:19"
         }
       ]
     },
@@ -27405,6 +29263,118 @@ window.SERMONS_DATA = {
           "ko": "아멘.",
           "en": "Amen."
         }
+      ],
+      "topics": [
+        {
+          "key": "kingdom",
+          "ko": "하나님 나라",
+          "en": "Kingdom of God"
+        },
+        {
+          "key": "cross",
+          "ko": "십자가와 속죄",
+          "en": "The Cross and Atonement"
+        },
+        {
+          "key": "joy",
+          "ko": "기쁨",
+          "en": "Joy"
+        },
+        {
+          "key": "grace",
+          "ko": "은혜",
+          "en": "Grace"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "마태복음 13:44",
+          "en": "Matthew 13:44"
+        },
+        {
+          "ko": "시편 19:1–4",
+          "en": "Psalm 19:1–4"
+        },
+        {
+          "ko": "시편 73:25–26",
+          "en": "Psalm 73:25–26"
+        },
+        {
+          "ko": "예레미야 9:23–24",
+          "en": "Jeremiah 9:23–24"
+        },
+        {
+          "ko": "호세아 6:3",
+          "en": "Hosea 6:3"
+        },
+        {
+          "ko": "학개 1:6",
+          "en": "Haggai 1:6"
+        },
+        {
+          "ko": "마태복음 7:7–8",
+          "en": "Matthew 7:7–8"
+        },
+        {
+          "ko": "마태복음 7:21–23",
+          "en": "Matthew 7:21–23"
+        },
+        {
+          "ko": "마태복음 21:43",
+          "en": "Matthew 21:43"
+        },
+        {
+          "ko": "마가복음 10:21–22",
+          "en": "Mark 10:21–22"
+        },
+        {
+          "ko": "요한복음 17:3",
+          "en": "John 17:3"
+        },
+        {
+          "ko": "로마서 1:19",
+          "en": "Romans 1:19"
+        },
+        {
+          "ko": "로마서 1:20",
+          "en": "Romans 1:20"
+        },
+        {
+          "ko": "로마서 3:2",
+          "en": "Romans 3:2"
+        },
+        {
+          "ko": "로마서 9:32–33",
+          "en": "Romans 9:32–33"
+        },
+        {
+          "ko": "로마서 10:2–3",
+          "en": "Romans 10:2–3"
+        },
+        {
+          "ko": "고린도후서 4:6–7",
+          "en": "2 Corinthians 4:6–7"
+        },
+        {
+          "ko": "갈라디아서 4:9",
+          "en": "Galatians 4:9"
+        },
+        {
+          "ko": "에베소서 1:18",
+          "en": "Ephesians 1:18"
+        },
+        {
+          "ko": "빌립보서 3:7–8",
+          "en": "Philippians 3:7–8"
+        },
+        {
+          "ko": "골로새서 2:3",
+          "en": "Colossians 2:3"
+        },
+        {
+          "ko": "히브리서 1:1–2",
+          "en": "Hebrews 1:1–2"
+        }
       ]
     },
     {
@@ -28136,6 +30106,94 @@ window.SERMONS_DATA = {
           "ko": "사랑하는 형제 자매 여러분, 오늘 믿음으로 대답하시기를 바랍니다. \"주여, 그러하외다.\"",
           "en": "Dear brothers and sisters, may you answer today in faith: “Yes, Lord — I believe.”"
         }
+      ],
+      "topics": [
+        {
+          "key": "incarnation",
+          "ko": "성육신",
+          "en": "Incarnation"
+        },
+        {
+          "key": "death",
+          "ko": "죽음",
+          "en": "Death"
+        },
+        {
+          "key": "fear",
+          "ko": "두려움",
+          "en": "Fear"
+        },
+        {
+          "key": "cross",
+          "ko": "십자가와 속죄",
+          "en": "The Cross and Atonement"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "히브리서 2:14–15",
+          "en": "Hebrews 2:14–15"
+        },
+        {
+          "ko": "누가복음 23:43",
+          "en": "Luke 23:43"
+        },
+        {
+          "ko": "요한복음 5:24",
+          "en": "John 5:24"
+        },
+        {
+          "ko": "요한복음 11:11",
+          "en": "John 11:11"
+        },
+        {
+          "ko": "요한복음 11:25–26",
+          "en": "John 11:25–26"
+        },
+        {
+          "ko": "요한복음 11:27",
+          "en": "John 11:27"
+        },
+        {
+          "ko": "요한복음 11:33",
+          "en": "John 11:33"
+        },
+        {
+          "ko": "요한복음 11:35",
+          "en": "John 11:35"
+        },
+        {
+          "ko": "고린도전서 15:25–26",
+          "en": "1 Corinthians 15:25–26"
+        },
+        {
+          "ko": "고린도전서 15:36–37",
+          "en": "1 Corinthians 15:36–37"
+        },
+        {
+          "ko": "고린도전서 15:42–43",
+          "en": "1 Corinthians 15:42–43"
+        },
+        {
+          "ko": "빌립보서 1:23",
+          "en": "Philippians 1:23"
+        },
+        {
+          "ko": "히브리서 2:14",
+          "en": "Hebrews 2:14"
+        },
+        {
+          "ko": "히브리서 2:15",
+          "en": "Hebrews 2:15"
+        },
+        {
+          "ko": "히브리서 12:23",
+          "en": "Hebrews 12:23"
+        },
+        {
+          "ko": "요한계시록 14:13",
+          "en": "Revelation 14:13"
+        }
       ]
     },
     {
@@ -28851,6 +30909,161 @@ window.SERMONS_DATA = {
           "ko": "오늘 우리는 주님의 그 부르심에 응답하여, 만져지는 것이 아니라 우리의 심령에 들려주신 말씀을 붙들고, 흔들리지 않는 반석 위에서 구속의 노래를 증언하며 사는 저와 여러분 되시기를 우리 주 예수 그리스도의 이름으로 축원 드립니다. 아멘.",
           "en": "May you and I answer that call today — holding not to what can be touched but to the word spoken into our hearts, and living as witnesses who sing the song of redemption upon the Rock that cannot be shaken. In the name of our Lord Jesus Christ I bless you. Amen."
         }
+      ],
+      "topics": [
+        {
+          "key": "idolatry",
+          "ko": "우상숭배",
+          "en": "Idolatry"
+        },
+        {
+          "key": "cross",
+          "ko": "십자가와 속죄",
+          "en": "The Cross and Atonement"
+        },
+        {
+          "key": "faithfulness",
+          "ko": "하나님의 신실하심",
+          "en": "Faithfulness of God"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "이사야 44:8–9",
+          "en": "Isaiah 44:8–9"
+        },
+        {
+          "ko": "창세기 3:5",
+          "en": "Genesis 3:5"
+        },
+        {
+          "ko": "창세기 3:10",
+          "en": "Genesis 3:10"
+        },
+        {
+          "ko": "출애굽기 32:1",
+          "en": "Exodus 32:1"
+        },
+        {
+          "ko": "신명기 4:12",
+          "en": "Deuteronomy 4:12"
+        },
+        {
+          "ko": "사무엘상 15:15",
+          "en": "1 Samuel 15:15"
+        },
+        {
+          "ko": "사무엘상 15:23",
+          "en": "1 Samuel 15:23"
+        },
+        {
+          "ko": "열왕기하 18:4",
+          "en": "2 Kings 18:4"
+        },
+        {
+          "ko": "시편 14:1",
+          "en": "Psalm 14:1"
+        },
+        {
+          "ko": "시편 115:4–6",
+          "en": "Psalm 115:4–6"
+        },
+        {
+          "ko": "시편 115:8",
+          "en": "Psalm 115:8"
+        },
+        {
+          "ko": "전도서 3:11",
+          "en": "Ecclesiastes 3:11"
+        },
+        {
+          "ko": "이사야 43:12",
+          "en": "Isaiah 43:12"
+        },
+        {
+          "ko": "이사야 44:6",
+          "en": "Isaiah 44:6"
+        },
+        {
+          "ko": "이사야 44:8",
+          "en": "Isaiah 44:8"
+        },
+        {
+          "ko": "이사야 44:13",
+          "en": "Isaiah 44:13"
+        },
+        {
+          "ko": "이사야 44:17",
+          "en": "Isaiah 44:17"
+        },
+        {
+          "ko": "이사야 44:18",
+          "en": "Isaiah 44:18"
+        },
+        {
+          "ko": "이사야 44:20",
+          "en": "Isaiah 44:20"
+        },
+        {
+          "ko": "이사야 44:22",
+          "en": "Isaiah 44:22"
+        },
+        {
+          "ko": "이사야 44:23",
+          "en": "Isaiah 44:23"
+        },
+        {
+          "ko": "예레미야 2:13",
+          "en": "Jeremiah 2:13"
+        },
+        {
+          "ko": "마태복음 10:29",
+          "en": "Matthew 10:29"
+        },
+        {
+          "ko": "요한복음 14:6",
+          "en": "John 14:6"
+        },
+        {
+          "ko": "요한복음 16:2",
+          "en": "John 16:2"
+        },
+        {
+          "ko": "로마서 1:22",
+          "en": "Romans 1:22"
+        },
+        {
+          "ko": "로마서 1:23",
+          "en": "Romans 1:23"
+        },
+        {
+          "ko": "로마서 10:17",
+          "en": "Romans 10:17"
+        },
+        {
+          "ko": "고린도전서 10:4",
+          "en": "1 Corinthians 10:4"
+        },
+        {
+          "ko": "고린도후서 4:6",
+          "en": "2 Corinthians 4:6"
+        },
+        {
+          "ko": "디도서 1:16",
+          "en": "Titus 1:16"
+        },
+        {
+          "ko": "베드로전서 1:18–19",
+          "en": "1 Peter 1:18–19"
+        },
+        {
+          "ko": "요한계시록 1:5",
+          "en": "Revelation 1:5"
+        },
+        {
+          "ko": "요한계시록 1:17",
+          "en": "Revelation 1:17"
+        }
       ]
     },
     {
@@ -29496,6 +31709,102 @@ window.SERMONS_DATA = {
         {
           "ko": "오늘 우리 모두에게 이 은혜가 임하기를 소망합니다. 흐려진 우리 눈에 말씀의 안경을 씌우시고, 성령으로 마음의 눈을 밝혀 주시며, 마침내 우리를 먼저 찾아오신 십자가의 그 손길을 또렷이 알아보는 복된 성도님들이 다 되시기를 우리 주 예수 그리스도의 이름으로 간절히 축원합니다. 아멘.",
           "en": "I long for this grace to come upon all of us today. May God set the spectacles of his Word upon our dimmed eyes, enlighten the eyes of our hearts by the Spirit, and make every one of you blessed saints who clearly recognize the hand of the cross that came seeking us first. In the name of our Lord Jesus Christ I earnestly bless you. Amen."
+        }
+      ],
+      "topics": [
+        {
+          "key": "revelation",
+          "ko": "계시",
+          "en": "Revelation"
+        },
+        {
+          "key": "scripture",
+          "ko": "성경 말씀",
+          "en": "Scripture"
+        },
+        {
+          "key": "illumination",
+          "ko": "성령의 조명",
+          "en": "Illumination of the Spirit"
+        },
+        {
+          "key": "providence",
+          "ko": "섭리",
+          "en": "Providence"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "시편 19:1–4",
+          "en": "Psalm 19:1–4"
+        },
+        {
+          "ko": "시편 19:1",
+          "en": "Psalm 19:1"
+        },
+        {
+          "ko": "시편 19:3–4",
+          "en": "Psalm 19:3–4"
+        },
+        {
+          "ko": "시편 19:7",
+          "en": "Psalm 19:7"
+        },
+        {
+          "ko": "시편 19:8",
+          "en": "Psalm 19:8"
+        },
+        {
+          "ko": "시편 19:12",
+          "en": "Psalm 19:12"
+        },
+        {
+          "ko": "시편 19:14",
+          "en": "Psalm 19:14"
+        },
+        {
+          "ko": "누가복음 24:45",
+          "en": "Luke 24:45"
+        },
+        {
+          "ko": "요한복음 4:4",
+          "en": "John 4:4"
+        },
+        {
+          "ko": "요한복음 4:20",
+          "en": "John 4:20"
+        },
+        {
+          "ko": "요한복음 4:26",
+          "en": "John 4:26"
+        },
+        {
+          "ko": "요한복음 4:29",
+          "en": "John 4:29"
+        },
+        {
+          "ko": "요한복음 8:58",
+          "en": "John 8:58"
+        },
+        {
+          "ko": "요한복음 20:30–31",
+          "en": "John 20:30–31"
+        },
+        {
+          "ko": "로마서 1:20",
+          "en": "Romans 1:20"
+        },
+        {
+          "ko": "로마서 8:28",
+          "en": "Romans 8:28"
+        },
+        {
+          "ko": "에베소서 1:17–18",
+          "en": "Ephesians 1:17–18"
+        },
+        {
+          "ko": "히브리서 4:12–13",
+          "en": "Hebrews 4:12–13"
         }
       ]
     },
@@ -30377,6 +32686,57 @@ window.SERMONS_DATA = {
           "ko": "아멘.",
           "en": "Amen."
         }
+      ],
+      "topics": [
+        {
+          "key": "scripture",
+          "ko": "성경 말씀",
+          "en": "Scripture"
+        },
+        {
+          "key": "repentance",
+          "ko": "회개",
+          "en": "Repentance"
+        },
+        {
+          "key": "discipleship",
+          "ko": "제자도",
+          "en": "Discipleship"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "시편 119:105",
+          "en": "Psalm 119:105"
+        },
+        {
+          "ko": "이사야 53:6",
+          "en": "Isaiah 53:6"
+        },
+        {
+          "ko": "마태복음 7:13",
+          "en": "Matthew 7:13"
+        },
+        {
+          "ko": "누가복음 24:32",
+          "en": "Luke 24:32"
+        },
+        {
+          "ko": "요한복음 14:6",
+          "en": "John 14:6"
+        },
+        {
+          "ko": "사도행전 3:19",
+          "en": "Acts 3:19"
+        },
+        {
+          "ko": "로마서 10:2",
+          "en": "Romans 10:2"
+        },
+        {
+          "ko": "히브리서 12:12–13",
+          "en": "Hebrews 12:12–13"
+        }
       ]
     },
     {
@@ -31250,6 +33610,78 @@ window.SERMONS_DATA = {
           "ko": "이번 한 주간, 여러분의 믿음이 사람의 지혜 위에 서지 아니하고 오직 하나님의 능력 위에 굳게 서시기를, 그리고 우리를 깨닫게 하시고 믿게 하신 하나님께 날마다 감사하는 복된 삶이 되시기를, 우리 주 예수 그리스도의 이름으로 축원 드립니다. 아멘.",
           "en": "This week, may your faith stand firm not on human wisdom but on the power of God alone, and may your life be blessed with daily thanksgiving to the God who made us understand and made us believe. I bless you in the name of our Lord Jesus Christ. Amen."
         }
+      ],
+      "topics": [
+        {
+          "key": "assurance",
+          "ko": "믿음의 확신",
+          "en": "Assurance of Faith"
+        },
+        {
+          "key": "spirit",
+          "ko": "성령",
+          "en": "The Holy Spirit"
+        },
+        {
+          "key": "illumination",
+          "ko": "성령의 조명",
+          "en": "Illumination of the Spirit"
+        },
+        {
+          "key": "trinity",
+          "ko": "삼위일체",
+          "en": "Trinity"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "고린도전서 2:10–16",
+          "en": "1 Corinthians 2:10–16"
+        },
+        {
+          "ko": "이사야 53:5",
+          "en": "Isaiah 53:5"
+        },
+        {
+          "ko": "사도행전 17:11",
+          "en": "Acts 17:11"
+        },
+        {
+          "ko": "고린도전서 1:23–24",
+          "en": "1 Corinthians 1:23–24"
+        },
+        {
+          "ko": "고린도전서 2:2",
+          "en": "1 Corinthians 2:2"
+        },
+        {
+          "ko": "고린도전서 2:5",
+          "en": "1 Corinthians 2:5"
+        },
+        {
+          "ko": "고린도전서 2:11",
+          "en": "1 Corinthians 2:11"
+        },
+        {
+          "ko": "고린도전서 2:12",
+          "en": "1 Corinthians 2:12"
+        },
+        {
+          "ko": "고린도전서 2:13",
+          "en": "1 Corinthians 2:13"
+        },
+        {
+          "ko": "고린도전서 2:14",
+          "en": "1 Corinthians 2:14"
+        },
+        {
+          "ko": "고린도전서 2:15–16",
+          "en": "1 Corinthians 2:15–16"
+        },
+        {
+          "ko": "베드로후서 1:21",
+          "en": "2 Peter 1:21"
+        }
       ]
     },
     {
@@ -31852,6 +34284,102 @@ window.SERMONS_DATA = {
         {
           "ko": "본문 5절을 다시 읽겠습니다. \"너희 믿음이 사람의 지혜에 있지 아니하고 다만 하나님의 능력에 있게 하려 하였노라.\" 사랑하는 한마음교회 성도 여러분, 여러분의 믿음이 사람의 지혜에 있지 아니하고 다만 하나님의 능력에 있게 되시기를, 하나님의 능력의 증거가 우리의 인생을 변화시키시기를 예수 그리스도의 이름으로 축원 드립니다. 아멘.",
           "en": "Let us read verse 5 once more. \"That your faith should not stand in the wisdom of men, but in the power of God.\" Beloved members of One Heart Church, that your faith may stand not in the wisdom of men but in the power of God, and that the evidence of God's power may transform our lives, I pronounce this blessing upon you in the name of Jesus Christ. Amen."
+        }
+      ],
+      "topics": [
+        {
+          "key": "faith",
+          "ko": "믿음",
+          "en": "Faith"
+        },
+        {
+          "key": "spirit",
+          "ko": "성령",
+          "en": "The Holy Spirit"
+        },
+        {
+          "key": "gospel",
+          "ko": "복음 전파",
+          "en": "Preaching the Gospel"
+        },
+        {
+          "key": "revelation",
+          "ko": "계시",
+          "en": "Revelation"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "고린도전서 2:1–5",
+          "en": "1 Corinthians 2:1–5"
+        },
+        {
+          "ko": "마태복음 11:28",
+          "en": "Matthew 11:28"
+        },
+        {
+          "ko": "누가복음 24:26",
+          "en": "Luke 24:26"
+        },
+        {
+          "ko": "누가복음 24:32",
+          "en": "Luke 24:32"
+        },
+        {
+          "ko": "요한복음 7:17",
+          "en": "John 7:17"
+        },
+        {
+          "ko": "요한복음 10:27",
+          "en": "John 10:27"
+        },
+        {
+          "ko": "사도행전 2:37",
+          "en": "Acts 2:37"
+        },
+        {
+          "ko": "고린도전서 1:13",
+          "en": "1 Corinthians 1:13"
+        },
+        {
+          "ko": "고린도전서 2:1",
+          "en": "1 Corinthians 2:1"
+        },
+        {
+          "ko": "고린도전서 2:2",
+          "en": "1 Corinthians 2:2"
+        },
+        {
+          "ko": "고린도전서 2:3",
+          "en": "1 Corinthians 2:3"
+        },
+        {
+          "ko": "고린도전서 2:4",
+          "en": "1 Corinthians 2:4"
+        },
+        {
+          "ko": "고린도전서 2:5",
+          "en": "1 Corinthians 2:5"
+        },
+        {
+          "ko": "고린도전서 3:11",
+          "en": "1 Corinthians 3:11"
+        },
+        {
+          "ko": "고린도후서 4:7",
+          "en": "2 Corinthians 4:7"
+        },
+        {
+          "ko": "히브리서 4:12",
+          "en": "Hebrews 4:12"
+        },
+        {
+          "ko": "요한일서 5:9",
+          "en": "1 John 5:9"
+        },
+        {
+          "ko": "요한일서 5:11",
+          "en": "1 John 5:11"
         }
       ]
     },
@@ -32471,6 +34999,129 @@ window.SERMONS_DATA = {
         {
           "ko": "말씀에 신실하신 하나님께서, 자격 없는 우리를 아들의 피로 살리신 그 은혜로, 여러분 모두를 붙드시고 이끄시기를 예수 그리스도의 이름으로 축원 드립니다. 아멘.",
           "en": "May the God who is faithful to His word, by the grace that saved us who were unworthy through the blood of His Son, hold you and lead you all, and this is my prayer in the name of Jesus Christ. Amen."
+        }
+      ],
+      "topics": [
+        {
+          "key": "scripture",
+          "ko": "성경 말씀",
+          "en": "Scripture"
+        },
+        {
+          "key": "faithfulness",
+          "ko": "하나님의 신실하심",
+          "en": "Faithfulness of God"
+        },
+        {
+          "key": "providence",
+          "ko": "섭리",
+          "en": "Providence"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "출애굽기 16:2–8",
+          "en": "Exodus 16:2–8"
+        },
+        {
+          "ko": "출애굽기 16:13–20",
+          "en": "Exodus 16:13–20"
+        },
+        {
+          "ko": "출애굽기 16:35",
+          "en": "Exodus 16:35"
+        },
+        {
+          "ko": "출애굽기 16:2",
+          "en": "Exodus 16:2"
+        },
+        {
+          "ko": "출애굽기 16:3",
+          "en": "Exodus 16:3"
+        },
+        {
+          "ko": "출애굽기 16:4",
+          "en": "Exodus 16:4"
+        },
+        {
+          "ko": "출애굽기 16:7",
+          "en": "Exodus 16:7"
+        },
+        {
+          "ko": "출애굽기 16:8",
+          "en": "Exodus 16:8"
+        },
+        {
+          "ko": "출애굽기 16:13",
+          "en": "Exodus 16:13"
+        },
+        {
+          "ko": "출애굽기 16:14",
+          "en": "Exodus 16:14"
+        },
+        {
+          "ko": "출애굽기 16:15",
+          "en": "Exodus 16:15"
+        },
+        {
+          "ko": "출애굽기 16:19",
+          "en": "Exodus 16:19"
+        },
+        {
+          "ko": "출애굽기 16:20",
+          "en": "Exodus 16:20"
+        },
+        {
+          "ko": "민수기 16:28",
+          "en": "Numbers 16:28"
+        },
+        {
+          "ko": "민수기 16:29",
+          "en": "Numbers 16:29"
+        },
+        {
+          "ko": "민수기 16:30",
+          "en": "Numbers 16:30"
+        },
+        {
+          "ko": "민수기 16:31",
+          "en": "Numbers 16:31"
+        },
+        {
+          "ko": "민수기 16:32",
+          "en": "Numbers 16:32"
+        },
+        {
+          "ko": "민수기 16:33",
+          "en": "Numbers 16:33"
+        },
+        {
+          "ko": "민수기 16:41",
+          "en": "Numbers 16:41"
+        },
+        {
+          "ko": "민수기 16:46",
+          "en": "Numbers 16:46"
+        },
+        {
+          "ko": "민수기 16:47",
+          "en": "Numbers 16:47"
+        },
+        {
+          "ko": "민수기 16:48",
+          "en": "Numbers 16:48"
+        },
+        {
+          "ko": "민수기 16:49",
+          "en": "Numbers 16:49"
+        },
+        {
+          "ko": "민수기 16:50",
+          "en": "Numbers 16:50"
+        },
+        {
+          "ko": "로마서 5:8",
+          "en": "Romans 5:8"
         }
       ]
     },
@@ -33167,6 +35818,90 @@ window.SERMONS_DATA = {
           "ko": "말씀과 성령을 함께 짜서 묶으신 하나님께서, 그 말씀으로 여러분의 마음을 여시고, 그 뜻 아래 여러분을 날마다 세우시기를 예수 그리스도의 이름으로 축원 드립니다.",
           "en": "May God, who has woven the word and the Spirit together and bound them as one, open your hearts by that word and set you day by day under His will, and this I pray as a blessing upon you in the name of Jesus Christ."
         }
+      ],
+      "topics": [
+        {
+          "key": "spirit",
+          "ko": "성령",
+          "en": "The Holy Spirit"
+        },
+        {
+          "key": "scripture",
+          "ko": "성경 말씀",
+          "en": "Scripture"
+        },
+        {
+          "key": "discernment",
+          "ko": "분별",
+          "en": "Discernment"
+        },
+        {
+          "key": "illumination",
+          "ko": "성령의 조명",
+          "en": "Illumination of the Spirit"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "데살로니가전서 5:19–22",
+          "en": "1 Thessalonians 5:19–22"
+        },
+        {
+          "ko": "시편 19:7",
+          "en": "Psalm 19:7"
+        },
+        {
+          "ko": "이사야 59:21",
+          "en": "Isaiah 59:21"
+        },
+        {
+          "ko": "사도행전 16:14",
+          "en": "Acts 16:14"
+        },
+        {
+          "ko": "고린도전서 2:14",
+          "en": "1 Corinthians 2:14"
+        },
+        {
+          "ko": "고린도후서 3:6",
+          "en": "2 Corinthians 3:6"
+        },
+        {
+          "ko": "데살로니가전서 5:19",
+          "en": "1 Thessalonians 5:19"
+        },
+        {
+          "ko": "데살로니가전서 5:20",
+          "en": "1 Thessalonians 5:20"
+        },
+        {
+          "ko": "데살로니가전서 5:21",
+          "en": "1 Thessalonians 5:21"
+        },
+        {
+          "ko": "데살로니가전서 5:22",
+          "en": "1 Thessalonians 5:22"
+        },
+        {
+          "ko": "히브리서 4:12",
+          "en": "Hebrews 4:12"
+        },
+        {
+          "ko": "히브리서 4:13",
+          "en": "Hebrews 4:13"
+        },
+        {
+          "ko": "히브리서 4:14",
+          "en": "Hebrews 4:14"
+        },
+        {
+          "ko": "히브리서 4:15",
+          "en": "Hebrews 4:15"
+        },
+        {
+          "ko": "히브리서 4:16",
+          "en": "Hebrews 4:16"
+        }
       ]
     },
     {
@@ -33595,6 +36330,89 @@ window.SERMONS_DATA = {
         {
           "ko": "죽어 마땅한 우리를 오늘도 살리시는 하나님, 우리의 죄를 그냥 넘기지 않으시며 자비로 우리를 끝까지 붙드시는 그 하나님과 동행하는 한 주간이 되시기를 예수 그리스도의 이름으로 축원 드립니다.",
           "en": "May this be a week in which you walk with God — the God who keeps us alive today though we deserve to die, who does not simply let our sins pass, and who holds on to us by His mercy to the very end. I bless you in the name of Jesus Christ."
+        }
+      ],
+      "topics": [
+        {
+          "key": "mercy-justice",
+          "ko": "하나님의 자비와 공의",
+          "en": "Mercy and Justice of God"
+        },
+        {
+          "key": "cross",
+          "ko": "십자가와 속죄",
+          "en": "The Cross and Atonement"
+        },
+        {
+          "key": "judgment",
+          "ko": "심판",
+          "en": "Judgment"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "출애굽기 34:6–7",
+          "en": "Exodus 34:6–7"
+        },
+        {
+          "ko": "창세기 3:5",
+          "en": "Genesis 3:5"
+        },
+        {
+          "ko": "출애굽기 32:4–5",
+          "en": "Exodus 32:4–5"
+        },
+        {
+          "ko": "출애굽기 34:6",
+          "en": "Exodus 34:6"
+        },
+        {
+          "ko": "출애굽기 34:8–9",
+          "en": "Exodus 34:8–9"
+        },
+        {
+          "ko": "민수기 14:31",
+          "en": "Numbers 14:31"
+        },
+        {
+          "ko": "민수기 14:33",
+          "en": "Numbers 14:33"
+        },
+        {
+          "ko": "신명기 7:9",
+          "en": "Deuteronomy 7:9"
+        },
+        {
+          "ko": "신명기 30:19–20",
+          "en": "Deuteronomy 30:19–20"
+        },
+        {
+          "ko": "여호수아 1:9",
+          "en": "Joshua 1:9"
+        },
+        {
+          "ko": "시편 27:1",
+          "en": "Psalm 27:1"
+        },
+        {
+          "ko": "시편 103:8–10",
+          "en": "Psalm 103:8–10"
+        },
+        {
+          "ko": "에스겔 18:20",
+          "en": "Ezekiel 18:20"
+        },
+        {
+          "ko": "마가복음 10:18",
+          "en": "Mark 10:18"
+        },
+        {
+          "ko": "로마서 3:25–26",
+          "en": "Romans 3:25–26"
+        },
+        {
+          "ko": "로마서 5:17",
+          "en": "Romans 5:17"
         }
       ]
     },
@@ -34072,6 +36890,70 @@ window.SERMONS_DATA = {
         {
           "ko": "오늘 이 예배를 마치고 돌아가는 길에도 우리가 바라볼 분은 한 분입니다. 기다림이 길어지는 자리에서도 자신을 보이신 하나님을 의지하며, 말씀과 성령으로 그리스도를 닮아 가고, 그분을 대면할 날까지 소망 가운데 살아가는 여러분 모두 되시기를 예수 그리스도의 이름으로 축원 드립니다.",
           "en": "Even on the way home after this worship, there is only One for us to look to. I bless you in the name of Jesus Christ, that each of you may trust the God who has shown Himself even where the waiting grows long, be conformed to Christ by the word and the Spirit, and live in hope until the day you see Him face to face."
+        }
+      ],
+      "topics": [
+        {
+          "key": "idolatry",
+          "ko": "우상숭배",
+          "en": "Idolatry"
+        },
+        {
+          "key": "revelation",
+          "ko": "계시",
+          "en": "Revelation"
+        },
+        {
+          "key": "cross",
+          "ko": "십자가와 속죄",
+          "en": "The Cross and Atonement"
+        },
+        {
+          "key": "sanctification",
+          "ko": "성화",
+          "en": "Sanctification"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "출애굽기 32:1",
+          "en": "Exodus 32:1"
+        },
+        {
+          "ko": "출애굽기 25:8",
+          "en": "Exodus 25:8"
+        },
+        {
+          "ko": "출애굽기 33:14",
+          "en": "Exodus 33:14"
+        },
+        {
+          "ko": "시편 115:8",
+          "en": "Psalm 115:8"
+        },
+        {
+          "ko": "예레미야 2:13",
+          "en": "Jeremiah 2:13"
+        },
+        {
+          "ko": "요한복음 1:14",
+          "en": "John 1:14"
+        },
+        {
+          "ko": "고린도후서 3:18",
+          "en": "2 Corinthians 3:18"
+        },
+        {
+          "ko": "고린도후서 5:21",
+          "en": "2 Corinthians 5:21"
+        },
+        {
+          "ko": "베드로후서 3:9",
+          "en": "2 Peter 3:9"
+        },
+        {
+          "ko": "요한일서 3:2",
+          "en": "1 John 3:2"
         }
       ]
     },
@@ -34593,6 +37475,93 @@ window.SERMONS_DATA = {
           "ko": "창세 전부터 사랑이신 하나님께서 여러분을 그 사랑 안에 머물게 하시고, 그 사랑이 여러분을 통하여 흘러가게 하시기를 예수 그리스도의 이름으로 축원드립니다.",
           "en": "May God, who has been love since before the foundation of the world, keep you abiding in that love and let that love flow through you. I bless you in the name of Jesus Christ."
         }
+      ],
+      "topics": [
+        {
+          "key": "trinity",
+          "ko": "삼위일체",
+          "en": "Trinity"
+        },
+        {
+          "key": "love-of-god",
+          "ko": "하나님의 사랑",
+          "en": "The Love of God"
+        },
+        {
+          "key": "love-one-another",
+          "ko": "서로 사랑",
+          "en": "Love One Another"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한일서 4:7–11",
+          "en": "1 John 4:7–11"
+        },
+        {
+          "ko": "신명기 6:4",
+          "en": "Deuteronomy 6:4"
+        },
+        {
+          "ko": "요한복음 3:16",
+          "en": "John 3:16"
+        },
+        {
+          "ko": "요한복음 3:35",
+          "en": "John 3:35"
+        },
+        {
+          "ko": "요한복음 14:31",
+          "en": "John 14:31"
+        },
+        {
+          "ko": "요한복음 15:26",
+          "en": "John 15:26"
+        },
+        {
+          "ko": "요한복음 17:24",
+          "en": "John 17:24"
+        },
+        {
+          "ko": "요한복음 17:26",
+          "en": "John 17:26"
+        },
+        {
+          "ko": "사도행전 17:25",
+          "en": "Acts 17:25"
+        },
+        {
+          "ko": "로마서 5:5",
+          "en": "Romans 5:5"
+        },
+        {
+          "ko": "히브리서 1:3",
+          "en": "Hebrews 1:3"
+        },
+        {
+          "ko": "요한일서 4:7",
+          "en": "1 John 4:7"
+        },
+        {
+          "ko": "요한일서 4:8",
+          "en": "1 John 4:8"
+        },
+        {
+          "ko": "요한일서 4:9",
+          "en": "1 John 4:9"
+        },
+        {
+          "ko": "요한일서 4:10",
+          "en": "1 John 4:10"
+        },
+        {
+          "ko": "요한일서 4:11",
+          "en": "1 John 4:11"
+        },
+        {
+          "ko": "요한일서 4:16",
+          "en": "1 John 4:16"
+        }
       ]
     },
     {
@@ -34989,6 +37958,74 @@ window.SERMONS_DATA = {
         {
           "ko": "본문을 다시 들으십시오. 그 이름은 여호와 우리의 의라 일컬음을 받으리라. 여호와 우리의 의. 우리의 의는 우리에게 있지 않고 주님께 있습니다. 이것이 우리의 고백입니다. 하나님 자신의 이름을 가지신 우리 주 예수 그리스도께서 여러분을 주님의 의로 덮어 주시고, 그 이름으로 날마다 아버지께 담대히 나아가게 하시기를 예수 그리스도의 이름으로 축원 드립니다.",
           "en": "Hear the text once more. This is his name whereby he shall be called, THE LORD OUR RIGHTEOUSNESS. The LORD our righteousness. Our righteousness is not in us but in the Lord. This is our confession. May our Lord Jesus Christ, who bears God's own name, cover you with His righteousness and cause you to come boldly to the Father in that name every day. I bless you in the name of Jesus Christ."
+        }
+      ],
+      "topics": [
+        {
+          "key": "name-of-god",
+          "ko": "하나님의 이름",
+          "en": "The Name of God"
+        },
+        {
+          "key": "righteousness",
+          "ko": "그리스도의 의",
+          "en": "Righteousness of Christ"
+        },
+        {
+          "key": "christ-ot",
+          "ko": "구약 속의 그리스도",
+          "en": "Christ in the Old Testament"
+        },
+        {
+          "key": "deity",
+          "ko": "그리스도의 신성",
+          "en": "Deity of Christ"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "예레미야 23:5–6",
+          "en": "Jeremiah 23:5–6"
+        },
+        {
+          "ko": "출애굽기 3:14–15",
+          "en": "Exodus 3:14–15"
+        },
+        {
+          "ko": "이사야 9:6",
+          "en": "Isaiah 9:6"
+        },
+        {
+          "ko": "이사야 9:7",
+          "en": "Isaiah 9:7"
+        },
+        {
+          "ko": "이사야 42:8",
+          "en": "Isaiah 42:8"
+        },
+        {
+          "ko": "예레미야 23:5",
+          "en": "Jeremiah 23:5"
+        },
+        {
+          "ko": "예레미야 23:6",
+          "en": "Jeremiah 23:6"
+        },
+        {
+          "ko": "예레미야 33:15–16",
+          "en": "Jeremiah 33:15–16"
+        },
+        {
+          "ko": "마태복음 1:23",
+          "en": "Matthew 1:23"
+        },
+        {
+          "ko": "고린도전서 1:30–31",
+          "en": "1 Corinthians 1:30–31"
+        },
+        {
+          "ko": "에베소서 2:18",
+          "en": "Ephesians 2:18"
         }
       ]
     },
@@ -35975,6 +39012,171 @@ window.SERMONS_DATA = {
           "ko": "생명이신 하나님께서 여러분을 끝까지 붙드시고, 영원한 생명을 이곳에서부터 누리게 하시기를 예수 그리스도의 이름으로 축원 드립니다.",
           "en": "May God who is life hold you to the end and let you enjoy eternal life from here and now. I bless you in the name of Jesus Christ."
         }
+      ],
+      "topics": [
+        {
+          "key": "creation",
+          "ko": "창조와 인간",
+          "en": "Creation and Humanity"
+        },
+        {
+          "key": "fall",
+          "ko": "타락",
+          "en": "The Fall"
+        },
+        {
+          "key": "death",
+          "ko": "죽음",
+          "en": "Death"
+        },
+        {
+          "key": "eternal-life",
+          "ko": "영생",
+          "en": "Eternal Life"
+        },
+        {
+          "key": "grace",
+          "ko": "은혜",
+          "en": "Grace"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "에베소서 2:2–6",
+          "en": "Ephesians 2:2–6"
+        },
+        {
+          "ko": "창세기 2:15",
+          "en": "Genesis 2:15"
+        },
+        {
+          "ko": "창세기 2:16–17",
+          "en": "Genesis 2:16–17"
+        },
+        {
+          "ko": "창세기 3:4–5",
+          "en": "Genesis 3:4–5"
+        },
+        {
+          "ko": "창세기 3:9",
+          "en": "Genesis 3:9"
+        },
+        {
+          "ko": "창세기 3:17",
+          "en": "Genesis 3:17"
+        },
+        {
+          "ko": "전도서 7:29",
+          "en": "Ecclesiastes 7:29"
+        },
+        {
+          "ko": "예레미야 2:13",
+          "en": "Jeremiah 2:13"
+        },
+        {
+          "ko": "에스겔 18:25",
+          "en": "Ezekiel 18:25"
+        },
+        {
+          "ko": "에스겔 18:32",
+          "en": "Ezekiel 18:32"
+        },
+        {
+          "ko": "요한복음 17:15",
+          "en": "John 17:15"
+        },
+        {
+          "ko": "사도행전 14:17",
+          "en": "Acts 14:17"
+        },
+        {
+          "ko": "로마서 3:25–26",
+          "en": "Romans 3:25–26"
+        },
+        {
+          "ko": "로마서 5:12",
+          "en": "Romans 5:12"
+        },
+        {
+          "ko": "로마서 8:18",
+          "en": "Romans 8:18"
+        },
+        {
+          "ko": "로마서 8:21",
+          "en": "Romans 8:21"
+        },
+        {
+          "ko": "로마서 8:22",
+          "en": "Romans 8:22"
+        },
+        {
+          "ko": "로마서 8:38",
+          "en": "Romans 8:38"
+        },
+        {
+          "ko": "로마서 8:39",
+          "en": "Romans 8:39"
+        },
+        {
+          "ko": "로마서 10:13",
+          "en": "Romans 10:13"
+        },
+        {
+          "ko": "고린도전서 15:3–4",
+          "en": "1 Corinthians 15:3–4"
+        },
+        {
+          "ko": "에베소서 2:1",
+          "en": "Ephesians 2:1"
+        },
+        {
+          "ko": "에베소서 2:2",
+          "en": "Ephesians 2:2"
+        },
+        {
+          "ko": "에베소서 2:3",
+          "en": "Ephesians 2:3"
+        },
+        {
+          "ko": "에베소서 2:4–5",
+          "en": "Ephesians 2:4–5"
+        },
+        {
+          "ko": "에베소서 2:6",
+          "en": "Ephesians 2:6"
+        },
+        {
+          "ko": "에베소서 2:7",
+          "en": "Ephesians 2:7"
+        },
+        {
+          "ko": "에베소서 2:8–9",
+          "en": "Ephesians 2:8–9"
+        },
+        {
+          "ko": "에베소서 2:10",
+          "en": "Ephesians 2:10"
+        },
+        {
+          "ko": "히브리서 10:19–20",
+          "en": "Hebrews 10:19–20"
+        },
+        {
+          "ko": "베드로전서 4:13",
+          "en": "1 Peter 4:13"
+        },
+        {
+          "ko": "베드로후서 3:9",
+          "en": "2 Peter 3:9"
+        },
+        {
+          "ko": "요한일서 5:12",
+          "en": "1 John 5:12"
+        },
+        {
+          "ko": "요한계시록 21:4",
+          "en": "Revelation 21:4"
+        }
       ]
     },
     {
@@ -36549,6 +39751,118 @@ window.SERMONS_DATA = {
         {
           "ko": "마노아의 제단에서 번제를 받으시고 십자가에서 자기를 제물로 드리신 우리 주 예수 그리스도께서, 여러분을 깨끗하게 하시고 날마다 살아계신 하나님을 섬기게 하시기를 예수 그리스도의 이름으로 축원 드립니다.",
           "en": "May our Lord Jesus Christ, who received the burnt offering at Manoah's altar and offered Himself as the sacrifice on the cross, cleanse you and cause you to serve the living God every day. I bless you in the name of Jesus Christ."
+        }
+      ],
+      "topics": [
+        {
+          "key": "christ-ot",
+          "ko": "구약 속의 그리스도",
+          "en": "Christ in the Old Testament"
+        },
+        {
+          "key": "deity",
+          "ko": "그리스도의 신성",
+          "en": "Deity of Christ"
+        },
+        {
+          "key": "worship",
+          "ko": "예배",
+          "en": "Worship"
+        },
+        {
+          "key": "cross",
+          "ko": "십자가와 속죄",
+          "en": "The Cross and Atonement"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "사사기 13:19–23",
+          "en": "Judges 13:19–23"
+        },
+        {
+          "ko": "출애굽기 3:2",
+          "en": "Exodus 3:2"
+        },
+        {
+          "ko": "출애굽기 3:4",
+          "en": "Exodus 3:4"
+        },
+        {
+          "ko": "사사기 13:15",
+          "en": "Judges 13:15"
+        },
+        {
+          "ko": "사사기 13:16",
+          "en": "Judges 13:16"
+        },
+        {
+          "ko": "사사기 13:17",
+          "en": "Judges 13:17"
+        },
+        {
+          "ko": "사사기 13:18",
+          "en": "Judges 13:18"
+        },
+        {
+          "ko": "사사기 13:19",
+          "en": "Judges 13:19"
+        },
+        {
+          "ko": "사사기 13:20",
+          "en": "Judges 13:20"
+        },
+        {
+          "ko": "사사기 13:21",
+          "en": "Judges 13:21"
+        },
+        {
+          "ko": "사사기 13:22",
+          "en": "Judges 13:22"
+        },
+        {
+          "ko": "사사기 13:23",
+          "en": "Judges 13:23"
+        },
+        {
+          "ko": "시편 23:1",
+          "en": "Psalm 23:1"
+        },
+        {
+          "ko": "시편 35:23",
+          "en": "Psalm 35:23"
+        },
+        {
+          "ko": "이사야 40:3",
+          "en": "Isaiah 40:3"
+        },
+        {
+          "ko": "말라기 3:1",
+          "en": "Malachi 3:1"
+        },
+        {
+          "ko": "마가복음 1:2–3",
+          "en": "Mark 1:2–3"
+        },
+        {
+          "ko": "요한복음 10:11",
+          "en": "John 10:11"
+        },
+        {
+          "ko": "요한복음 20:27",
+          "en": "John 20:27"
+        },
+        {
+          "ko": "요한복음 20:28",
+          "en": "John 20:28"
+        },
+        {
+          "ko": "요한복음 20:29",
+          "en": "John 20:29"
+        },
+        {
+          "ko": "히브리서 9:14",
+          "en": "Hebrews 9:14"
         }
       ]
     },
@@ -37145,6 +40459,94 @@ window.SERMONS_DATA = {
         {
           "ko": "스스로 존재하시는 하나님, 우리를 붙드시는 우리 하나님 예수 그리스도를 끝까지 믿고 그 존귀하심 그대로 경배하는 여러분 되시기를 예수 그리스도의 이름으로 축원 드립니다.",
           "en": "May you believe to the end in Jesus Christ, the self-existent God, our God who upholds us, and worship Him according to all His worth. I bless you in the name of Jesus Christ."
+        }
+      ],
+      "topics": [
+        {
+          "key": "deity",
+          "ko": "그리스도의 신성",
+          "en": "Deity of Christ"
+        },
+        {
+          "key": "trinity",
+          "ko": "삼위일체",
+          "en": "Trinity"
+        },
+        {
+          "key": "name-of-god",
+          "ko": "하나님의 이름",
+          "en": "The Name of God"
+        },
+        {
+          "key": "providence",
+          "ko": "섭리",
+          "en": "Providence"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 8:56–58",
+          "en": "John 8:56–58"
+        },
+        {
+          "ko": "출애굽기 3:14",
+          "en": "Exodus 3:14"
+        },
+        {
+          "ko": "이사야 41:10",
+          "en": "Isaiah 41:10"
+        },
+        {
+          "ko": "이사야 42:8",
+          "en": "Isaiah 42:8"
+        },
+        {
+          "ko": "이사야 44:6",
+          "en": "Isaiah 44:6"
+        },
+        {
+          "ko": "예레미야 10:11",
+          "en": "Jeremiah 10:11"
+        },
+        {
+          "ko": "요한복음 1:1",
+          "en": "John 1:1"
+        },
+        {
+          "ko": "요한복음 1:2",
+          "en": "John 1:2"
+        },
+        {
+          "ko": "요한복음 8:56",
+          "en": "John 8:56"
+        },
+        {
+          "ko": "요한복음 8:57",
+          "en": "John 8:57"
+        },
+        {
+          "ko": "요한복음 8:58",
+          "en": "John 8:58"
+        },
+        {
+          "ko": "요한복음 10:28",
+          "en": "John 10:28"
+        },
+        {
+          "ko": "요한복음 17:5",
+          "en": "John 17:5"
+        },
+        {
+          "ko": "요한복음 17:24",
+          "en": "John 17:24"
+        },
+        {
+          "ko": "히브리서 1:3",
+          "en": "Hebrews 1:3"
+        },
+        {
+          "ko": "히브리서 1:10",
+          "en": "Hebrews 1:10"
         }
       ]
     },
@@ -37839,6 +41241,142 @@ window.SERMONS_DATA = {
           "ko": "창세 전부터 우리를 사랑하신 하나님을 예수 그리스도 안에서 만나고, 오늘의 고난 가운데서도 그 사랑을 알고 믿으며, 주님이 다시 오시는 그날까지 그 사랑 안에 거하는 여러분 되시기를 예수 그리스도의 이름으로 축원 드립니다.",
           "en": "May you meet in Jesus Christ the God who has loved us from before the foundation of the world, know and believe that love even in the midst of today's suffering, and abide in that love until the day the Lord comes again. I bless you in the name of Jesus Christ."
         }
+      ],
+      "topics": [
+        {
+          "key": "love-of-god",
+          "ko": "하나님의 사랑",
+          "en": "The Love of God"
+        },
+        {
+          "key": "trinity",
+          "ko": "삼위일체",
+          "en": "Trinity"
+        },
+        {
+          "key": "spirit",
+          "ko": "성령",
+          "en": "The Holy Spirit"
+        },
+        {
+          "key": "second-coming",
+          "ko": "재림과 종말",
+          "en": "Second Coming"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 17:24–26",
+          "en": "John 17:24–26"
+        },
+        {
+          "ko": "요한복음 14:3",
+          "en": "John 14:3"
+        },
+        {
+          "ko": "요한복음 17:3",
+          "en": "John 17:3"
+        },
+        {
+          "ko": "요한복음 17:24",
+          "en": "John 17:24"
+        },
+        {
+          "ko": "요한복음 17:25",
+          "en": "John 17:25"
+        },
+        {
+          "ko": "요한복음 17:26",
+          "en": "John 17:26"
+        },
+        {
+          "ko": "로마서 5:5",
+          "en": "Romans 5:5"
+        },
+        {
+          "ko": "로마서 5:8",
+          "en": "Romans 5:8"
+        },
+        {
+          "ko": "로마서 8:17",
+          "en": "Romans 8:17"
+        },
+        {
+          "ko": "로마서 8:26",
+          "en": "Romans 8:26"
+        },
+        {
+          "ko": "로마서 8:32",
+          "en": "Romans 8:32"
+        },
+        {
+          "ko": "로마서 8:35",
+          "en": "Romans 8:35"
+        },
+        {
+          "ko": "고린도후서 4:17",
+          "en": "2 Corinthians 4:17"
+        },
+        {
+          "ko": "고린도후서 4:18",
+          "en": "2 Corinthians 4:18"
+        },
+        {
+          "ko": "갈라디아서 4:4–5",
+          "en": "Galatians 4:4–5"
+        },
+        {
+          "ko": "갈라디아서 4:6",
+          "en": "Galatians 4:6"
+        },
+        {
+          "ko": "에베소서 1:4",
+          "en": "Ephesians 1:4"
+        },
+        {
+          "ko": "에베소서 1:5",
+          "en": "Ephesians 1:5"
+        },
+        {
+          "ko": "에베소서 1:6",
+          "en": "Ephesians 1:6"
+        },
+        {
+          "ko": "디모데후서 1:12",
+          "en": "2 Timothy 1:12"
+        },
+        {
+          "ko": "히브리서 6:17",
+          "en": "Hebrews 6:17"
+        },
+        {
+          "ko": "히브리서 6:18",
+          "en": "Hebrews 6:18"
+        },
+        {
+          "ko": "베드로후서 3:9",
+          "en": "2 Peter 3:9"
+        },
+        {
+          "ko": "요한일서 4:8",
+          "en": "1 John 4:8"
+        },
+        {
+          "ko": "요한일서 4:10",
+          "en": "1 John 4:10"
+        },
+        {
+          "ko": "요한일서 4:16",
+          "en": "1 John 4:16"
+        },
+        {
+          "ko": "요한계시록 21:4",
+          "en": "Revelation 21:4"
+        },
+        {
+          "ko": "요한계시록 21:5",
+          "en": "Revelation 21:5"
+        }
       ]
     },
     {
@@ -38423,6 +41961,71 @@ window.SERMONS_DATA = {
         {
           "ko": "이 약속을 믿고, 성령께서 주시는 능력으로 이 세상에서도 기뻐하며, 곁에 있는 사람을 사랑하며, 하나님께서 맡기신 하루를 담대하게 살아가는 여러분 되시기를 예수 그리스도의 이름으로 축원합니다.",
           "en": "May you believe this promise and, by the power the Holy Spirit gives, rejoice even in this world, love those beside you, and live boldly the day that God has entrusted to you. I bless you in the name of Jesus Christ."
+        }
+      ],
+      "topics": [
+        {
+          "key": "dominion",
+          "ko": "다스림과 책임",
+          "en": "Dominion and Stewardship"
+        },
+        {
+          "key": "fall",
+          "ko": "타락",
+          "en": "The Fall"
+        },
+        {
+          "key": "sin",
+          "ko": "죄",
+          "en": "Sin"
+        },
+        {
+          "key": "grace",
+          "ko": "은혜",
+          "en": "Grace"
+        },
+        {
+          "key": "spirit",
+          "ko": "성령",
+          "en": "The Holy Spirit"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "창세기 3:11–13",
+          "en": "Genesis 3:11–13"
+        },
+        {
+          "ko": "창세기 3:12",
+          "en": "Genesis 3:12"
+        },
+        {
+          "ko": "창세기 3:13",
+          "en": "Genesis 3:13"
+        },
+        {
+          "ko": "창세기 4:7",
+          "en": "Genesis 4:7"
+        },
+        {
+          "ko": "로마서 6:14",
+          "en": "Romans 6:14"
+        },
+        {
+          "ko": "갈라디아서 5:22–23",
+          "en": "Galatians 5:22–23"
+        },
+        {
+          "ko": "갈라디아서 5:25",
+          "en": "Galatians 5:25"
+        },
+        {
+          "ko": "히브리서 2:9",
+          "en": "Hebrews 2:9"
+        },
+        {
+          "ko": "야고보서 1:15",
+          "en": "James 1:15"
         }
       ]
     },
@@ -39031,6 +42634,86 @@ window.SERMONS_DATA = {
         {
           "ko": "보이지 않아도 하늘의 군대를 보내어 여러분을 지키시고 여러분의 구원을 이루시는 하나님께서, 말씀과 성령으로 여러분의 눈을 여시고, 에워싸인 아침마다 두려움 대신 믿음과 새 힘을 주시기를 예수 그리스도의 이름으로 축원 드립니다.",
           "en": "May God, who, though unseen, sends the host of heaven to keep you and accomplishes your salvation, open your eyes by the word and the Spirit, and on every morning when you are surrounded give you faith and new strength in place of fear. I bless you in the name of Jesus Christ."
+        }
+      ],
+      "topics": [
+        {
+          "key": "angels",
+          "ko": "천사",
+          "en": "Angels"
+        },
+        {
+          "key": "fear",
+          "ko": "두려움",
+          "en": "Fear"
+        },
+        {
+          "key": "prayer",
+          "ko": "기도",
+          "en": "Prayer"
+        },
+        {
+          "key": "incarnation",
+          "ko": "성육신",
+          "en": "Incarnation"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "열왕기하 6:15–17",
+          "en": "2 Kings 6:15–17"
+        },
+        {
+          "ko": "열왕기하 6:15",
+          "en": "2 Kings 6:15"
+        },
+        {
+          "ko": "열왕기하 6:16",
+          "en": "2 Kings 6:16"
+        },
+        {
+          "ko": "열왕기하 6:17",
+          "en": "2 Kings 6:17"
+        },
+        {
+          "ko": "시편 91:11",
+          "en": "Psalm 91:11"
+        },
+        {
+          "ko": "시편 91:12",
+          "en": "Psalm 91:12"
+        },
+        {
+          "ko": "마태복음 26:53–54",
+          "en": "Matthew 26:53–54"
+        },
+        {
+          "ko": "요한복음 1:14",
+          "en": "John 1:14"
+        },
+        {
+          "ko": "로마서 8:16",
+          "en": "Romans 8:16"
+        },
+        {
+          "ko": "고린도전서 2:12",
+          "en": "1 Corinthians 2:12"
+        },
+        {
+          "ko": "히브리서 1:14",
+          "en": "Hebrews 1:14"
+        },
+        {
+          "ko": "히브리서 11:1",
+          "en": "Hebrews 11:1"
+        },
+        {
+          "ko": "베드로전서 1:8–9",
+          "en": "1 Peter 1:8–9"
+        },
+        {
+          "ko": "요한일서 4:4",
+          "en": "1 John 4:4"
         }
       ]
     }
