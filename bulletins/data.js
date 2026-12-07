@@ -1,6 +1,21 @@
 window.BULLETINS_DATA = {
  "bulletins": [
   {
+   "date": "2026-12-06",
+   "title_ko": "하나님과 동행하더니",
+   "title_en": "And Enoch Walked with God",
+   "ref_ko": "창세기 5:21–24",
+   "ref_en": "Genesis 5:21–24",
+   "pdf": "bulletins/2026-12-06.pdf",
+   "pages": 2,
+   "landscape": true,
+   "kb": 232,
+   "thumbs": [
+    "bulletins/2026-12-06-1.jpg",
+    "bulletins/2026-12-06-2.jpg"
+   ]
+  },
+  {
    "date": "2026-11-29",
    "title_ko": "우리와 함께한 자가 더 많습니다",
    "title_en": "They That Be with Us Are More",
