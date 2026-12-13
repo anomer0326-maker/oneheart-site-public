@@ -1,6 +1,21 @@
 window.BULLETINS_DATA = {
  "bulletins": [
   {
+   "date": "2026-12-13",
+   "title_ko": "와 보라",
+   "title_en": "Come and See",
+   "ref_ko": "요한복음 1:45–49",
+   "ref_en": "John 1:45–49",
+   "pdf": "bulletins/2026-12-13.pdf",
+   "pages": 2,
+   "landscape": true,
+   "kb": 238,
+   "thumbs": [
+    "bulletins/2026-12-13-1.jpg",
+    "bulletins/2026-12-13-2.jpg"
+   ]
+  },
+  {
    "date": "2026-12-06",
    "title_ko": "하나님과 동행하더니",
    "title_en": "And Enoch Walked with God",
