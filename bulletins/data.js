@@ -1,6 +1,21 @@
 window.BULLETINS_DATA = {
  "bulletins": [
   {
+   "date": "2026-12-20",
+   "title_ko": "하나님의 아들이 오신 이유",
+   "title_en": "Why the Son of God Came",
+   "ref_ko": "히브리서 2:14–15",
+   "ref_en": "Hebrews 2:14–15",
+   "pdf": "bulletins/2026-12-20.pdf",
+   "pages": 2,
+   "landscape": true,
+   "kb": 236,
+   "thumbs": [
+    "bulletins/2026-12-20-1.jpg",
+    "bulletins/2026-12-20-2.jpg"
+   ]
+  },
+  {
    "date": "2026-12-13",
    "title_ko": "와 보라",
    "title_en": "Come and See",
