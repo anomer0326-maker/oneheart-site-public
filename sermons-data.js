@@ -44237,6 +44237,913 @@ window.SERMONS_DATA = {
           "en": "John 20:31"
         }
       ]
+    },
+    {
+      "id": "2026-12-20",
+      "date": "2026-12-20",
+      "title_ko": "하나님의 아들이 오신 이유",
+      "title_en": "Why the Son of God Came",
+      "scripture_ref_ko": "히브리서 2:14–15",
+      "scripture_ref_en": "Hebrews 2:14–15",
+      "preacher_ko": "유병훈 목사",
+      "preacher_en": "Rev. Byong H. Yoo",
+      "series": "",
+      "scripture_text": [
+        {
+          "ko": "\"자녀들은 혈육에 함께 속하였으매 그도 또한 한 모양으로 혈육에 함께 속하심은 사망으로 말미암아 사망의 세력을 잡은 자 곧 마귀를 없이 하시며 또 죽기를 무서워하므로 일생에 매여 종노릇하는 모든 자들을 놓아 주려 하심이니\" (히브리서 2:14–15)",
+          "en": "\"Forasmuch then as the children are partakers of flesh and blood, he also himself likewise took part of the same; that through death he might destroy him that had the power of death, that is, the devil; And deliver them who through fear of death were all their lifetime subject to bondage.\" (Hebrews 2:14–15)"
+        }
+      ],
+      "slides": [
+        {
+          "type": "title",
+          "title_ko": "하나님의 아들이 오신 이유",
+          "title_en": "Why the Son of God Came",
+          "ref_ko": "히브리서 2:14–15",
+          "ref_en": "Hebrews 2:14–15",
+          "preacher_ko": "유병훈 목사",
+          "preacher_en": "Rev. Byong H. Yoo",
+          "date": "2026-12-20"
+        },
+        {
+          "type": "question",
+          "label_ko": "들어가며",
+          "label_en": "Opening",
+          "ko": "함께 읽은 히브리서 말씀을 붙들고, 하나님의 아들이 왜 사람의 몸을 입고 이 땅에 오셔야 했는지 그 이유를 나누어 보려고 합니다.",
+          "en": "Holding to the words of Hebrews that we read together, I want to share with you the reason why the Son of God had to put on a human body and come to this earth."
+        },
+        {
+          "type": "bigidea",
+          "label_ko": "오늘의 한 문장",
+          "label_en": "Big Idea",
+          "ko": "오늘 읽은 말씀은 바로 이 모습을 가리켜, 우리가 죽기를 무서워하므로 일생에 매여 종노릇한다고 말씀합니다. 그리고 그런 우리를 놓아 주시려고 하나님의 아들이 오셨다고 선포합니다.",
+          "en": "The passage we read today points to this very condition and says that through fear of death we are all our lifetime subject to bondage. And it proclaims that the Son of God came to deliver us who are like that.",
+          "left_ko": "두려움의 인생",
+          "left_en": "A Life of Fear",
+          "left_desc_ko": "죽기를 무서워하므로 일생에 매여 종노릇하는 우리",
+          "left_desc_en": "We who through fear of death are all our lifetime subject to bondage",
+          "right_ko": "넉넉히 이기는 인생",
+          "right_en": "More Than Conquerors",
+          "right_desc_ko": "아들을 내어주신 하나님께 전부를 맡긴 우리",
+          "right_desc_en": "We who entrust our all to God, who delivered up His Son"
+        },
+        {
+          "type": "section",
+          "label_ko": "첫째",
+          "label_en": "First",
+          "num_ko": "첫째",
+          "num_en": "First",
+          "ko": "두려움의 인생",
+          "en": "A Life of Fear"
+        },
+        {
+          "type": "scripture",
+          "label_ko": "누가복음 2:9",
+          "label_en": "Luke 2:9",
+          "ko": "\"주의 사자가 곁에 서고 주의 영광이 저희를 두루 비취매 크게 무서워하는지라\"",
+          "en": "\"And, lo, the angel of the Lord came upon them, and the glory of the Lord shone round about them: and they were sore afraid.\"",
+          "ref_ko": "누가복음 2:9",
+          "ref_en": "Luke 2:9"
+        },
+        {
+          "type": "point",
+          "label_ko": "주의 영광 앞에서",
+          "label_en": "Before the Glory of the Lord",
+          "ko": "죄인인 사람이 거룩하신 하나님의 영광 앞에 선다는 것은 본래 두려운 일입니다.",
+          "en": "For man, who is a sinner, to stand before the glory of the holy God is by nature a fearful thing."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "누가복음 2:10–11",
+          "label_en": "Luke 2:10–11",
+          "ko": "\"천사가 이르되 무서워 말라 보라 내가 온 백성에게 미칠 큰 기쁨의 좋은 소식을 너희에게 전하노라 오늘날 다윗의 동네에 너희를 위하여 구주가 나셨으니 곧 그리스도 주시니라\"",
+          "en": "\"And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord.\"",
+          "ref_ko": "누가복음 2:10–11",
+          "ref_en": "Luke 2:10–11"
+        },
+        {
+          "type": "point",
+          "label_ko": "너희를 위하여",
+          "label_en": "Unto You",
+          "ko": "오늘 이 자리에서 예배하는 저와 여러분을 위하여 주님이 이 땅에 나셨다는 말씀입니다. 하나님께서 구주를 보내신 것은 우리에게 무슨 자격이 있어서가 아니라 하나님께서 우리를 정말로 불쌍히 여기셨기 때문입니다.",
+          "en": "It means that the Lord was born on this earth for you and for me, who worship in this place today. God sent the Saviour not because we had any qualification, but because God truly had compassion on us."
+        },
+        {
+          "type": "point",
+          "label_ko": "두려움의 인생",
+          "label_en": "A Life of Fear",
+          "ko": "사랑하는 형제 자매 여러분, 가만히 돌아보면 우리는 참 두려워하며 세상을 살아갑니다. 일이 잘되어도 두렵습니다. 이것을 잃을까 두렵습니다. 일이 안되어도 두렵습니다. 이대로 끝날까 두렵습니다. 우리의 인생은 두려움의 인생입니다.",
+          "en": "Dear brothers and sisters, when we quietly look back, we live in this world in great fear. We are afraid even when things go well. We are afraid that we may lose it. We are afraid when things do not go well. We are afraid that it may all end like this. Our life is a life of fear."
+        },
+        {
+          "type": "point",
+          "label_ko": "인생의 모습",
+          "label_en": "The Shape of Human Life",
+          "ko": "죽음 앞에서 우리는 사랑하는 사람을 붙들 수 없습니다. 내 생명도 단 하루 더 늘릴 수 없습니다. 그래서 우리는 웃으면서도 마음 한구석에 늘 두려움을 안고 살아갑니다.",
+          "en": "Before death we cannot hold on to the one we love. Nor can we add even a single day to our own life. So even while we smile, we live always carrying fear in a corner of our hearts."
+        },
+        {
+          "type": "section",
+          "label_ko": "둘째",
+          "label_en": "Second",
+          "num_ko": "둘째",
+          "num_en": "Second",
+          "ko": "사탄도 하나님의 허락을 받아야 합니다",
+          "en": "Even Satan Must Have God's Permission"
+        },
+        {
+          "type": "scripture",
+          "label_ko": "욥기 1:12",
+          "label_en": "Job 1:12",
+          "ko": "\"여호와께서 사단에게 이르시되 내가 그의 소유물을 다 네 손에 붙이노라 오직 그의 몸에는 네 손을 대지 말지니라 사단이 곧 여호와 앞에서 물러가니라\"",
+          "en": "\"And the LORD said unto Satan, Behold, all that he hath is in thy power; only upon himself put not forth thine hand. So Satan went forth from the presence of the LORD.\"",
+          "ref_ko": "욥기 1:12",
+          "ref_en": "Job 1:12"
+        },
+        {
+          "type": "point",
+          "label_ko": "허락하신 데까지만",
+          "label_en": "Only as Far as God Permits",
+          "ko": "성경은 하나님을 대적한다는 사탄조차도 하나님께서 허락하신 데까지만 우리에게 해를 가할 수 있다고 적고 있다는 것입니다.",
+          "en": "The Bible records that even Satan, who is said to oppose God, can harm us only as far as God has permitted."
+        },
+        {
+          "type": "point",
+          "label_ko": "경계를 그으신 하나님",
+          "label_en": "God Drew the Boundary",
+          "ko": "하나님께서 허락하셨다는 이 말씀은 하나님이 멀리서 구경만 하셨다는 뜻이 아닙니다. 모든 일에 경계를 그으신 분도 하나님이시고, 그 일의 시작과 엄정한 그 끝을 정하신 분도 하나님이시기 때문입니다.",
+          "en": "To say that God permitted it does not mean that God only looked on from afar. For it is God who drew the boundary in every matter, and it is God who appointed the beginning of it and its strict end."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "욥기 1:21",
+          "label_en": "Job 1:21",
+          "ko": "\"가로되 내가 모태에서 적신이 나왔사온즉 또한 적신이 그리로 돌아 가올찌라 주신 자도 여호와시요 취하신 자도 여호와시오니 여호와의 이름이 찬송을 받으실찌니이다 하고\"",
+          "en": "\"And said, Naked came I out of my mother’s womb, and naked shall I return thither: the LORD gave, and the LORD hath taken away; blessed be the name of the LORD.\"",
+          "ref_ko": "욥기 1:21",
+          "ref_en": "Job 1:21"
+        },
+        {
+          "type": "point",
+          "label_ko": "하나님의 손에 붙들린 사탄",
+          "label_en": "Even Satan Is Held in God's Hand",
+          "ko": "사탄이 원하는 것과 실제로 이루어지는 것은 너무나 다른 것입니다. 그러나 그 일의 끝이 어디에 이르는가는 오직 전능하신 하나님의 손에 있는 것입니다. 이 사탄마저도 하나님의 손에 붙들려 있는 것입니다.",
+          "en": "What Satan wants and what actually comes to pass are utterly different. But where the matter ends is in the hand of Almighty God alone. Even this Satan is held in the hand of God."
+        },
+        {
+          "type": "point",
+          "label_ko": "하나님의 신실하심",
+          "label_en": "The Faithfulness of God",
+          "ko": "사랑하는 형제 자매 여러분, 하나님께서 나를 지키시는 이유는 나의 가치에 있지 않습니다. 이것은 오직 하나님의 신실하심에 있는 것입니다. 하나님께서는 당신이 약속하신 것을 끝까지 지키시는 분이시기 때문입니다.",
+          "en": "Dear brothers and sisters, the reason God keeps me does not lie in my worth. It lies in the faithfulness of God alone. For God is the One who keeps to the end what He has promised."
+        },
+        {
+          "type": "section",
+          "label_ko": "셋째",
+          "label_en": "Third",
+          "num_ko": "셋째",
+          "num_en": "Third",
+          "ko": "하나님께는 우연이 없습니다",
+          "en": "With God Nothing Is by Chance"
+        },
+        {
+          "type": "scripture",
+          "label_ko": "열왕기상 22:22",
+          "label_en": "1 Kings 22:22",
+          "ko": "\"여호와께서 저에게 이르시되 어떻게 하겠느냐 가로되 내가 나가서 거짓말 하는 영이 되어 그 모든 선지자의 입에 있겠나이다 여호와께서 가라사대 너는 꾀이겠고 또 이루리라 나가서 그리하라 하셨은즉\"",
+          "en": "\"And the LORD said unto him, Wherewith? And he said, I will go forth, and I will be a lying spirit in the mouth of all his prophets. And he said, Thou shalt persuade him, and prevail also: go forth, and do so.\"",
+          "ref_ko": "열왕기상 22:22",
+          "ref_en": "1 Kings 22:22"
+        },
+        {
+          "type": "point",
+          "label_ko": "그 뒤에서 이루어지는 하나님의 뜻",
+          "label_en": "Behind It, the Will of God",
+          "ko": "그러니까 심지어는 악한 영이 원하는 대로 일이 이루어지는 그때에도 그 뒤에서는 하나님의 뜻이 이루어지고 있다는 것입니다.",
+          "en": "That is to say, even at the very moment when things are turning out just as an evil spirit wishes, behind it the will of God is being accomplished."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "열왕기상 22:34",
+          "label_en": "1 Kings 22:34",
+          "ko": "\"한 사람이 우연히 활을 당기어 이스라엘 왕의 갑옷 솔기를 쏜지라 왕이 그 병거 모는 자에게 이르되 내가 부상하였으니 네 손을 돌이켜 나로 군중에서 나가게 하라 하였으나\"",
+          "en": "\"And a certain man drew a bow at a venture, and smote the king of Israel between the joints of the harness: wherefore he said unto the driver of his chariot, Turn thine hand, and carry me out of the host; for I am wounded.\"",
+          "ref_ko": "열왕기상 22:34",
+          "ref_en": "1 Kings 22:34"
+        },
+        {
+          "type": "point",
+          "label_ko": "우연히 날아온 화살",
+          "label_en": "An Arrow That Flew by Chance",
+          "ko": "사람의 눈에는 우연히 날아온 화살이었습니다. 그러나 하나님께는 우연이 없습니다. 사람이 계획하지 않은 일도 하나님의 계획 밖에 있지 않습니다.",
+          "en": "In the eyes of men it was an arrow that flew by chance. But with God nothing is by chance. Even what man has not planned is not outside the plan of God."
+        },
+        {
+          "type": "point",
+          "label_ko": "막을 수 없는 하나님의 뜻",
+          "label_en": "The Will of God Cannot Be Stopped",
+          "ko": "사탄은 하나님을 감히 대적하고 거역할 수는 있습니다. 그러나 하나님의 뜻을 막을 수는 없습니다.",
+          "en": "Satan can dare to oppose God and rebel against Him. But he cannot stop the will of God."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "마태복음 10:29–31",
+          "label_en": "Matthew 10:29–31",
+          "ko": "\"참새 두 마리가 한 앗사리온에 팔리는 것이 아니냐 그러나 너희 아버지께서 허락지 아니하시면 그 하나라도 땅에 떨어지지 아니하리라 너희에게는 머리털까지 다 세신바 되었나니 두려워하지 말라 너희는 많은 참새보다 귀하니라\"",
+          "en": "\"Are not two sparrows sold for a farthing? and one of them shall not fall on the ground without your Father. But the very hairs of your head are all numbered. Fear ye not therefore, ye are of more value than many sparrows.\"",
+          "ref_ko": "마태복음 10:29–31",
+          "ref_en": "Matthew 10:29–31"
+        },
+        {
+          "type": "point",
+          "label_ko": "너희 아버지",
+          "label_en": "Your Father",
+          "ko": "아합에게 날아간 화살 하나까지 다스리시는 그 하나님을 예수님께서는 “너희 아버지”라고 부르시는 것입니다. 오직 고난 가운데서도 하나님은 너희 아버지시라는 말씀입니다. 사랑하는 형제 자매 여러분, 바로 이것이 우리에게 유일한 위로가 되는 것입니다.",
+          "en": "The very God who rules even the one arrow that flew to Ahab, Jesus calls “your Father.” It is simply the word that even in the midst of suffering God is your Father. Dear brothers and sisters, this is the very thing that is our only comfort."
+        },
+        {
+          "type": "point",
+          "label_ko": "아버지께서 매기신 값",
+          "label_en": "The Price the Father Has Set",
+          "ko": "우리의 하나님 앞에서의 그 귀함은 우리가 만들어 낸 값이 아닙니다. 그것은 하나님 아버지께서 우리에게 매기신 값입니다.",
+          "en": "That preciousness of ours before God is not a price we have made for ourselves. It is the price that God the Father has set on us."
+        },
+        {
+          "type": "section",
+          "label_ko": "넷째",
+          "label_en": "Fourth",
+          "num_ko": "넷째",
+          "num_en": "Fourth",
+          "ko": "하나님을 믿는다는 것은 하나님을 신뢰한다는 것입니다",
+          "en": "To Believe God Is to Trust God"
+        },
+        {
+          "type": "point",
+          "label_ko": "욥과 아합",
+          "label_en": "Job and Ahab",
+          "ko": "욥은 하늘에서 있었던 일을 전혀 모르고도 오히려 하나님을 경배했습니다. 아합은 미가야를 통해 하늘의 일을 다 듣고도 그럼에도 하나님의 말씀을 거역했습니다. 그러나 설명을 들은 사람은 하나님의 뜻을 거절했고, 오히려 설명을 듣지 못한 사람은 오직 하나님을 경배한 것입니다.",
+          "en": "Job knew nothing at all of what had taken place in heaven, and yet he worshipped God. Ahab heard through Micaiah everything that had taken place in heaven, and even so he disobeyed the word of God. Yet the man who heard the explanation rejected the will of God, and the man who heard no explanation was the one who worshipped God alone."
+        },
+        {
+          "type": "point",
+          "label_ko": "꼭 필요한 것",
+          "label_en": "The One Thing Needed",
+          "ko": "그러면 우리가 하나님께 우리의 삶을 맡기는 데 꼭 필요한 것이 하나님의 뜻의 설명을 듣는 것입니까? 아닙니다. 오직 내가 알지 못하는 일까지 다 아시는 하나님만을 단단히 신뢰하는 믿음만이 필요한 것입니다.",
+          "en": "Then is hearing an explanation of God's will the thing we must have in order to entrust our lives to God? No. The only thing needed is faith that firmly trusts God alone, who knows even the things I do not know."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "욥기 42:5–6",
+          "label_en": "Job 42:5–6",
+          "ko": "\"내가 주께 대하여 귀로 듣기만 하였삽더니 이제는 눈으로 주를 뵈옵나이다 그러므로 내가 스스로 한하고 티끌과 재 가운데서 회개하나이다\"",
+          "en": "\"I have heard of thee by the hearing of the ear: but now mine eye seeth thee. Wherefore I abhor myself, and repent in dust and ashes.\"",
+          "ref_ko": "욥기 42:5–6",
+          "ref_en": "Job 42:5–6"
+        },
+        {
+          "type": "point",
+          "label_ko": "욥에게 필요했던 것",
+          "label_en": "What Job Needed",
+          "ko": "욥에게 필요했던 것은 어떤 설명이 아니었습니다. 욥에게 필요했던 것은 오직 하나님이셨습니다.",
+          "en": "What Job needed was not some explanation. What Job needed was God alone."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "잠언 3:5",
+          "label_en": "Proverbs 3:5",
+          "ko": "\"너는 마음을 다하여 여호와를 의뢰하고 네 명철을 의지하지 말라\"",
+          "en": "\"Trust in the LORD with all thine heart; and lean not unto thine own understanding.\"",
+          "ref_ko": "잠언 3:5",
+          "ref_en": "Proverbs 3:5"
+        },
+        {
+          "type": "point",
+          "label_ko": "믿음의 본질",
+          "label_en": "The Essence of Faith",
+          "ko": "이 신뢰가 믿음의 본질입니다. 하나님을 믿는다는 것은 하나님을 신뢰한다는 것입니다. 완전히 맡긴다는 것은 내 앞날을 다 이해했다는 뜻이 아니라, 내 앞날을 쥐신 분이 오직 하나님 한 분뿐이심을 하나님 앞에서 회개함으로 인정하는 것입니다.",
+          "en": "This trust is the essence of faith. To believe God is to trust God. To entrust everything completely does not mean that I have understood all my future; it means acknowledging before God, in repentance, that the One who holds my future is God and God alone."
+        },
+        {
+          "type": "point",
+          "label_ko": "아버지의 손에 있는 내일",
+          "label_en": "Tomorrow Is in the Father's Hand",
+          "ko": "그럼에도 우리는 그 문제를 하나님께 또 맡기고 잠들 수 있습니다. 나의 내일이 오직 나를 사랑하시는 아버지의 손에 있기 때문입니다.",
+          "en": "Even so, we can entrust that problem to God once more and fall asleep. For my tomorrow is in the hand of the Father alone, who loves me."
+        },
+        {
+          "type": "section",
+          "label_ko": "다섯째",
+          "label_en": "Fifth",
+          "num_ko": "다섯째",
+          "num_en": "Fifth",
+          "ko": "문제는 우리에게 있었습니다",
+          "en": "The Problem Was in Us"
+        },
+        {
+          "type": "point",
+          "label_ko": "하나님 앞에 설 수 없는 우리",
+          "label_en": "We Cannot Stand Before God",
+          "ko": "오늘 우리에게도 하나님이 필요합니다. 그러나 죄인인 우리는 거룩하신 하나님 앞에 설 수가 없습니다.",
+          "en": "Today we too need God. But we, who are sinners, cannot stand before the holy God."
+        },
+        {
+          "type": "point",
+          "label_ko": "우리 안의 아합",
+          "label_en": "The Ahab Within Us",
+          "ko": "그러나 정작 우리 자신도 하나님의 심판을 받아 마땅한 죄인이라는 사실은 쉽게 잊어버립니다. 듣고 싶은 말씀만 듣고, 마음에 걸리는 말씀은 못 들은 척 지나가는 아합이 바로 우리 안에 있는 것입니다.",
+          "en": "But we easily forget that we ourselves are sinners who deserve the judgment of God. The Ahab who hears only the word he wants to hear, and passes by the word that troubles his heart as though he had not heard it, is right here within us."
+        },
+        {
+          "type": "point",
+          "label_ko": "문제는 우리에게",
+          "label_en": "The Problem Was in Us",
+          "ko": "사탄을 다스리시기 위해서라면 하나님의 아들이 사람이 되실 필요가 없었습니다. 하나님께서는 이미 사탄을 다스리고 계셨기 때문입니다. 문제는 우리에게 있었던 것입니다.",
+          "en": "If it were only to rule over Satan, the Son of God would not have needed to become man. For God was already ruling over Satan. The problem was in us."
+        },
+        {
+          "type": "point",
+          "label_ko": "이것이 성탄입니다",
+          "label_en": "This Is Christmas",
+          "ko": "욥에게 친히 나타나셨던 하나님께서 이제는 친히 사람이 되어 우리에게 오신 것입니다. 우리의 죄를 대신 담당하시려고 우리와 같은 혈육을 입고 구유에 누우신 것입니다. 이것이 바로 성탄입니다.",
+          "en": "The God who had appeared to Job in person has now Himself become man and come to us. He put on flesh and blood like ours and lay in a manger, in order to bear our sins in our place. This is Christmas."
+        },
+        {
+          "type": "section",
+          "label_ko": "여섯째",
+          "label_en": "Sixth",
+          "num_ko": "여섯째",
+          "num_en": "Sixth",
+          "ko": "하나님의 아들이 오신 이유",
+          "en": "Why the Son of God Came"
+        },
+        {
+          "type": "scripture",
+          "label_ko": "요한일서 3:5",
+          "label_en": "1 John 3:5",
+          "ko": "\"그가 우리 죄를 없이 하려고 나타내신바 된 것을 너희가 아나니 그에게는 죄가 없느니라\"",
+          "en": "\"And ye know that he was manifested to take away our sins; and in him is no sin.\"",
+          "ref_ko": "요한일서 3:5",
+          "ref_en": "1 John 3:5"
+        },
+        {
+          "type": "scripture",
+          "label_ko": "요한일서 3:8",
+          "label_en": "1 John 3:8",
+          "ko": "\"죄를 짓는 자는 마귀에게 속하나니 마귀는 처음부터 범죄함이니라 하나님의 아들이 나타나신 것은 마귀의 일을 멸하려 하심이니라\"",
+          "en": "\"He that committeth sin is of the devil; for the devil sinneth from the beginning. For this purpose the Son of God was manifested, that he might destroy the works of the devil.\"",
+          "ref_ko": "요한일서 3:8",
+          "ref_en": "1 John 3:8"
+        },
+        {
+          "type": "point",
+          "label_ko": "우리 죄를 없이 하시려고",
+          "label_en": "To Take Away Our Sins",
+          "ko": "우리 주 예수 그리스도께서는 우리 죄를 없이 하시려고 이 땅에 오셨습니다. 그리고 바로 그것이 마귀의 일을 멸하시는 것입니다.",
+          "en": "Our Lord Jesus Christ came to this earth to take away our sins. And that very thing is the destroying of the works of the devil."
+        },
+        {
+          "type": "point",
+          "label_ko": "죽으실 수 있는 몸을 입으셨습니다",
+          "label_en": "He Put On a Body That Can Die",
+          "ko": "죽으실 수 없는 하나님의 아들께서 죽으실 수 있는 육신의 몸을 입으신 것입니다. 베들레헴 구유에 누우신 아기 예수님의 작은 손과 발은 장차 우리를 위하여 못 박히실 손과 발이었습니다.",
+          "en": "The Son of God, who cannot die, put on a body of flesh that can die. The small hands and feet of the baby Jesus lying in the manger at Bethlehem were the hands and feet that would one day be nailed for us."
+        },
+        {
+          "type": "point",
+          "label_ko": "우리를 대신하여",
+          "label_en": "In Our Place",
+          "ko": "우리가 받아야 할 형벌을 예수님께서 대신 받으셨습니다. 우리가 죽어야 할 그 자리에서 예수님께서 죽으셨습니다. 마리아가 강보에 싸서 구유에 뉘었던 바로 그 몸으로 십자가에서 우리의 죄를 담당하신 것입니다.",
+          "en": "The punishment we should have received, Jesus received in our place. In the very place where we should have died, Jesus died. In the very body that Mary wrapped in swaddling clothes and laid in a manger, He bore our sins on the cross."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "요한복음 10:18",
+          "label_en": "John 10:18",
+          "ko": "\"이를 내게서 빼앗는 자가 있는 것이 아니라 내가 스스로 버리노라 나는 버릴 권세도 있고 다시 얻을 권세도 있으니 이 계명은 내 아버지에게서 받았노라 하시니라\"",
+          "en": "\"No man taketh it from me, but I lay it down of myself. I have power to lay it down, and I have power to take it again. This commandment have I received of my Father.\"",
+          "ref_ko": "요한복음 10:18",
+          "ref_en": "John 10:18"
+        },
+        {
+          "type": "point",
+          "label_ko": "십자가에서 하나로",
+          "label_en": "As One on the Cross",
+          "ko": "그리고 예수님께서는 바로 그 십자가 위에서 죽으심으로 사망의 권세를 잡은 마귀의 권세를 깨뜨리셨습니다. 우리의 죄가 용서받았으니 사탄은 더 이상 우리를 고소할 근거가 없습니다. 죄를 없이 하시는 구세주의 일과 마귀의 일을 멸하시는 심판의 일이 십자가에서 하나로 이루어진 것입니다.",
+          "en": "And by dying on that very cross, Jesus broke the power of the devil, who had the power of death. Since our sins have been forgiven, Satan no longer has any ground on which to accuse us. The Saviour's work of taking away sin and the work of judgment that destroys the works of the devil were accomplished as one on the cross."
+        },
+        {
+          "type": "point",
+          "label_ko": "죽음은 마지막이 아닙니다",
+          "label_en": "Death Is No Longer the End",
+          "ko": "그러므로 죽음은 더 이상 우리 인생의 마지막이 아닙니다. 우리의 마지막은 알파와 오메가이시며, 다시 살아나신 예수님께 있습니다.",
+          "en": "Therefore death is no longer the end of our life. Our end is with Jesus, who is the Alpha and the Omega, and who rose again."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "로마서 8:32",
+          "label_en": "Romans 8:32",
+          "ko": "\"자기 아들을 아끼지 아니하시고 우리 모든 사람을 위하여 내어주신 이가 어찌 그 아들과 함께 모든 것을 우리에게 은사로 주지 아니하시겠느뇨\"",
+          "en": "\"He that spared not his own Son, but delivered him up for us all, how shall he not with him also freely give us all things?\"",
+          "ref_ko": "로마서 8:32",
+          "ref_en": "Romans 8:32"
+        },
+        {
+          "type": "point",
+          "label_ko": "누구를 내어주셨는가",
+          "label_en": "Whom God Delivered Up",
+          "ko": "가장 귀한 아들을 이미 주신 하나님께서 그보다 작은 것을 아끼실 수가 없으십니다. 대신 하나님께서 나를 위하여 과연 누구를 내어주셨는가를 기억하시고, 묵상하십시오.",
+          "en": "God, who has already given His most precious Son, cannot withhold anything less than that. Instead, remember and meditate on whom God delivered up for me."
+        },
+        {
+          "type": "section",
+          "label_ko": "일곱째",
+          "label_en": "Seventh",
+          "num_ko": "일곱째",
+          "num_en": "Seventh",
+          "ko": "누가 우리를 그리스도의 사랑에서 끊을 수 있겠습니까",
+          "en": "Who Shall Separate Us from the Love of Christ?"
+        },
+        {
+          "type": "point",
+          "label_ko": "건지시려고 오셨습니다",
+          "label_en": "He Came to Deliver Us",
+          "ko": "일이 잘되면 잃을까 두렵고, 안 되면 이대로 끝날까 두려운 우리를 죽음과 모든 두려움에서 건지시려고 하나님의 아들이 오셨습니다.",
+          "en": "The Son of God came to deliver us from death and from every fear, us who are afraid of losing it when things go well and afraid that it will all end like this when they do not."
+        },
+        {
+          "type": "point",
+          "label_ko": "우리를 위하여",
+          "label_en": "For Us",
+          "ko": "예수님은 우리를 위하여 태어나셨습니다. 우리를 위하여 죽으셨습니다. 우리를 위하여 다시 살아나셨습니다. 그리고 지금도 우리를 위하여 간구하고 계십니다.",
+          "en": "Jesus was born for us. He died for us. He rose again for us. And even now He is making intercession for us."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "로마서 8:34",
+          "label_en": "Romans 8:34",
+          "ko": "\"누가 정죄하리요 죽으실 뿐아니라 다시 살아나신 이는 그리스도 예수시니 그는 하나님 우편에 계신 자요 우리를 위하여 간구하시는 자시니라\"",
+          "en": "\"Who is he that condemneth? It is Christ that died, yea rather, that is risen again, who is even at the right hand of God, who also maketh intercession for us.\"",
+          "ref_ko": "로마서 8:34",
+          "ref_en": "Romans 8:34"
+        },
+        {
+          "type": "point",
+          "label_ko": "전부를 맡겨도 됩니다",
+          "label_en": "We May Entrust Our All",
+          "ko": "그러므로 이유를 다 알지 못하는 우리 인생의 불안한 날들에도, 아들을 내어주신 하나님께 우리의 전부를 완전히 맡겨도 되는 것입니다.",
+          "en": "Therefore, even in the anxious days of our lives, when we do not know all the reasons, we may entrust our all completely to God, who delivered up His Son."
+        },
+        {
+          "type": "conclusion",
+          "label_ko": "맺음",
+          "label_en": "Conclusion",
+          "ko": "누가 우리를 그리스도의 사랑에서 끊을 수 있겠습니까? 아무도 없습니다.",
+          "en": "Who shall separate us from the love of Christ? No one."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "로마서 8:37–39",
+          "label_en": "Romans 8:37–39",
+          "ko": "\"그러나 이 모든 일에 우리를 사랑하시는 이로 말미암아 우리가 넉넉히 이기느니라 내가 확신하노니 사망이나 생명이나 천사들이나 권세자들이나 현재 일이나 장래 일이나 능력이나 높음이나 깊음이나 다른 아무 피조물이라도 우리를 우리 주 그리스도 예수 안에 있는 하나님의 사랑에서 끊을 수 없으리라\"",
+          "en": "\"Nay, in all these things we are more than conquerors through him that loved us. For I am persuaded, that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come, Nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord.\"",
+          "ref_ko": "로마서 8:37–39",
+          "ref_en": "Romans 8:37–39"
+        },
+        {
+          "type": "blessing",
+          "label_ko": "축원",
+          "label_en": "Benediction",
+          "ko": "우리를 위하여 이 땅에 오신 아기 예수를 맞이하는 이 성탄에, 죽음과 모든 두려움의 사슬에서 온전히 놓임을 받고, 이유를 다 알지 못하는 캄캄한 날에도 하나뿐인 아들을 내어주신 아버지의 손을 굳게 붙들며, 두려움이 아니라 믿음으로 넉넉히 이기는 한마음 교회의 모든 성도님들 되시기를 예수 그리스도의 이름으로 간절히 축원 드립니다.",
+          "en": "This Christmas, as we welcome the baby Jesus who came to this earth for us, may all the saints of One Heart Church be fully set free from the chains of death and of every fear, hold fast the hand of the Father who delivered up His only Son even on dark days when we do not know all the reasons, and be more than conquerors, not by fear but by faith. I earnestly bless you in the name of Jesus Christ."
+        }
+      ],
+      "body": [
+        {
+          "ko": "본문 낭독",
+          "en": "Scripture Reading",
+          "section": true
+        },
+        {
+          "ko": "\"자녀들은 혈육에 함께 속하였으매 그도 또한 한 모양으로 혈육에 함께 속하심은 사망으로 말미암아 사망의 세력을 잡은 자 곧 마귀를 없이 하시며 또 죽기를 무서워하므로 일생에 매여 종노릇하는 모든 자들을 놓아 주려 하심이니\" (히브리서 2:14–15)",
+          "en": "\"Forasmuch then as the children are partakers of flesh and blood, he also himself likewise took part of the same; that through death he might destroy him that had the power of death, that is, the devil; And deliver them who through fear of death were all their lifetime subject to bondage.\" (Hebrews 2:14–15)"
+        },
+        {
+          "ko": "1. 두려움의 인생",
+          "en": "1. A Life of Fear",
+          "section": true
+        },
+        {
+          "ko": "사랑하는 형제 자매 여러분, 오늘은 주님께서 이 땅에 오신 날을 기념하는 성탄주일입니다. 함께 읽은 히브리서 말씀을 붙들고, 하나님의 아들이 왜 사람의 몸을 입고 이 땅에 오셔야 했는지 그 이유를 나누어 보려고 합니다.",
+          "en": "Dear brothers and sisters, today is Christmas Sunday, when we remember the day our Lord came to this earth. Holding to the words of Hebrews that we read together, I want to share with you the reason why the Son of God had to put on a human body and come to this earth."
+        },
+        {
+          "ko": "예수님께서 태어나신 그 밤, 천사가 들판에서 양 떼를 지키던 목자들을 찾아왔습니다. 누가복음은 그 순간을 이렇게 기록합니다.",
+          "en": "On the night Jesus was born, an angel came to the shepherds who were keeping watch over their flock in the field. The Gospel of Luke records that moment in this way:"
+        },
+        {
+          "ko": "\"주의 사자가 곁에 서고 주의 영광이 저희를 두루 비취매 크게 무서워하는지라\" (누가복음 2:9)",
+          "en": "\"And, lo, the angel of the Lord came upon them, and the glory of the Lord shone round about them: and they were sore afraid.\" (Luke 2:9)"
+        },
+        {
+          "ko": "목자들은 무엇을 보고 그렇게 두려워했습니까? 주의 영광이었습니다. 죄인인 사람이 거룩하신 하나님의 영광 앞에 선다는 것은 본래 두려운 일입니다. 그런데 천사가 목자들에게 이렇게 말씀합니다.",
+          "en": "What did the shepherds see that made them so afraid? It was the glory of the Lord. For man, who is a sinner, to stand before the glory of the holy God is by nature a fearful thing. But the angel says this to the shepherds:"
+        },
+        {
+          "ko": "\"천사가 이르되 무서워 말라 보라 내가 온 백성에게 미칠 큰 기쁨의 좋은 소식을 너희에게 전하노라\" (누가복음 2:10)",
+          "en": "\"And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.\" (Luke 2:10)"
+        },
+        {
+          "ko": "\"오늘날 다윗의 동네에 너희를 위하여 구주가 나셨으니 곧 그리스도 주시니라\" (누가복음 2:11)",
+          "en": "\"For unto you is born this day in the city of David a Saviour, which is Christ the Lord.\" (Luke 2:11)"
+        },
+        {
+          "ko": "무서워 말라고 하십니다. 우리를 위하여 구주가 나셨기 때문입니다. 아기를 낳은 사람은 마리아입니다. 그런데 하나님께서는 들판의 목자들에게 “너희를 위하여” 나셨다고 말씀하십니다. 오늘 이 자리에서 예배하는 저와 여러분을 위하여 주님이 이 땅에 나셨다는 말씀입니다. 목자들은 밤에도 들판에서 양을 지켜야 하는 사람들이었습니다. 세상이 눈여겨보는 지위가 높고 소위 잘나가는 사람들이 아니었습니다. 그런데 하나님께서는 화려한 왕궁이 아니라 어둡고 낮은 이 들판에 가장 먼저 이 소식을 알리셨습니다. 하나님께서 구주를 보내신 것은 우리에게 무슨 자격이 있어서가 아니라 하나님께서 우리를 정말로 불쌍히 여기셨기 때문입니다.",
+          "en": "He says, Fear not. It is because a Saviour has been born for us. The one who gave birth to the child is Mary. Yet God says to the shepherds in the field that He was born “unto you.” It means that the Lord was born on this earth for you and for me, who worship in this place today. The shepherds were people who had to keep their sheep in the field even at night. They were not people of high standing whom the world takes notice of, the so-called successful. Yet God made this news known first of all not in a splendid palace but in this dark and lowly field. God sent the Saviour not because we had any qualification, but because God truly had compassion on us."
+        },
+        {
+          "ko": "지난주에 에덴동산에서 사탄은 인간을 범죄하게 함으로 완전히 승리한 듯 보였다고 말씀드렸습니다. 하나님을 대적하는 사탄이 하나님이 사랑하는 인간을 속여 타락하게 하였기 때문입니다. 그러나 하나님께서는 아담과 하와가 범죄한 바로 그 자리에서 뱀의 머리를 상하게 할 여자의 후손을 약속하셨습니다. 역설적으로 사탄의 승리의 자리처럼 보인 곳이 오히려 하나님의 인간을 향한 영원한 구원의 약속이 시작된 자리가 된 것입니다. 그리고 성탄은 바로 그 하나님의 살아 있는 약속의 언약이 이 세상에 아기로 오신 날입니다.",
+          "en": "Last week I said that in the Garden of Eden Satan seemed to have won completely by causing man to sin. For Satan, who opposes God, deceived man, whom God loves, and caused him to fall. But on the very spot where Adam and Eve sinned, God promised the seed of the woman who would bruise the serpent's head. Paradoxically, the place that looked like the place of Satan's victory became instead the place where God's promise of eternal salvation for man began. And Christmas is the very day on which that living covenant of God's promise came into this world as a baby."
+        },
+        {
+          "ko": "사랑하는 형제 자매 여러분, 가만히 돌아보면 우리는 참 두려워하며 세상을 살아갑니다. 하나님의 영광을 보아도 두렵습니다. 마귀의 도전을 받아도 두렵습니다. 일이 잘되어도 두렵습니다. 이것을 잃을까 두렵습니다. 일이 안되어도 두렵습니다. 이대로 끝날까 두렵습니다. 그렇습니다. 우리의 인생은 두려움의 인생입니다.",
+          "en": "Dear brothers and sisters, when we quietly look back, we live in this world in great fear. We are afraid when we see the glory of God. We are afraid when the devil challenges us. We are afraid even when things go well. We are afraid that we may lose it. We are afraid when things do not go well. We are afraid that it may all end like this. Yes. Our life is a life of fear."
+        },
+        {
+          "ko": "우리가 자녀를 위해 기도합니다. 기도한 대로 아이가 원하던 학교에 들어갔습니다. 직장을 잡았습니다. 결혼을 했습니다. 아이를 출산했습니다. 참으로 감사합니다. 그런데 이제는 집을 떠나 혼자 지낼 아이가 염려됩니다. 건강이 염려되고, 사고가 염려되고, 그의 친구를 염려하고, 기도하기 전에도 염려하고, 기도가 이루어진 뒤에도 염려하는 것이 우리입니다. 사랑하는 사람과도 언젠가는 헤어져야 합니다. 건강검진 결과를 기다리는 며칠 동안 우리 마음이 얼마나 무겁습니까. 죽음 앞에서 우리는 사랑하는 사람을 붙들 수 없습니다. 내 생명도 단 하루 더 늘릴 수 없습니다. 그래서 우리는 웃으면서도 마음 한구석에 늘 두려움을 안고 살아갑니다. 그게 인간의 한계이고 인생의 모습입니다.",
+          "en": "We pray for our children. Just as we prayed, our child got into the hoped-for school. Our child found a job. Our child got married. Our child had a baby. We are truly thankful. But now we worry about that child, who will leave home and live alone. We are people who worry about the child's health, worry about accidents, worry about the child's friends, worry before we pray, and worry even after the prayer has been answered. Even from those we love we must one day part. How heavy our hearts are during the few days we wait for the results of a medical checkup. Before death we cannot hold on to the one we love. Nor can we add even a single day to our own life. So even while we smile, we live always carrying fear in a corner of our hearts. That is the limit of man and the shape of human life."
+        },
+        {
+          "ko": "오늘 읽은 말씀은 바로 이 모습을 가리켜, 우리가 죽기를 무서워하므로 일생에 매여 종노릇한다고 말씀합니다. 그리고 그런 우리를 놓아 주시려고 하나님의 아들이 오셨다고 선포합니다.",
+          "en": "The passage we read today points to this very condition and says that through fear of death we are all our lifetime subject to bondage. And it proclaims that the Son of God came to deliver us who are like that."
+        },
+        {
+          "ko": "먼저 우리의 원수 마귀에 대하여 성경이 어떻게 말씀하는지, 구약의 두 사람을 통해 살펴보겠습니다.",
+          "en": "First, let us look, through two men of the Old Testament, at what the Bible says about our enemy the devil."
+        },
+        {
+          "ko": "2. 사탄도 하나님의 허락을 받아야 합니다",
+          "en": "2. Even Satan Must Have God's Permission",
+          "section": true
+        },
+        {
+          "ko": "먼저 욥입니다.",
+          "en": "First, Job."
+        },
+        {
+          "ko": "하루는 하나님의 아들들이 여호와 앞에 섰는데, 사탄도 그 가운데 있었습니다. 하나님께서 욥과 같이 순전하고 정직한 자가 세상에 없다고 자랑을 하셨습니다. 그러자 사탄이 말합니다. 욥이 어찌 까닭 없이 하나님을 경외하겠습니까. 하나님께서 지켜 주시고 복을 주시니까 경외하는 것입니다. 가진 것을 다 거두어 보십시오. 틀림없이 하나님을 욕할 것입니다. 그때 하나님께서 이렇게 말씀하셨습니다.",
+          "en": "One day the sons of God came to present themselves before the LORD, and Satan also was among them. God boasted that there was none like Job in the earth, a perfect and an upright man. Then Satan speaks. Does Job fear God for nothing? It is because God protects him and blesses him that he fears Him. Take away all that he has. He will surely curse God. Then God said this:"
+        },
+        {
+          "ko": "\"여호와께서 사단에게 이르시되 내가 그의 소유물을 다 네 손에 붙이노라 오직 그의 몸에는 네 손을 대지 말지니라 사단이 곧 여호와 앞에서 물러가니라\" (욥기 1:12)",
+          "en": "\"And the LORD said unto Satan, Behold, all that he hath is in thy power; only upon himself put not forth thine hand. So Satan went forth from the presence of the LORD.\" (Job 1:12)"
+        },
+        {
+          "ko": "여기서 놀라운 것은 성경이 사탄이 어디까지 할 수 있다고 적고 계신가 하는 것입니다. 성경은 하나님을 대적한다는 사탄조차도 하나님께서 허락하신 데까지만 우리에게 해를 가할 수 있다고 적고 있다는 것입니다.",
+          "en": "What is astonishing here is how far the Bible says Satan is able to go. The Bible records that even Satan, who is said to oppose God, can harm us only as far as God has permitted."
+        },
+        {
+          "ko": "여기 “오직”이라는 말씀을 보십시오. 하나님께서는 절대로 욥의 몸에는 손을 대지 말라고 하셨습니다. 나중에 욥의 몸을 치도록 허락하실 때에도 생명은 해하지 말라고 선을 그으셨습니다. 하나님께서 허락하셨다는 이 말씀은 하나님이 멀리서 구경만 하셨다는 뜻이 아닙니다. 모든 일에 경계를 그으신 분도 하나님이시고, 그 일의 시작과 엄정한 그 끝을 정하신 분도 하나님이시기 때문입니다.",
+          "en": "Look at the word “only” here. God said that Satan must by no means put forth his hand upon Job himself. Later, even when He permitted Satan to strike Job's body, He drew a line, saying that he must not harm his life. To say that God permitted it does not mean that God only looked on from afar. For it is God who drew the boundary in every matter, and it is God who appointed the beginning of it and its strict end."
+        },
+        {
+          "ko": "욥은 이에 하루아침에 재산을 다 잃고 열 자녀를 잃었습니다. 그때 욥이 겉옷을 찢고 머리털을 밀고 땅에 엎드려 하나님께 경배하며 한 말입니다.",
+          "en": "So Job in a single day lost all his possessions and lost his ten children. This is what Job said then, as he rent his mantle, shaved his head, fell down upon the ground, and worshipped God:"
+        },
+        {
+          "ko": "\"가로되 내가 모태에서 적신이 나왔사온즉 또한 적신이 그리로 돌아 가올찌라 주신 자도 여호와시요 취하신 자도 여호와시오니 여호와의 이름이 찬송을 받으실찌니이다 하고\" (욥기 1:21)",
+          "en": "\"And said, Naked came I out of my mother’s womb, and naked shall I return thither: the LORD gave, and the LORD hath taken away; blessed be the name of the LORD.\" (Job 1:21)"
+        },
+        {
+          "ko": "사탄은 욥을 이렇게 치면 욥의 입에서 하나님을 욕하는 말이 나올 것이라고 장담했습니다. 그런데 정작 욥에게서 나온 것은 지존하신 하나님의 이름을 찬송하는 말이었습니다. 이것이 열 자녀를 한꺼번에 잃은 아버지의 입에서 나온 고백입니다. 우리 같으면 하나님을 크게 원망했을 것입니다. 그런데 욥은 땅에 엎드려 하나님을 예배했습니다. 사탄이 원하는 것과 실제로 이루어지는 것은 너무나 다른 것입니다. 욥을 무너뜨리려는 악한 뜻은 사탄에게서 나왔고, 그 죄는 온전히 사탄의 것입니다. 그러나 그 일의 끝이 어디에 이르는가는 오직 전능하신 하나님의 손에 있는 것입니다. 이 사탄마저도 하나님의 손에 붙들려 있는 것입니다.",
+          "en": "Satan was sure that if he struck Job in this way, words cursing God would come out of Job's mouth. But what actually came out of Job was words blessing the name of the Most High God. This is the confession that came from the mouth of a father who had lost ten children all at once. If it had been us, we would have complained bitterly against God. But Job fell down upon the ground and worshipped God. What Satan wants and what actually comes to pass are utterly different. The evil intent to bring Job down came from Satan, and that sin is wholly Satan's. But where the matter ends is in the hand of Almighty God alone. Even this Satan is held in the hand of God."
+        },
+        {
+          "ko": "그런데 우리는 사탄이 하나님의 손에 붙들려 있다는 말씀을 듣고도 여전히 의심합니다. 하나님께서 나를 위해서도 그렇게 하실까. 내가 하나님께 그럴 만한 가치가 있는 사람일까. 내가 지은 죄를 하나님께서 다 아시는데, 그래도 나를 지켜 주실까. 우리는 스스로를 의심하고, 동시에 하나님을 의심합니다. 사랑하는 형제 자매 여러분, 하나님께서 나를 지키시는 이유는 나의 가치에 있지 않습니다. 이것은 오직 하나님의 신실하심에 있는 것입니다. 하나님께서는 당신이 약속하신 것을 끝까지 지키시는 분이시기 때문입니다.",
+          "en": "Yet even after hearing that Satan is held in the hand of God, we still doubt. Would God do that for me as well? Am I a person worth that much to God? God knows all the sins I have committed; will He still keep me? We doubt ourselves, and at the same time we doubt God. Dear brothers and sisters, the reason God keeps me does not lie in my worth. It lies in the faithfulness of God alone. For God is the One who keeps to the end what He has promised."
+        },
+        {
+          "ko": "3. 하나님께는 우연이 없습니다",
+          "en": "3. With God Nothing Is by Chance",
+          "section": true
+        },
+        {
+          "ko": "이번에는 이스라엘 왕 아합을 살펴보겠습니다.",
+          "en": "This time let us look at Ahab, king of Israel."
+        },
+        {
+          "ko": "아합이 길르앗 라못을 치려고 선지자 사백 명가량을 모아 물었습니다. 모두 싸우러 올라가라고 했습니다. 왕이 승리한다는 것입니다. 하나님께서 그 성을 왕의 손에 붙이실 것이라고 했습니다. 그때 같이 있던 유다 왕 여호사밧이 또 물어볼 여호와의 선지자가 없느냐고 묻자, 아합은 미가야가 있지만 그는 늘 흉한 일만 예언하니 자기가 미워한다고 했습니다. 불려 온 미가야는 자기가 본 하늘의 일을 그대로 전합니다. 아합을 꾀어 죽게 할 자가 누구냐 하실 때에 한 영이 나섰다는 것입니다.",
+          "en": "Ahab, meaning to attack Ramoth-gilead, gathered about four hundred prophets and inquired of them. They all told him to go up and fight. They said the king would win. They said God would deliver the city into the king's hand. Then Jehoshaphat king of Judah, who was with him, asked whether there was not a prophet of the LORD besides, of whom they might inquire; and Ahab said that there was Micaiah, but that he hated him, because he always prophesied only evil. Micaiah, when he was brought, tells exactly what he saw in heaven. He says that when God asked who would entice Ahab to his death, a spirit came forward."
+        },
+        {
+          "ko": "\"여호와께서 저에게 이르시되 어떻게 하겠느냐 가로되 내가 나가서 거짓말 하는 영이 되어 그 모든 선지자의 입에 있겠나이다 여호와께서 가라사대 너는 꾀이겠고 또 이루리라 나가서 그리하라 하셨은즉\" (열왕기상 22:22)",
+          "en": "\"And the LORD said unto him, Wherewith? And he said, I will go forth, and I will be a lying spirit in the mouth of all his prophets. And he said, Thou shalt persuade him, and prevail also: go forth, and do so.\" (1 Kings 22:22)"
+        },
+        {
+          "ko": "성경은 이 영을 그저 “한 영”이라고만 합니다. 그러나 이 영도 하나님께서 “나가서 그리하라” 허락하실 때에야 비로소 나갈 수 있었습니다.",
+          "en": "The Bible calls this spirit simply “a spirit.” But this spirit too could go out only when God permitted it, saying, “Go forth, and do so.”"
+        },
+        {
+          "ko": "그러니까 심지어는 악한 영이 원하는 대로 일이 이루어지는 그때에도 그 뒤에서는 하나님의 뜻이 이루어지고 있다는 것입니다.",
+          "en": "That is to say, even at the very moment when things are turning out just as an evil spirit wishes, behind it the will of God is being accomplished."
+        },
+        {
+          "ko": "기어이 아합은 미가야를 옥에 가두고 싸움터로 나갔습니다. 두려운 마음에 혹시라도 죽지 않으려고 왕복을 벗고 변장까지 했습니다. 성경은 말씀하십니다.",
+          "en": "In the end Ahab put Micaiah in prison and went out to the battlefield. Out of fear, so that he might by any means escape death, he even took off his royal robes and disguised himself. The Bible says:"
+        },
+        {
+          "ko": "\"한 사람이 우연히 활을 당기어 이스라엘 왕의 갑옷 솔기를 쏜지라 왕이 그 병거 모는 자에게 이르되 내가 부상하였으니 네 손을 돌이켜 나로 군중에서 나가게 하라 하였으나\" (열왕기상 22:34)",
+          "en": "\"And a certain man drew a bow at a venture, and smote the king of Israel between the joints of the harness: wherefore he said unto the driver of his chariot, Turn thine hand, and carry me out of the host; for I am wounded.\" (1 Kings 22:34)"
+        },
+        {
+          "ko": "그날 저녁 아합은 숨을 거두었습니다. 성경은 아합의 피가 병거 바닥에 고였고, 사마리아 못에서 병거를 씻을 때 개들이 그 피를 핥았다고 기록합니다. 여호와께서 하신 말씀대로 된 것입니다. 아합은 변장으로 사람의 눈은 피할 수 있었지만, 하나님의 눈은 피할 수 없었습니다. 활을 쏜 사람은 자기가 왕을 쏘는 줄도 몰랐습니다. 사람의 눈에는 우연히 날아온 화살이었습니다. 그러나 하나님께는 우연이 없습니다. 사람이 계획하지 않은 일도 하나님의 계획 밖에 있지 않습니다. 거짓 영의 성공이 곧 하나님의 말씀을 미워한 아합에게 내리신 심판이 되었기 때문입니다. 사탄과 악한 영들은 스스로는 전혀 원하지 않으면서도 결국 하나님의 일을 하게 되는 것입니다. 사탄은 하나님을 감히 대적하고 거역할 수는 있습니다. 그러나 하나님의 뜻을 막을 수는 없습니다.",
+          "en": "That evening Ahab breathed his last. The Bible records that Ahab's blood pooled in the bottom of the chariot, and that when the chariot was washed at the pool of Samaria, the dogs licked up his blood. It happened according to the word which the LORD had spoken. By his disguise Ahab could escape the eyes of men, but he could not escape the eyes of God. The man who shot the arrow did not even know that he was shooting at the king. In the eyes of men it was an arrow that flew by chance. But with God nothing is by chance. Even what man has not planned is not outside the plan of God. For the success of the lying spirit became the very judgment God brought upon Ahab, who hated the word of God. Satan and evil spirits, though they themselves do not want it at all, end up doing the work of God. Satan can dare to oppose God and rebel against Him. But he cannot stop the will of God."
+        },
+        {
+          "ko": "심판의 화살 하나도 우연이 아니라면, 하나님의 자신의 자녀를 향한 돌봄은 더더욱 우연이 아닌 것입니다. 이제 예수님의 말씀을 들어 보십시오.",
+          "en": "If not even a single arrow of judgment is by chance, how much less is God's care for His own children by chance. Now hear the words of Jesus:"
+        },
+        {
+          "ko": "\"참새 두 마리가 한 앗사리온에 팔리는 것이 아니냐 그러나 너희 아버지께서 허락지 아니하시면 그 하나라도 땅에 떨어지지 아니하리라\" (마태복음 10:29)",
+          "en": "\"Are not two sparrows sold for a farthing? and one of them shall not fall on the ground without your Father.\" (Matthew 10:29)"
+        },
+        {
+          "ko": "\"너희에게는 머리털까지 다 세신바 되었나니\" (마태복음 10:30)",
+          "en": "\"But the very hairs of your head are all numbered.\" (Matthew 10:30)"
+        },
+        {
+          "ko": "\"두려워하지 말라 너희는 많은 참새보다 귀하니라\" (마태복음 10:31)",
+          "en": "\"Fear ye not therefore, ye are of more value than many sparrows.\" (Matthew 10:31)"
+        },
+        {
+          "ko": "참새도 땅에 떨어집니다. 그러나 하나님 아버지의 허락 없이는 단 한 마리도 떨어지지 않습니다. 여기 “너희 아버지”라는 말씀을 보십시오. 아합에게 날아간 화살 하나까지 다스리시는 그 하나님을 예수님께서는 “너희 아버지”라고 부르시는 것입니다. 주님께서 자신의 제자들을 핍박이 기다리는 세상으로 보내시며 하신 말씀입니다. 그러므로 이 말씀은 그들에게 고난이 없을 것이라는 약속이 아닙니다. 오직 고난 가운데서도 하나님은 너희 아버지시라는 말씀입니다. 사랑하는 형제 자매 여러분, 바로 이것이 우리에게 유일한 위로가 되는 것입니다. 결단코 이 진실을 믿는 것만이 중요한 것입니다. 우리 인생에 우연처럼 찾아오는 그 일들도 결코 하나님 아버지의 손을 벗어나지 않기 때문입니다.",
+          "en": "Sparrows too fall to the ground. But without the permission of God the Father, not a single one falls. Look at the words “your Father” here. The very God who rules even the one arrow that flew to Ahab, Jesus calls “your Father.” These are words the Lord spoke as He sent His disciples out into a world where persecution awaited them. Therefore this word is not a promise that they would have no suffering. It is simply the word that even in the midst of suffering God is your Father. Dear brothers and sisters, this is the very thing that is our only comfort. Most surely, the only thing that matters is to believe this truth. For even the things that come into our lives as if by chance never slip out of the hand of God the Father."
+        },
+        {
+          "ko": "그 아버지께서 우리의 머리털까지 다 세신바 되셨습니다. 그리고 우리를 많은 참새보다 귀하다고 말씀하십니다. 세상은 사람의 값을 가진 것으로만 매깁니다. 돈과 건강과 쓸모로 가치를 매깁니다. 그러나 하나님 아버지께서는 우리를 그렇게 보지 않으십니다. 우리를 사랑하시는 아버지이시기 때문입니다. 우리의 하나님 앞에서의 그 귀함은 우리가 만들어 낸 값이 아닙니다. 그것은 하나님 아버지께서 우리에게 매기신 값입니다.",
+          "en": "That Father has numbered even the very hairs of our head. And He says that we are of more value than many sparrows. The world sets a person's price only by what he has. It sets his value by money, health, and usefulness. But God the Father does not see us that way. For He is the Father who loves us. That preciousness of ours before God is not a price we have made for ourselves. It is the price that God the Father has set on us."
+        },
+        {
+          "ko": "4. 하나님을 믿는다는 것은 하나님을 신뢰한다는 것입니다",
+          "en": "4. To Believe God Is to Trust God",
+          "section": true
+        },
+        {
+          "ko": "우리는 하나님께서 지켜 주신다고 믿는다면서도, 막상 어려운 일이 닥치면 왜 이런 일을 허락하셨는지 알 수가 없어 온통 마음이 흔들립니다. 병원에서 뜻밖의 진단을 받았을 때, 사업이 어려워졌을 때, 자녀가 길을 잃었을 때 우리는 “왜 나인가?!” 하고 생각합니다. 하나님께서 이러시는 이유만이라도 알려 주시면 좋겠다는 마음이 드는 것입니다.",
+          "en": "We say we believe that God keeps us, and yet when a hard thing actually comes upon us, we cannot understand why He has allowed it, and our hearts are shaken through and through. When we receive an unexpected diagnosis at the hospital, when the business falls on hard times, when a child loses the way, we think, “Why me?!” We find ourselves wishing that God would at least tell us the reason He is doing this."
+        },
+        {
+          "ko": "여기서 욥과 아합을 한 번 같이 보십시오. 욥은 하늘에서 있었던 일을 전혀 모르고도 오히려 하나님을 경배했습니다. 아합은 미가야를 통해 하늘의 일을 다 듣고도 그럼에도 하나님의 말씀을 거역했습니다. 우리는 욥기를 읽었기에 하늘에서 사탄이 한 말을 다 압니다. 그러나 정작 그 일을 당한 욥은 이것을 전혀 몰랐습니다. 반대로 아합은 싸움에 나가기도 전에 하나님의 모든 뜻을 다 들었습니다. 자기 앞의 선지자들이 왜 한결같이 싸움에 올라가라고 하는지도 들었습니다. 그러나 설명을 들은 사람은 하나님의 뜻을 거절했고, 오히려 설명을 듣지 못한 사람은 오직 하나님을 경배한 것입니다.",
+          "en": "Here, look at Job and Ahab side by side for a moment. Job knew nothing at all of what had taken place in heaven, and yet he worshipped God. Ahab heard through Micaiah everything that had taken place in heaven, and even so he disobeyed the word of God. Because we have read the book of Job, we know everything Satan said in heaven. But Job himself, the one who went through it, knew nothing of this. Ahab, on the contrary, heard the whole will of God before he ever went out to battle. He even heard why the prophets before him were all alike telling him to go up to the battle. Yet the man who heard the explanation rejected the will of God, and the man who heard no explanation was the one who worshipped God alone."
+        },
+        {
+          "ko": "그러면 우리가 하나님께 우리의 삶을 맡기는 데 꼭 필요한 것이 하나님의 뜻의 설명을 듣는 것입니까? 아닙니다. 오직 내가 알지 못하는 일까지 다 아시는 하나님만을 단단히 신뢰하는 믿음만이 필요한 것입니다.",
+          "en": "Then is hearing an explanation of God's will the thing we must have in order to entrust our lives to God? No. The only thing needed is faith that firmly trusts God alone, who knows even the things I do not know."
+        },
+        {
+          "ko": "물론 욥도 탄식했습니다. 극심한 고통 가운데 자기의 생일을 저주하기까지 했습니다. 그러나 그럼에도 하나님께서는 끝내 욥에게 그 고난의 이유를 설명해 주지 않으셨습니다. 그 대신 하나님께서 친히 욥에게 나타나셨습니다. 그때 욥이 이렇게 고백합니다.",
+          "en": "Of course Job too lamented. In his extreme pain he went so far as to curse the day of his birth. Yet even so, God never did explain to Job the reason for his suffering. Instead, God Himself appeared to Job. Then Job confesses this:"
+        },
+        {
+          "ko": "\"내가 주께 대하여 귀로 듣기만 하였삽더니 이제는 눈으로 주를 뵈옵나이다\" (욥기 42:5)",
+          "en": "\"I have heard of thee by the hearing of the ear: but now mine eye seeth thee.\" (Job 42:5)"
+        },
+        {
+          "ko": "\"그러므로 내가 스스로 한하고 티끌과 재 가운데서 회개하나이다\" (욥기 42:6)",
+          "en": "\"Wherefore I abhor myself, and repent in dust and ashes.\" (Job 42:6)"
+        },
+        {
+          "ko": "욥은 이유를 듣고 고개를 끄덕이며 자신의 처지를 납득한 것이 아닙니다. 욥은 자신의 눈으로 하나님을 뵈었을 때, 티끌과 재 가운데 엎드려 회개하며 하나님께 경배드린 것입니다. 그렇습니다. 욥에게 필요했던 것은 어떤 설명이 아니었습니다. 욥에게 필요했던 것은 오직 하나님이셨습니다. 성경은 말씀하십니다.",
+          "en": "Job did not hear the reason, nod his head, and come to terms with his situation. When Job saw God with his own eyes, he fell down in dust and ashes, repented, and worshipped God. Yes. What Job needed was not some explanation. What Job needed was God alone. The Bible says:"
+        },
+        {
+          "ko": "\"너는 마음을 다하여 여호와를 의뢰하고 네 명철을 의지하지 말라\" (잠언 3:5)",
+          "en": "\"Trust in the LORD with all thine heart; and lean not unto thine own understanding.\" (Proverbs 3:5)"
+        },
+        {
+          "ko": "그렇습니다. 이 신뢰가 믿음의 본질입니다. 하나님을 믿는다는 것은 하나님을 신뢰한다는 것입니다. 주님을 믿는다고 고백한다면, 우리는 오직 주님을 신뢰해야 합니다. 믿음은 내가 하나님께 일일이 설명을 받아 낸 뒤에 옛다 하고 도장을 찍어 드리는 결재가 아닙니다. 완전히 맡긴다는 것은 내 앞날을 다 이해했다는 뜻이 아니라, 내 앞날을 쥐신 분이 오직 하나님 한 분뿐이심을 하나님 앞에서 회개함으로 인정하는 것입니다.",
+          "en": "Yes. This trust is the essence of faith. To believe God is to trust God. If we confess that we believe the Lord, we must trust the Lord alone. Faith is not an approval that I stamp for God, as if to say “there you are,” after I have gotten an explanation from Him point by point. To entrust everything completely does not mean that I have understood all my future; it means acknowledging before God, in repentance, that the One who holds my future is God and God alone."
+        },
+        {
+          "ko": "우리는 오늘 밤도 기도하고 잠자리에 듭니다. 그러나 내일 아침 눈을 떴을 때 기도하던 그 문제가 그대로 남아 있을 수도 있습니다. 그럼에도 우리는 그 문제를 하나님께 또 맡기고 잠들 수 있습니다. 나의 내일이 오직 나를 사랑하시는 아버지의 손에 있기 때문입니다. 우리가 앞날을 하나님께 완전히 맡겨도 되는 것은 내 귀로 듣는 설명에 있지 않습니다. 이는 하나님께서 이미 십자가에서 행하신 일, 목숨을 바쳐 나를 사랑하신 그 사랑에 있는 것입니다.",
+          "en": "Tonight too we will pray and go to bed. But when we open our eyes tomorrow morning, the problem we were praying about may still be there, just as it was. Even so, we can entrust that problem to God once more and fall asleep. For my tomorrow is in the hand of the Father alone, who loves me. The ground on which we may entrust our future completely to God does not lie in an explanation I hear with my ears. It lies in what God has already done on the cross, in that love with which He loved me and gave His life."
+        },
+        {
+          "ko": "5. 문제는 우리에게 있었습니다",
+          "en": "5. The Problem Was in Us",
+          "section": true
+        },
+        {
+          "ko": "사랑하는 형제 자매 여러분, 욥에게 필요했던 것은 하나님이셨습니다. 오늘 우리에게도 하나님이 필요합니다. 그러나 죄인인 우리는 거룩하신 하나님 앞에 설 수가 없습니다. 목자들이 주의 영광 앞에서 크게 무서워했던 것도 바로 이 때문입니다.",
+          "en": "Dear brothers and sisters, what Job needed was God. Today we too need God. But we, who are sinners, cannot stand before the holy God. This is the very reason the shepherds were sore afraid before the glory of the Lord."
+        },
+        {
+          "ko": "우리는 아합의 이야기를 들으면서 하나님께서 아합을 어떻게 심판하셨는가는 잘 기억합니다. 그러나 정작 우리 자신도 하나님의 심판을 받아 마땅한 죄인이라는 사실은 쉽게 잊어버립니다. 듣고 싶은 말씀만 듣고, 마음에 걸리는 말씀은 못 들은 척 지나가는 아합이 바로 우리 안에 있는 것입니다.",
+          "en": "As we listen to the story of Ahab, we remember well how God judged Ahab. But we easily forget that we ourselves are sinners who deserve the judgment of God. The Ahab who hears only the word he wants to hear, and passes by the word that troubles his heart as though he had not heard it, is right here within us."
+        },
+        {
+          "ko": "하나님께서 오늘 당장 사탄의 모든 활동을 멈추신다 해도, 우리가 이미 지은 죄는 그대로 남아 있습니다. 사탄을 다스리시기 위해서라면 하나님의 아들이 사람이 되실 필요가 없었습니다. 하나님께서는 이미 사탄을 다스리고 계셨기 때문입니다. 그렇습니다. 문제는 우리에게 있었던 것입니다.",
+          "en": "Even if God were to stop all the activity of Satan this very day, the sins we have already committed would still remain as they are. If it were only to rule over Satan, the Son of God would not have needed to become man. For God was already ruling over Satan. Yes. The problem was in us."
+        },
+        {
+          "ko": "그래서 하나님께서 우리를 찾아오셨습니다. 욥에게 친히 나타나셨던 하나님께서 이제는 친히 사람이 되어 우리에게 오신 것입니다. 우리를 심판하시려고 영광 가운데 오신 것이 아닙니다. 우리의 죄를 대신 담당하시려고 우리와 같은 혈육을 입고 구유에 누우신 것입니다. 이것이 바로 성탄입니다.",
+          "en": "So God came to seek us. The God who had appeared to Job in person has now Himself become man and come to us. He did not come in glory to judge us. He put on flesh and blood like ours and lay in a manger, in order to bear our sins in our place. This is Christmas."
+        },
+        {
+          "ko": "6. 하나님의 아들이 오신 이유",
+          "en": "6. Why the Son of God Came",
+          "section": true
+        },
+        {
+          "ko": "사도 요한은 하나님의 아들이 오신 이유를 분명하게 밝힙니다.",
+          "en": "The apostle John states plainly the reason the Son of God came:"
+        },
+        {
+          "ko": "\"그가 우리 죄를 없이 하려고 나타내신바 된 것을 너희가 아나니 그에게는 죄가 없느니라\" (요한일서 3:5)",
+          "en": "\"And ye know that he was manifested to take away our sins; and in him is no sin.\" (1 John 3:5)"
+        },
+        {
+          "ko": "\"죄를 짓는 자는 마귀에게 속하나니 마귀는 처음부터 범죄함이니라 하나님의 아들이 나타나신 것은 마귀의 일을 멸하려 하심이니라\" (요한일서 3:8)",
+          "en": "\"He that committeth sin is of the devil; for the devil sinneth from the beginning. For this purpose the Son of God was manifested, that he might destroy the works of the devil.\" (1 John 3:8)"
+        },
+        {
+          "ko": "우리 주 예수 그리스도께서는 우리 죄를 없이 하시려고 이 땅에 오셨습니다. 그리고 바로 그것이 마귀의 일을 멸하시는 것입니다. 하나는 우리 안의 문제이고, 다른 하나는 우리 밖의 대적입니다. 그러나 하나님의 아들께서는 이 둘을 따로따로 해결하지 않으셨습니다.",
+          "en": "Our Lord Jesus Christ came to this earth to take away our sins. And that very thing is the destroying of the works of the devil. The one is the problem within us, and the other is the enemy outside us. But the Son of God did not deal with these two separately."
+        },
+        {
+          "ko": "그러면 예수님께서 어떻게 이 두 가지를 이루셨습니까? 우리를 대신하여 죽으심으로 두 가지를 한꺼번에 이루셨습니다.",
+          "en": "Then how did Jesus accomplish these two things? By dying in our place He accomplished both at once."
+        },
+        {
+          "ko": "오늘 봉독한 말씀을 다시 생각해 보십시오. 자녀들이 혈육에 속하였으므로 예수님께서도 한 모양으로 혈육에 속하셨다고 했습니다. 보통 갓난아기를 보면 우리는 이 아이가 자라서 무엇이 될까 기대합니다. 그런데 히브리서는 하나님의 아들이 혈육을 입으신 이유를 죽으심으로 설명합니다. 죽으실 수 없는 하나님의 아들께서 죽으실 수 있는 육신의 몸을 입으신 것입니다. 베들레헴 구유에 누우신 아기 예수님의 작은 손과 발은 장차 우리를 위하여 못 박히실 손과 발이었습니다.",
+          "en": "Think again about the passage we read today. It said that because the children are partakers of flesh and blood, Jesus also Himself likewise took part of the same. Usually, when we see a newborn baby, we look forward to what this child will grow up to be. But Hebrews explains the reason the Son of God put on flesh and blood by His death. The Son of God, who cannot die, put on a body of flesh that can die. The small hands and feet of the baby Jesus lying in the manger at Bethlehem were the hands and feet that would one day be nailed for us."
+        },
+        {
+          "ko": "죄를 지은 사람은 우리입니다. 죗값으로 죽어야 할 사람도 우리입니다. 그런데 죄 없으신 하나님의 아들께서 우리를 대신하여 죽으시려고 우리와 같은 사람이 되셨습니다. 우리가 받아야 할 형벌을 예수님께서 대신 받으셨습니다. 우리가 죽어야 할 그 자리에서 예수님께서 죽으셨습니다. 마리아가 강보에 싸서 구유에 뉘었던 바로 그 몸으로 십자가에서 우리의 죄를 담당하신 것입니다.",
+          "en": "The ones who sinned are we. The ones who must die as the wages of sin are also we. Yet the sinless Son of God became a man like us in order to die in our place. The punishment we should have received, Jesus received in our place. In the very place where we should have died, Jesus died. In the very body that Mary wrapped in swaddling clothes and laid in a manger, He bore our sins on the cross."
+        },
+        {
+          "ko": "그 생명은 누군가에게 억지로 빼앗긴 생명이 아니었습니다. 예수님께서 친히 말씀하셨습니다.",
+          "en": "That life was not a life taken from Him by force by anyone. Jesus Himself said:"
+        },
+        {
+          "ko": "\"이를 내게서 빼앗는 자가 있는 것이 아니라 내가 스스로 버리노라 나는 버릴 권세도 있고 다시 얻을 권세도 있으니 이 계명은 내 아버지에게서 받았노라 하시니라\" (요한복음 10:18)",
+          "en": "\"No man taketh it from me, but I lay it down of myself. I have power to lay it down, and I have power to take it again. This commandment have I received of my Father.\" (John 10:18)"
+        },
+        {
+          "ko": "헤롯과 본디오 빌라도와 이방인과 이스라엘 백성이 예수님을 십자가에 매달자고 모였습니다. 그러나 초대 교회는 이들에게 죄를 묻기보다, 그들이 하나님의 권능과 뜻대로 예정하신 것을 행했을 뿐이라고 기도했습니다. 그러나 사람인 빌라도는 자기에게 예수님을 놓아줄 권세도 있고 못 박을 권세도 있다고 큰소리쳤습니다. 하지만 예수님께서는 위에서 주지 아니하셨더라면 너에게 아무 권세도 없었을 것이라고 그의 어리석음을 바로잡아 주셨습니다. 그렇습니다. 사람의 악한 뜻조차 결국 하나님의 뜻을 이루는 데 쓰인 것입니다. 그리고 예수님께서는 바로 그 십자가 위에서 죽으심으로 사망의 권세를 잡은 마귀의 권세를 깨뜨리셨습니다. 우리의 죄가 용서받았으니 사탄은 더 이상 우리를 고소할 근거가 없습니다. 죄를 없이 하시는 구세주의 일과 마귀의 일을 멸하시는 심판의 일이 십자가에서 하나로 이루어진 것입니다.",
+          "en": "Herod and Pontius Pilate, with the Gentiles and the people of Israel, gathered together to hang Jesus on the cross. Yet the early church, rather than charging them with the guilt, prayed that they had only done what God's power and will had determined beforehand. But Pilate, a mere man, boasted that he had power to release Jesus and power to crucify Him. Yet Jesus corrected his folly, telling him that he would have had no power at all unless it had been given him from above. Yes. Even the evil intent of men was in the end used to accomplish the will of God. And by dying on that very cross, Jesus broke the power of the devil, who had the power of death. Since our sins have been forgiven, Satan no longer has any ground on which to accuse us. The Saviour's work of taking away sin and the work of judgment that destroys the works of the devil were accomplished as one on the cross."
+        },
+        {
+          "ko": "죽음은 성자 하나님이신 예수님을 감히 붙들지 못했습니다. 예수님께서는 사흘 만에 죽음을 이기시고 다시 살아나셨습니다. 무덤을 막았던 돌은 굴려졌고 무덤은 비어 있었습니다. 하나님께서 에덴에서 인간에게 하신 약속이 이렇게 이루어졌습니다. 지난 성탄에 함께 예배하던 식구가 올해는 곁에 없을 수도 있습니다. 그러나 예수님께서 다시 살아나셨기 때문에, 주님이 다시 오실 날에 하나님께서 주 안에서 잠든 이들을 다시 살리실 것을 우리는 믿습니다. 이것이 죽기를 무서워하여 종노릇하던 우리에게 주신 기쁜 소식, 즉 복음입니다. 그러므로 죽음은 더 이상 우리 인생의 마지막이 아닙니다. 우리의 마지막은 알파와 오메가이시며, 다시 살아나신 예수님께 있습니다.",
+          "en": "Death could not hold Jesus, who is God the Son. On the third day Jesus overcame death and rose again. The stone that had closed the tomb was rolled away, and the tomb was empty. The promise God made to man in Eden was fulfilled in this way. A member of the family who worshipped with us last Christmas may not be beside us this year. But because Jesus rose again, we believe that on the day the Lord comes again God will raise those who have fallen asleep in the Lord. This is the glad news, that is, the gospel, given to us who through fear of death were subject to bondage. Therefore death is no longer the end of our life. Our end is with Jesus, who is the Alpha and the Omega, and who rose again."
+        },
+        {
+          "ko": "사랑하는 형제 자매 여러분, 우리가 하나님께 우리의 모든 것을 맡겨도 되는 증거가 바로 여기에 있습니다. 성경은 말씀하십니다.",
+          "en": "Dear brothers and sisters, here is the very proof that we may entrust everything we have to God. The Bible says:"
+        },
+        {
+          "ko": "\"자기 아들을 아끼지 아니하시고 우리 모든 사람을 위하여 내어주신 이가 어찌 그 아들과 함께 모든 것을 우리에게 은사로 주지 아니하시겠느뇨\" (로마서 8:32)",
+          "en": "\"He that spared not his own Son, but delivered him up for us all, how shall he not with him also freely give us all things?\" (Romans 8:32)"
+        },
+        {
+          "ko": "하나님께서는 우리 인생에 찾아오는 고난의 이유를 일일이 설명해 주지 않으십니다. 그러나 하나님은 하나뿐인 아들을 우리를 살리시기 위해 아끼지 않고 내어주셨습니다. 가장 귀한 아들을 이미 주신 하나님께서 그보다 작은 것을 아끼실 수가 없으십니다. 이것이 이 진리의 말씀의 핵심입니다. 그러므로 하나님의 사랑이 의심될 때, 과연 내가 사랑받을 만한 사람인가를 들여다보지 마십시오. 답은 나에게 있지 않기 때문입니다. 대신 하나님께서 나를 위하여 과연 누구를 내어주셨는가를 기억하시고, 묵상하십시오. 하나님은 우리에게 내세울 것이 있어서 독생자 성자 하나님 예수 그리스도를 내어주신 것이 아닙니다. 오직 우리를 사랑하셔서 내어주신 것입니다. 그러므로 내가 이해하지 못하는 오늘도, 알 수 없는 내일도, 흔들리는 나의 마음도, 불안도 염려도 모두 하나님께 맡길 수 있는 것입니다.",
+          "en": "God does not explain to us one by one the reasons for the sufferings that come into our lives. But God did not spare His only Son; He delivered Him up in order to save us. God, who has already given His most precious Son, cannot withhold anything less than that. This is the heart of this word of truth. Therefore, when you doubt the love of God, do not look into yourself to see whether you are a person worthy to be loved. For the answer is not in me. Instead, remember and meditate on whom God delivered up for me. God did not deliver up Jesus Christ, His only begotten Son, God the Son, because we had something to put forward. He delivered Him up only because He loved us. Therefore today, which I do not understand, and tomorrow, which I cannot know, and my wavering heart, and my anxiety and my worry, I can entrust them all to God."
+        },
+        {
+          "ko": "7. 누가 우리를 그리스도의 사랑에서 끊을 수 있겠습니까",
+          "en": "7. Who Shall Separate Us from the Love of Christ?",
+          "section": true
+        },
+        {
+          "ko": "성탄의 밤, 천사는 “무서워 말라”고 했습니다. 일이 잘되면 잃을까 두렵고, 안 되면 이대로 끝날까 두려운 우리를 죽음과 모든 두려움에서 건지시려고 하나님의 아들이 오셨습니다.",
+          "en": "On the night of Christmas the angel said, “Fear not.” The Son of God came to deliver us from death and from every fear, us who are afraid of losing it when things go well and afraid that it will all end like this when they do not."
+        },
+        {
+          "ko": "예수님은 우리를 위하여 태어나셨습니다. 우리를 위하여 죽으셨습니다. 우리를 위하여 다시 살아나셨습니다. 그리고 지금도 우리를 위하여 간구하고 계십니다.",
+          "en": "Jesus was born for us. He died for us. He rose again for us. And even now He is making intercession for us."
+        },
+        {
+          "ko": "\"누가 정죄하리요 죽으실 뿐아니라 다시 살아나신 이는 그리스도 예수시니 그는 하나님 우편에 계신 자요 우리를 위하여 간구하시는 자시니라\" (로마서 8:34)",
+          "en": "\"Who is he that condemneth? It is Christ that died, yea rather, that is risen again, who is even at the right hand of God, who also maketh intercession for us.\" (Romans 8:34)"
+        },
+        {
+          "ko": "사탄은 하나님을 감히 대적하고 거역할 수는 있습니다. 그러나 하나님의 뜻을 막을 수는 없습니다. 그러므로 이유를 다 알지 못하는 우리 인생의 불안한 날들에도, 아들을 내어주신 하나님께 우리의 전부를 완전히 맡겨도 되는 것입니다.",
+          "en": "Satan can dare to oppose God and rebel against Him. But he cannot stop the will of God. Therefore, even in the anxious days of our lives, when we do not know all the reasons, we may entrust our all completely to God, who delivered up His Son."
+        },
+        {
+          "ko": "누가 우리를 그리스도의 사랑에서 끊을 수 있겠습니까? 아무도 없습니다. 성경은 말씀하십니다.",
+          "en": "Who shall separate us from the love of Christ? No one. The Bible says:"
+        },
+        {
+          "ko": "\"그러나 이 모든 일에 우리를 사랑하시는 이로 말미암아 우리가 넉넉히 이기느니라\" (로마서 8:37)",
+          "en": "\"Nay, in all these things we are more than conquerors through him that loved us.\" (Romans 8:37)"
+        },
+        {
+          "ko": "\"내가 확신하노니 사망이나 생명이나 천사들이나 권세자들이나 현재 일이나 장래 일이나 능력이나\" (로마서 8:38)",
+          "en": "\"For I am persuaded, that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come,\" (Romans 8:38)"
+        },
+        {
+          "ko": "\"높음이나 깊음이나 다른 아무 피조물이라도 우리를 우리 주 그리스도 예수 안에 있는 하나님의 사랑에서 끊을 수 없으리라\" (로마서 8:39)",
+          "en": "\"Nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord.\" (Romans 8:39)"
+        },
+        {
+          "ko": "우리를 위하여 이 땅에 오신 아기 예수를 맞이하는 이 성탄에, 죽음과 모든 두려움의 사슬에서 온전히 놓임을 받고, 이유를 다 알지 못하는 캄캄한 날에도 하나뿐인 아들을 내어주신 아버지의 손을 굳게 붙들며, 두려움이 아니라 믿음으로 넉넉히 이기는 한마음 교회의 모든 성도님들 되시기를 예수 그리스도의 이름으로 간절히 축원 드립니다.",
+          "en": "This Christmas, as we welcome the baby Jesus who came to this earth for us, may all the saints of One Heart Church be fully set free from the chains of death and of every fear, hold fast the hand of the Father who delivered up His only Son even on dark days when we do not know all the reasons, and be more than conquerors, not by fear but by faith. I earnestly bless you in the name of Jesus Christ."
+        }
+      ],
+      "topics": [
+        {
+          "key": "incarnation",
+          "ko": "성육신",
+          "en": "Incarnation"
+        },
+        {
+          "key": "cross",
+          "ko": "십자가와 속죄",
+          "en": "The Cross and Atonement"
+        },
+        {
+          "key": "providence",
+          "ko": "섭리",
+          "en": "Providence"
+        },
+        {
+          "key": "faith",
+          "ko": "믿음",
+          "en": "Faith"
+        },
+        {
+          "key": "fear",
+          "ko": "두려움",
+          "en": "Fear"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "히브리서 2:14–15",
+          "en": "Hebrews 2:14–15"
+        },
+        {
+          "ko": "열왕기상 22:22",
+          "en": "1 Kings 22:22"
+        },
+        {
+          "ko": "열왕기상 22:34",
+          "en": "1 Kings 22:34"
+        },
+        {
+          "ko": "욥기 1:12",
+          "en": "Job 1:12"
+        },
+        {
+          "ko": "욥기 1:21",
+          "en": "Job 1:21"
+        },
+        {
+          "ko": "욥기 42:5–6",
+          "en": "Job 42:5–6"
+        },
+        {
+          "ko": "잠언 3:5",
+          "en": "Proverbs 3:5"
+        },
+        {
+          "ko": "마태복음 10:29–31",
+          "en": "Matthew 10:29–31"
+        },
+        {
+          "ko": "누가복음 2:9",
+          "en": "Luke 2:9"
+        },
+        {
+          "ko": "누가복음 2:10–11",
+          "en": "Luke 2:10–11"
+        },
+        {
+          "ko": "요한복음 10:18",
+          "en": "John 10:18"
+        },
+        {
+          "ko": "로마서 8:32",
+          "en": "Romans 8:32"
+        },
+        {
+          "ko": "로마서 8:34",
+          "en": "Romans 8:34"
+        },
+        {
+          "ko": "로마서 8:37–39",
+          "en": "Romans 8:37–39"
+        },
+        {
+          "ko": "요한일서 3:5",
+          "en": "1 John 3:5"
+        },
+        {
+          "ko": "요한일서 3:8",
+          "en": "1 John 3:8"
+        }
+      ]
     }
   ]
 };
