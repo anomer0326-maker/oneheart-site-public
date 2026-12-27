@@ -45144,6 +45144,868 @@ window.SERMONS_DATA = {
           "en": "1 John 3:8"
         }
       ]
+    },
+    {
+      "id": "2026-12-27",
+      "date": "2026-12-27",
+      "title_ko": "지금까지 좋은 포도주를 두었도다",
+      "title_en": "You Have Kept the Good Wine Until Now",
+      "scripture_ref_ko": "요한복음 2:6–10",
+      "scripture_ref_en": "John 2:6–10",
+      "preacher_ko": "유병훈 목사",
+      "preacher_en": "Rev. Byong H. Yoo",
+      "series": "",
+      "scripture_text": [
+        {
+          "ko": "\"거기 유대인의 결례를 따라 두세 통 드는 돌항아리 여섯이 놓였는지라 예수께서 저희에게 이르시되 항아리에 물을 채우라 하신즉 아구까지 채우니 이제는 떠서 연회장에게 갖다 주라 하시매 갖다 주었더니 연회장은 물로 된 포도주를 맛보고 어디서 났는지 알지 못하되 물 떠온 하인들은 알더라 연회장이 신랑을 불러 말하되 사람마다 먼저 좋은 포도주를 내고 취한 후에 낮은 것을 내거늘 그대는 지금까지 좋은 포도주를 두었도다 하니라\" (요한복음 2:6–10)",
+          "en": "\"And there were set there six waterpots of stone, after the manner of the purifying of the Jews, containing two or three firkins apiece. Jesus saith unto them, Fill the waterpots with water. And they filled them up to the brim. And he saith unto them, Draw out now, and bear unto the governor of the feast. And they bare it. When the ruler of the feast had tasted the water that was made wine, and knew not whence it was: (but the servants which drew the water knew;) the governor of the feast called the bridegroom, And saith unto him, Every man at the beginning doth set forth good wine; and when men have well drunk, then that which is worse: but thou hast kept the good wine until now.\" (John 2:6–10)"
+        }
+      ],
+      "slides": [
+        {
+          "type": "title",
+          "title_ko": "지금까지 좋은 포도주를 두었도다",
+          "title_en": "You Have Kept the Good Wine Until Now",
+          "ref_ko": "요한복음 2:6–10",
+          "ref_en": "John 2:6–10",
+          "preacher_ko": "유병훈 목사",
+          "preacher_en": "Rev. Byong H. Yoo",
+          "date": "2026-12-27"
+        },
+        {
+          "type": "question",
+          "label_ko": "들어가며",
+          "label_en": "Opening",
+          "ko": "그런데 성경은 나다나엘에게 베푸신 이 이적이 아니라, 오늘 본문의 가나의 이적을 주님의 처음 표적으로 꼽으십니다. 왜 그렇겠습니까?",
+          "en": "Yet the Bible counts as the Lord's first sign not this miracle done for Nathanael, but the miracle at Cana in today's passage. Why is that?"
+        },
+        {
+          "type": "bigidea",
+          "label_ko": "오늘의 한 문장",
+          "label_en": "Big Idea",
+          "ko": "연회장은 그 좋은 포도주가 어디서 났는지 몰랐습니다. 그러나 우리는 압니다. 그 좋은 포도주는 예수 그리스도의 십자가의 보혈이었다는 것입니다.",
+          "en": "The governor of the feast did not know where that good wine had come from. But we know. We know that the good wine was the precious blood of the cross of Jesus Christ.",
+          "left_ko": "주님께는",
+          "left_en": "For the Lord",
+          "left_desc_ko": "십자가 · 고통 · 죽음",
+          "left_desc_en": "The cross · suffering · death",
+          "right_ko": "우리에게는",
+          "right_en": "For Us",
+          "right_desc_ko": "죄 사함 · 기쁨 · 영원한 생명",
+          "right_desc_en": "The forgiveness of sins · joy · eternal life"
+        },
+        {
+          "type": "section",
+          "label_ko": "첫째",
+          "label_en": "First",
+          "num_ko": "첫째",
+          "num_en": "First",
+          "ko": "이보다 더 큰 일을 보리라",
+          "en": "You Will See Greater Things Than These"
+        },
+        {
+          "type": "point",
+          "label_ko": "사흘 만에 보이신 이적",
+          "label_en": "The Miracle Shown Three Days Later",
+          "ko": "그 약속을 하시고 사흘 만에, 자신의 죽음과 구원의 사역을 예언하는 이적을 가나의 결혼식장에서 보이신 것입니다.",
+          "en": "And three days after making that promise, He showed, at the wedding in Cana, a miracle that foretells His own death and His work of salvation."
+        },
+        {
+          "type": "point",
+          "label_ko": "삶의 자리에 함께하시는 주님",
+          "label_en": "The Lord Who Joins Us Where We Live",
+          "ko": "우리 주님은 거룩한 성전에만 계시는 것이 아니라, 우리가 웃고 떠들고 즐거워하는 삶의 자리에 언제나 동참하시는 주님이시기 때문입니다. 그리고 바로 그 자리에서 예수님께서 이적을 베푸시는 것입니다.",
+          "en": "It is because our Lord is not a Lord who stays only in the holy temple, but a Lord who always joins us in the places of life where we laugh and talk and rejoice. And in that very place Jesus performs His miracle."
+        },
+        {
+          "type": "point",
+          "label_ko": "더 큰 일",
+          "label_en": "The Greater Things",
+          "ko": "주님이 말씀하신 더 큰 일은 예수님께서 십자가에서 죽으시고, 다시 살아나시고, 하늘에 오르신 주님의 일인 것입니다. 그것은 구원의 사역이고 복음의 사역이며 성령의 사역인 것입니다.",
+          "en": "The greater things the Lord spoke of are the Lord's own work: that Jesus died on the cross, rose again, and ascended into heaven. That is the work of salvation, the work of the gospel, and the work of the Holy Spirit."
+        },
+        {
+          "type": "point",
+          "label_ko": "우리의 신랑 되신 주님",
+          "label_en": "The Lord Our Bridegroom",
+          "ko": "하나님과 이스라엘의 혼인이 인간의 범죄와 잘못된 율법의 적용으로 망가져 갈 때, 우리의 신랑 되신 주님께서 이를 살리시기 위해 오신 것입니다. 그래서 다른 곳이 아니라 바로 혼인 잔치에서 주님의 이적을 보이신 것입니다.",
+          "en": "When the marriage between God and Israel was being ruined by man's transgression and by the wrong application of the law, the Lord, who is our Bridegroom, came to bring it back to life. That is why He showed His miracle not in some other place but at a wedding feast."
+        },
+        {
+          "type": "point",
+          "label_ko": "기적과 표적",
+          "label_en": "A Miracle and a Sign",
+          "ko": "물이 포도주로 바뀐 것은 기적입니다. 그런데 그 포도주가 우리 주님의 보혈을, 우리 주님의 구원을 이야기한다면, 그것은 표적인 것입니다.",
+          "en": "That water was changed into wine is a miracle. But if that wine speaks of our Lord's precious blood, of our Lord's salvation, then it is a sign."
+        },
+        {
+          "type": "section",
+          "label_ko": "둘째",
+          "label_en": "Second",
+          "num_ko": "둘째",
+          "num_en": "Second",
+          "ko": "포도주가 떨어진 자리",
+          "en": "Where the Wine Ran Out"
+        },
+        {
+          "type": "point",
+          "label_ko": "잔치는 열려 있는데",
+          "label_en": "The Feast Goes On, but There Is No Wine",
+          "ko": "성전도 그대로 서 있었고 제사도 꼬박꼬박 드렸지만, 하나님과 살아 있는 교제를 나누는 그 기쁨은 자꾸 말라 갔습니다. 잔치는 열려 있는데 포도주가 없는 것입니다.",
+          "en": "The temple still stood as before and the sacrifices were offered without fail, but the joy of sharing a living fellowship with God kept drying up. The feast is going on, but there is no wine."
+        },
+        {
+          "type": "point",
+          "label_ko": "메말라 버린 기쁨",
+          "label_en": "Joy That Has Dried Up",
+          "ko": "그런데 어느 날 가만히 들여다보면 내 안에 기쁨이 메말라 있습니다. 그것이 무엇이든 하나님과 나 사이를 가로막고 있으면, 우리 마음의 포도주는 바닥이 나고 마는 것입니다.",
+          "en": "But one day, when we quietly look within, the joy inside us has dried up. Whatever it may be, if it stands between God and me, the wine of our hearts is bound to run dry."
+        },
+        {
+          "type": "point",
+          "label_ko": "뒷수습은 주님께서",
+          "label_en": "The Lord Sets It Right",
+          "ko": "사고는 우리가 치는데 뒷수습은 주님께서, 성령께서 해 주십니다. 죄는 우리가 범했는데 십자가는 주님께서 대신 져 주십니다. 죽어야 할 것은 나인데, 정작 죽음을 당하신 분은 주님이신 것입니다.",
+          "en": "We are the ones who cause the trouble, but the Lord, the Holy Spirit, is the One who sets it right. We are the ones who committed the sin, but the Lord bears the cross in our place. The one who ought to die is I, yet the One who actually suffered death is the Lord."
+        },
+        {
+          "type": "point",
+          "label_ko": "참 신랑",
+          "label_en": "The True Bridegroom",
+          "ko": "그런데 원래 신랑이 준비해야 할 포도주를 손님으로 오신 예수님께서 대신 마련해 주시며, 물을 포도주로 바꾸어, 장차 참 신랑으로서 우리에게 무엇을 해 주실지를 미리 사인으로 보여 주신 것입니다.",
+          "en": "Yet Jesus, who had come as a guest, provided in the bridegroom's place the wine that the bridegroom should have prepared, and by changing water into wine He showed beforehand, as a sign, what He would one day do for us as the true Bridegroom."
+        },
+        {
+          "type": "point",
+          "label_ko": "기쁨은 주님께서 가지고 오시는 선물",
+          "label_en": "Joy Is a Gift the Lord Brings",
+          "ko": "기쁨은 우리가 애써서 쥐어짜 내는 것이 아니라, 주님께서 친히 가지고 오시는 선물입니다. 우리가 주님을 진정으로 만나면 생명의 기쁨이 넘치게 됩니다.",
+          "en": "Joy is not something we squeeze out by our own effort; it is a gift that the Lord Himself brings. When we truly meet the Lord, the joy of life overflows."
+        },
+        {
+          "type": "section",
+          "label_ko": "셋째",
+          "label_en": "Third",
+          "num_ko": "셋째",
+          "num_en": "Third",
+          "ko": "마리아의 청과 “내 때”",
+          "en": "Mary's Request and “My Hour”"
+        },
+        {
+          "type": "point",
+          "label_ko": "있는 그대로 아뢰면 됩니다",
+          "label_en": "Tell the Lord Just As It Is",
+          "ko": "그래서 예수님께 이렇게 해 달라 저렇게 해 달라 주문하지 않고, 그저 “저희에게 포도주가 없다”는 그 한마디만 아뢰고 모든 것을 맡겼습니다. 그럴 때 마리아처럼 내 형편을 있는 그대로 주님께 아뢰면 되는 것입니다.",
+          "en": "So she did not instruct Jesus to do this or to do that; she simply told Him the one sentence, “They have no wine,” and entrusted everything to Him. At such times we need only tell the Lord our situation just as it is, as Mary did."
+        },
+        {
+          "type": "point",
+          "label_ko": "대신 올려 드리는 기도",
+          "label_en": "Prayer Offered on Another's Behalf",
+          "ko": "이 마리아의 청이 아니었다면 주님께서는 이 잔치에서 역사하지 않으셨을 것입니다. 우리가 누군가의 이름을 부르며 대신 올려 드리는 기도가 이토록 귀합니다.",
+          "en": "Had it not been for this request of Mary, the Lord would not have worked at this feast. This is how precious the prayer is that we offer up on someone's behalf, calling that person's name."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "요한복음 2:4",
+          "label_en": "John 2:4",
+          "ko": "\"예수께서 가라사대 여자여 나와 무슨 상관이 있나이까 내 때가 아직 이르지 못하였나이다\"",
+          "en": "\"Jesus saith unto her, Woman, what have I to do with thee? mine hour is not yet come.\"",
+          "ref_ko": "요한복음 2:4",
+          "ref_en": "John 2:4"
+        },
+        {
+          "type": "point",
+          "label_ko": "작은 기쁨도 돌보시는 주님",
+          "label_en": "The Lord Cares for Our Small Joys",
+          "ko": "그런데도 예수님께서 이 일을 해 주신 것은, 자녀들의 작은 기쁨조차 가볍게 여기지 않으시는 것이 우리 주님의 성정이시기 때문입니다. 우리의 작은 기쁨도 망가지지 않게 하시고 돌봐 주시는 분이 우리 주님이십니다.",
+          "en": "Even so, Jesus did this for them, because it is the very nature of our Lord not to treat lightly even the small joys of His children. Our Lord is the One who cares for us and keeps even our small joys from being spoiled."
+        },
+        {
+          "type": "point",
+          "label_ko": "때를 기다리는 순종",
+          "label_en": "The Obedience of Waiting for the Hour",
+          "ko": "때때로 큰 기도의 제목은 그 때를 기다리는 것이 순종이 됩니다. 하나님의 뜻을 구하는 기도라면, 주님께서 응답하실 때까지 더 기도하고 기다리십시오.",
+          "en": "At times, with a great matter of prayer, waiting for that hour is itself obedience. If it is a prayer that seeks the will of God, pray on and wait until the Lord answers."
+        },
+        {
+          "type": "point",
+          "label_ko": "주님께서 손대시면 하나님의 일",
+          "label_en": "When the Lord Puts His Hand to It",
+          "ko": "하나님 나라와 아무 상관이 없어 보이던 이 잔칫집의 일에 예수님께서 손을 대시니, 그것이 하나님의 일이 되었습니다. 우리의 집안일도, 직장의 일도 주님께서 손대시면 우리 일이 아니라 하나님의 일이 되는 것입니다.",
+          "en": "When Jesus put His hand to this matter of a wedding house, which had seemed to have nothing to do with the kingdom of God, it became the work of God. Our household affairs too, and the affairs of our workplace, become not our work but God's work when the Lord puts His hand to them."
+        },
+        {
+          "type": "point",
+          "label_ko": "마리아의 간구와 하인의 순종",
+          "label_en": "Mary's Petition and the Servants' Obedience",
+          "ko": "기다려야 할 때는 기다리고, 주님께서 말씀하실 때는 그대로 행하는 것이 순종입니다. 마리아의 간구와 하인의 순종이 필요합니다.",
+          "en": "To wait when it is time to wait, and to do just as the Lord says when He speaks, is obedience. Mary's petition and the servants' obedience are both needed."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "요한복음 12:23",
+          "label_en": "John 12:23",
+          "ko": "\"예수께서 대답하여 가라사대 인자의 영광을 얻을 때가 왔도다\"",
+          "en": "\"And Jesus answered them, saying, The hour is come, that the Son of man should be glorified.\"",
+          "ref_ko": "요한복음 12:23",
+          "ref_en": "John 12:23"
+        },
+        {
+          "type": "scripture",
+          "label_ko": "요한복음 13:1",
+          "label_en": "John 13:1",
+          "ko": "\"유월절 전에 예수께서 자기가 세상을 떠나 아버지께로 돌아가실 때가 이른 줄 아시고 세상에 있는 자기 사람들을 사랑하시되 끝까지 사랑하시니라\"",
+          "en": "\"Now before the feast of the passover, when Jesus knew that his hour was come that he should depart out of this world unto the Father, having loved his own which were in the world, he loved them unto the end.\"",
+          "ref_ko": "요한복음 13:1",
+          "ref_en": "John 13:1"
+        },
+        {
+          "type": "point",
+          "label_ko": "끝까지 사랑하신 사랑",
+          "label_en": "The Love That Loved to the End",
+          "ko": "가나에서 한 가정의 하루 잔치의 기쁨을 지켜 주신 그 사랑이, 십자가까지 가신 바로 그 사랑입니다. 주님께서 이렇게 끝까지 사랑하셔서 십자가에서 피를 흘리셨기 때문에, 가나의 포도주가 주님의 보혈을 상징할 수 있게 된 것입니다.",
+          "en": "The love that guarded the joy of one family's one-day feast at Cana is the very same love that went all the way to the cross. Because the Lord loved to the end in this way and shed His blood on the cross, the wine of Cana could come to stand for the precious blood of the Lord."
+        },
+        {
+          "type": "section",
+          "label_ko": "넷째",
+          "label_en": "Fourth",
+          "num_ko": "넷째",
+          "num_en": "Fourth",
+          "ko": "망가진 항아리에 채우신 복음과 보혈",
+          "en": "Ruined Waterpots Filled with the Gospel and the Precious Blood"
+        },
+        {
+          "type": "scripture",
+          "label_ko": "요한복음 2:6",
+          "label_en": "John 2:6",
+          "ko": "\"거기 유대인의 결례를 따라 두세 통 드는 돌항아리 여섯이 놓였는지라\"",
+          "en": "\"And there were set there six waterpots of stone, after the manner of the purifying of the Jews, containing two or three firkins apiece.\"",
+          "ref_ko": "요한복음 2:6",
+          "ref_en": "John 2:6"
+        },
+        {
+          "type": "scripture",
+          "label_ko": "마가복음 7:8",
+          "label_en": "Mark 7:8",
+          "ko": "\"너희가 하나님의 계명은 버리고 사람의 유전을 지키느니라\"",
+          "en": "\"For laying aside the commandment of God, ye hold the tradition of men, as the washing of pots and cups: and many other such like things ye do.\"",
+          "ref_ko": "마가복음 7:8",
+          "ref_en": "Mark 7:8"
+        },
+        {
+          "type": "point",
+          "label_ko": "그대로 쓰신 항아리",
+          "label_en": "He Used the Waterpots As They Were",
+          "ko": "그런데 예수님께서는 그 항아리를 깨뜨리지도 않으시고 치우지도 않으시고, 그대로 쓰셨습니다. 하나님께서 주신 율법이 잘못된 것이 아니라, 그것을 사용하는 사람들이 잘못된 것이기 때문입니다. 그러나 이날 예수님께서는 심판이 아니라 은혜를 베푸신 것입니다.",
+          "en": "Yet Jesus neither broke those waterpots nor put them away; He used them just as they were. For it is not the law God gave that was wrong, but the people who used it. But on this day Jesus bestowed not judgment but grace."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "요한복음 3:17",
+          "label_en": "John 3:17",
+          "ko": "\"하나님이 그 아들을 세상에 보내신 것은 세상을 심판하려 하심이 아니요 저로 말미암아 세상이 구원을 받게 하려 하심이라\"",
+          "en": "\"For God sent not his Son into the world to condemn the world; but that the world through him might be saved.\"",
+          "ref_ko": "요한복음 3:17",
+          "ref_en": "John 3:17"
+        },
+        {
+          "type": "point",
+          "label_ko": "망가진 자리에 채우시는 은혜",
+          "label_en": "Grace Poured into the Ruined Place",
+          "ko": "그런데 주님께서는 그런 우리를 버리지 않으시고, 망가진 바로 그 자리에 은혜를 채워 주십니다. 이 돌항아리에 담긴 의무의 물이 기쁨과 생명과 은혜의 포도주로 변한 것입니다.",
+          "en": "Yet the Lord does not cast away people like us; He fills with grace the very place that was ruined. The water of duty held in these stone waterpots was changed into the wine of joy and life and grace."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "요한복음 1:17",
+          "label_en": "John 1:17",
+          "ko": "\"율법은 모세로 말미암아 주신 것이요 은혜와 진리는 예수 그리스도로 말미암아 온 것이라\"",
+          "en": "\"For the law was given by Moses, but grace and truth came by Jesus Christ.\"",
+          "ref_ko": "요한복음 1:17",
+          "ref_en": "John 1:17"
+        },
+        {
+          "type": "point",
+          "label_ko": "하나님께서 친히 피를 흘리셔야만",
+          "label_en": "God Himself Had to Shed His Blood",
+          "ko": "물로는 손과 그릇을 씻을 수 있지만, 우리의 양심은 씻을 수가 없습니다. 율법을 가지고는 사람을 고칠 수 없기 때문에, 완전하게 고치시기 위해서는 하나님께서 친히 피를 흘리셔야만 했던 것입니다.",
+          "en": "With water we can wash hands and vessels, but our conscience cannot be washed. Because a person cannot be healed by the law, God Himself had to shed His blood in order to heal us completely."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "히브리서 9:13–14",
+          "label_en": "Hebrews 9:13–14",
+          "ko": "\"염소와 황소의 피와 및 암송아지의 재로 부정한 자에게 뿌려 그 육체를 정결케 하여 거룩케 하거든 하물며 영원하신 성령으로 말미암아 흠 없는 자기를 하나님께 드린 그리스도의 피가 어찌 너희 양심으로 죽은 행실에서 깨끗하게 하고 살아계신 하나님을 섬기게 못하겠느뇨\"",
+          "en": "\"For if the blood of bulls and of goats, and the ashes of an heifer sprinkling the unclean, sanctifieth to the purifying of the flesh: How much more shall the blood of Christ, who through the eternal Spirit offered himself without spot to God, purge your conscience from dead works to serve the living God?\"",
+          "ref_ko": "히브리서 9:13–14",
+          "ref_en": "Hebrews 9:13–14"
+        },
+        {
+          "type": "point",
+          "label_ko": "이미 씻음을 받은 사람",
+          "label_en": "One Who Has Already Been Washed",
+          "ko": "예수님의 피가 우리의 속사람을, 우리의 양심을 씻으십니다. 그래서 씻음을 받으려고 섬기는 사람은 금방 지치지만, 예수님의 피로 이미 씻음을 받은 사람은 감사함으로 섬깁니다.",
+          "en": "The blood of Jesus washes our inner man, our conscience. So the one who serves in order to be washed soon grows weary, but the one who has already been washed by the blood of Jesus serves with thanksgiving."
+        },
+        {
+          "type": "point",
+          "label_ko": "우리는 물을 채울 뿐",
+          "label_en": "We Only Fill the Pots with Water",
+          "ko": "주님께서 내 심령에 주시는 부담이 있고, 성경이 나를 찌르는 부분이 있습니다. 바로 거기에서 순종해야 하는 것입니다. 우리는 물을 채울 뿐이고, 그 물을 포도주로 바꾸시며 사람을 살리시고 변화시키시는 분은 오직 주님이십니다.",
+          "en": "There is a burden the Lord lays on my spirit, and there is a place where the Bible pierces me. It is right there that we must obey. We only fill the pots with water; the One who changes that water into wine, who gives life to people and transforms them, is the Lord alone."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "에베소서 2:9",
+          "label_en": "Ephesians 2:9",
+          "ko": "\"행위에서 난 것이 아니니 이는 누구든지 자랑치 못하게 함이니라\"",
+          "en": "\"Not of works, lest any man should boast.\"",
+          "ref_ko": "에베소서 2:9",
+          "ref_en": "Ephesians 2:9"
+        },
+        {
+          "type": "point",
+          "label_ko": "주님께서 하신 일만을",
+          "label_en": "Only What the Lord Has Done",
+          "ko": "그래서 주님의 말씀에 정말로 순종해 본 사람은 자기를 자랑하지 않고, 오직 주님께서 하신 일만을 증거하게 됩니다. 하나님께서 한 번 역사하시면 아무도 자기가 했다고 자랑할 수 없고, 아무도 아니라고 부정할 수도 없는 것입니다.",
+          "en": "So the person who has truly obeyed the word of the Lord does not boast of himself, but bears witness only to what the Lord has done. Once God works, no one can boast that he did it, and no one can deny it either."
+        },
+        {
+          "type": "section",
+          "label_ko": "다섯째",
+          "label_en": "Fifth",
+          "num_ko": "다섯째",
+          "num_en": "Fifth",
+          "ko": "지금까지 좋은 포도주를 두었도다",
+          "en": "You Have Kept the Good Wine Until Now"
+        },
+        {
+          "type": "scripture",
+          "label_ko": "요한복음 2:9–10",
+          "label_en": "John 2:9–10",
+          "ko": "\"연회장은 물로 된 포도주를 맛보고 어디서 났는지 알지 못하되 물 떠온 하인들은 알더라 연회장이 신랑을 불러 말하되 사람마다 먼저 좋은 포도주를 내고 취한 후에 낮은 것을 내거늘 그대는 지금까지 좋은 포도주를 두었도다 하니라\"",
+          "en": "\"When the ruler of the feast had tasted the water that was made wine, and knew not whence it was: (but the servants which drew the water knew;) the governor of the feast called the bridegroom, And saith unto him, Every man at the beginning doth set forth good wine; and when men have well drunk, then that which is worse: but thou hast kept the good wine until now.\"",
+          "ref_ko": "요한복음 2:9–10",
+          "ref_en": "John 2:9–10"
+        },
+        {
+          "type": "point",
+          "label_ko": "맛을 보면 압니다",
+          "label_en": "Taste It and You Know",
+          "ko": "이리저리 분석하고 따져 보아야 아는 것이 아니라, 그 맛을 보면 저절로 알게 되는 것입니다. 복음은 좋은 것이며, 영광된 것이며, 아름다운 것이며, 기쁜 것입니다.",
+          "en": "It is not something we come to know by analyzing and weighing it this way and that; once we taste it, we simply know. The gospel is good, it is glorious, it is beautiful, and it is joyful."
+        },
+        {
+          "type": "point",
+          "label_ko": "율법보다 더 좋은 복음",
+          "label_en": "A Gospel Better Than the Law",
+          "ko": "하지만 우리 주님께서 그 율법을 주님의 보혈로 완성하시고 우리에게 구원과 은혜의 복음을 주셨습니다. 이 십자가의 복음, 생명의 복음은 율법보다 더 좋고, 비교할 수 없이 더 좋은 것입니다.",
+          "en": "Yet our Lord fulfilled that law with His own precious blood and gave us the gospel of salvation and grace. This gospel of the cross, this gospel of life, is better than the law, better beyond all comparison."
+        },
+        {
+          "type": "point",
+          "label_ko": "칭찬은 신랑이 받았습니다",
+          "label_en": "The Bridegroom Received the Praise",
+          "ko": "일은 예수님께서 다 하셨는데 칭찬은 신랑이 받은 것입니다. 십자가는 예수님께서 지셨는데, “의롭다” 하시는 칭찬은 우리가 듣습니다. 이것이 은혜입니다.",
+          "en": "Jesus did all the work, yet the bridegroom received the praise. Jesus bore the cross, yet we are the ones who hear the praise, “Righteous.” This is grace."
+        },
+        {
+          "type": "point",
+          "label_ko": "주님께는 끔찍한 십자가",
+          "label_en": "To the Lord, the Dreadful Cross",
+          "ko": "하지만 우리가 결코 잊지 말아야 할 것이 있습니다. 우리에게는 이토록 좋은 포도주인데, 주님께는 끔찍한 십자가였다는 사실입니다.",
+          "en": "But there is something we must never forget. It is the fact that what is such good wine to us was, to the Lord, the dreadful cross."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "누가복음 22:20",
+          "label_en": "Luke 22:20",
+          "ko": "\"저녁 먹은 후에 잔도 이와 같이 하여 가라사대 이 잔은 내 피로 세우는 새 언약이니 곧 너희를 위하여 붓는 것이라\"",
+          "en": "\"Likewise also the cup after supper, saying, This cup is the new testament in my blood, which is shed for you.\"",
+          "ref_ko": "누가복음 22:20",
+          "ref_en": "Luke 22:20"
+        },
+        {
+          "type": "point",
+          "label_ko": "제일 좋은 것을 주시려고",
+          "label_en": "To Give Us the Very Best",
+          "ko": "우리 주님께서는 우리에게 제일 좋은 것을 주시려고 당신의 생명을 내놓으셨습니다. 그리고 가나에서 “아직 이르지 못하였다”고 하신 그 하나님의 때가 왔을 때, 모든 것을 십자가 위에서 다 이루셨습니다.",
+          "en": "Our Lord laid down His own life in order to give us the very best. And when the hour of God came, of which He had said at Cana that it was “not yet come,” He finished everything upon the cross."
+        },
+        {
+          "type": "scripture",
+          "label_ko": "요한복음 19:30",
+          "label_en": "John 19:30",
+          "ko": "\"예수께서 신 포도주를 받으신 후 가라사대 다 이루었다 하시고 머리를 숙이시고 영혼이 돌아가시니라\"",
+          "en": "\"When Jesus therefore had received the vinegar, he said, It is finished: and he bowed his head, and gave up the ghost.\"",
+          "ref_ko": "요한복음 19:30",
+          "ref_en": "John 19:30"
+        },
+        {
+          "type": "point",
+          "label_ko": "다 이루었다",
+          "label_en": "It Is Finished",
+          "ko": "“다 이루었다” 하셨습니다. 죗값도 다 치르셨고, 하나님께로 가는 길도 활짝 열어 놓으셨습니다. 우리가 더 보탤 수 있는 것이 하나도 없습니다.",
+          "en": "He said, “It is finished.” He paid the full price of sin, and He threw wide open the way to God. There is not one thing we can add."
+        },
+        {
+          "type": "point",
+          "label_ko": "주님께는 · 우리에게는",
+          "label_en": "For the Lord · For Us",
+          "ko": "주님께는 십자가였습니다. 우리에게는 죄 사함입니다. 주님께는 고통이었습니다. 우리에게는 기쁨입니다. 주님께는 죽음이었습니다. 우리에게는 영원한 생명입니다.",
+          "en": "For the Lord it was the cross. For us it is the forgiveness of sins. For the Lord it was suffering. For us it is joy. For the Lord it was death. For us it is eternal life."
+        },
+        {
+          "type": "point",
+          "label_ko": "더 큰 일을 다 이루셨습니다",
+          "label_en": "He Accomplished the Greater Things",
+          "ko": "이렇게 해서 하나님과 우리 사이에 끊어졌던 교제가 회복된 것입니다. 그리고 주님께서는 사흘 만에 다시 살아나셔서 하늘에 오르셨습니다. 나다나엘에게 약속하신 그 더 큰 일을 다 이루신 것입니다.",
+          "en": "In this way the fellowship that had been broken between God and us was restored. And on the third day the Lord rose again and ascended into heaven. He accomplished all of those greater things He had promised to Nathanael."
+        },
+        {
+          "type": "section",
+          "label_ko": "여섯째",
+          "label_en": "Sixth",
+          "num_ko": "여섯째",
+          "num_en": "Sixth",
+          "ko": "제자들이 그를 믿으니라",
+          "en": "His Disciples Believed in Him"
+        },
+        {
+          "type": "scripture",
+          "label_ko": "요한복음 2:11",
+          "label_en": "John 2:11",
+          "ko": "\"예수께서 이 처음 표적을 갈릴리 가나에서 행하여 그 영광을 나타내시매 제자들이 그를 믿으니라\"",
+          "en": "\"This beginning of miracles did Jesus in Cana of Galilee, and manifested forth his glory; and his disciples believed on him.\"",
+          "ref_ko": "요한복음 2:11",
+          "ref_en": "John 2:11"
+        },
+        {
+          "type": "point",
+          "label_ko": "다 알지 못해도 괜찮습니다",
+          "label_en": "It Is All Right Not to Know Everything",
+          "ko": "그럼에도 그들은 예수님의 영광을 보고 예수님을 믿었습니다. 우리도 다 이해하고 알지 못해도 괜찮습니다. 오늘도 성령께서 우리의 심령에 조명하셔서 이 좋으신 주님을 보게 하시기 때문입니다.",
+          "en": "Even so, they saw the glory of Jesus and believed in Jesus. It is all right if we too do not understand and know everything. For today also the Holy Spirit sheds His light upon our hearts and lets us see this good Lord."
+        },
+        {
+          "type": "point",
+          "label_ko": "나를 끝까지 사랑하신 주님",
+          "label_en": "The Lord Who Loved Me to the End",
+          "ko": "그런데 나의 죄를 나보다 더 잘 아시는 우리 주님께서 나를 끝까지 사랑하셨습니다. 주님께서는 나를 정죄하지 않으시고, 씻으시고, 싸매시고, 회복시키시고, 완전하게 완성해 주십니다.",
+          "en": "Yet our Lord, who knows my sin better than I do, loved me to the end. The Lord does not condemn me; He washes me, binds me up, restores me, and brings me to full completion."
+        },
+        {
+          "type": "point",
+          "label_ko": "내 인생을 안고 주님께",
+          "label_en": "Bring My Life to the Lord",
+          "ko": "이제 우리는 내 인생을 안고 주님께 나아가야 합니다. 그 사정을 그대로 안고 “주님, 저를 만져 주십시오. 제 삶도 만져 주십시오.” 하고 간구하십시오.",
+          "en": "Now we must take up our own lives and go to the Lord. Take that situation just as it is and plead, “Lord, touch me. Touch my life as well.”"
+        },
+        {
+          "type": "point",
+          "label_ko": "주님께서 만지시면",
+          "label_en": "When the Lord Touches Me",
+          "ko": "주님께서 만지시면 나도 변하고 내 인생도 변하는 것입니다. 내일 아침에 일어나 보면 내 형편은 그대로일지도 모릅니다. 그런데 내가 달라집니다.",
+          "en": "When the Lord touches me, I too am changed and my life too is changed. When I get up tomorrow morning, my circumstances may be just as they were. But I am different."
+        },
+        {
+          "type": "point",
+          "label_ko": "순종의 비밀",
+          "label_en": "The Secret of Obedience",
+          "ko": "그러므로 주님께 온전히 회개하고, 하나님과의 관계를 방해하는 것은 그것이 무엇이든 버리고, 나의 전부를 맡겨 드리십시오. 우리가 주님께서 하라 하시는 모든 일에 순종할 때, 우리는 이 하인들처럼 기적의 증인이 되며, 누구보다 먼저 포도주의 기적을 알고 주님을 증거하게 될 것입니다.",
+          "en": "Therefore repent wholly before the Lord, cast away whatever hinders your relationship with God, whatever it may be, and entrust your all to Him. When we obey in everything the Lord tells us to do, we become, like these servants, witnesses of the miracle, and we shall know the miracle of the wine before anyone else and bear witness to the Lord."
+        },
+        {
+          "type": "conclusion",
+          "label_ko": "맺음",
+          "label_en": "Conclusion",
+          "ko": "우리 주님께서 우리에게 가장 좋은 것을 주셨습니다. 당신 자신을 주신 것입니다.",
+          "en": "Our Lord has given us the very best. He has given us Himself."
+        },
+        {
+          "type": "blessing",
+          "label_ko": "축원",
+          "label_en": "Benediction",
+          "ko": "이 좋으신 주님을 믿고, 주님께서 만져 주신 삶을 날마다 기쁨으로 살다가, 마침내 어린 양의 혼인 잔치에 함께 앉는 한마음 교회의 모든 성도님들 되시기를 예수 그리스도의 이름으로 간절히 축원 드립니다.",
+          "en": "May all the saints of One Heart Church believe in this good Lord, live each day with joy the life the Lord has touched, and at last sit down together at the marriage supper of the Lamb. I earnestly bless you in the name of Jesus Christ."
+        }
+      ],
+      "body": [
+        {
+          "ko": "본문 낭독",
+          "en": "Scripture Reading",
+          "section": true
+        },
+        {
+          "ko": "\"거기 유대인의 결례를 따라 두세 통 드는 돌항아리 여섯이 놓였는지라 예수께서 저희에게 이르시되 항아리에 물을 채우라 하신즉 아구까지 채우니 이제는 떠서 연회장에게 갖다 주라 하시매 갖다 주었더니 연회장은 물로 된 포도주를 맛보고 어디서 났는지 알지 못하되 물 떠온 하인들은 알더라 연회장이 신랑을 불러 말하되 사람마다 먼저 좋은 포도주를 내고 취한 후에 낮은 것을 내거늘 그대는 지금까지 좋은 포도주를 두었도다 하니라\" (요한복음 2:6–10)",
+          "en": "\"And there were set there six waterpots of stone, after the manner of the purifying of the Jews, containing two or three firkins apiece. Jesus saith unto them, Fill the waterpots with water. And they filled them up to the brim. And he saith unto them, Draw out now, and bear unto the governor of the feast. And they bare it. When the ruler of the feast had tasted the water that was made wine, and knew not whence it was: (but the servants which drew the water knew;) the governor of the feast called the bridegroom, And saith unto him, Every man at the beginning doth set forth good wine; and when men have well drunk, then that which is worse: but thou hast kept the good wine until now.\" (John 2:6–10)"
+        },
+        {
+          "ko": "1. 이보다 더 큰 일을 보리라",
+          "en": "1. You Will See Greater Things Than These",
+          "section": true
+        },
+        {
+          "ko": "사랑하는 형제 자매 여러분, 우리는 지난번에 「와 보라」는 말씀을 함께 나누었습니다. 예수님께서는 나다나엘을 만나시기도 전에 무화과나무 아래 있는 기도하는 나다나엘을 보셨고, 이로써 그의 기도에 응답해 주시게 됩니다. 이 놀라운 일을 겪은 나다나엘은 “당신은 하나님의 아들이시요”라고 고백까지 하게 됩니다. 그런데 성경은 나다나엘에게 베푸신 이 이적이 아니라, 오늘 본문의 가나의 이적을 주님의 처음 표적으로 꼽으십니다. 왜 그렇겠습니까? 나다나엘에게 보이신 일은 나다나엘 한 사람을 위한 아주 개인적인 일이었습니다. 그러나 가나의 표적은 온 동네가 모인 자리에서 일어났고, 모두가 그 기적의 포도주를 마셨습니다. 그리고 거기에는 예수님께서 장차 이루실 구원이 훨씬 구체적인 예언으로 담겨 있기 때문입니다.",
+          "en": "Dear brothers and sisters, last time we shared together the word “Come and See.” Even before Jesus met Nathanael, He saw Nathanael praying under the fig tree, and in this way He comes to answer his prayer. Nathanael, having gone through this amazing thing, even comes to confess, “You are the Son of God.” Yet the Bible counts as the Lord's first sign not this miracle done for Nathanael, but the miracle at Cana in today's passage. Why is that? What He showed Nathanael was a very personal thing, for Nathanael alone. But the sign at Cana took place where the whole village was gathered, and everyone drank that miraculous wine. And it is because the salvation Jesus would one day accomplish is contained in it as a far more concrete prophecy."
+        },
+        {
+          "ko": "예수님께서는 나다나엘에게 “이보다 더 큰 일을 보리라”고 약속하셨습니다. 그 약속을 하시고 사흘 만에, 자신의 죽음과 구원의 사역을 예언하는 이적을 가나의 결혼식장에서 보이신 것입니다.",
+          "en": "Jesus promised Nathanael, “You will see greater things than these.” And three days after making that promise, He showed, at the wedding in Cana, a miracle that foretells His own death and His work of salvation."
+        },
+        {
+          "ko": "유대 사람들에게 결혼식은 온 동네가 다 모이는 아주 큰 잔치였습니다. 그리고 이 결혼식은 아마도 주님의 먼 친척의 결혼식이었을 것입니다. 그래서 마리아도 가고, 예수님께서도 제자들과 함께 초대를 받으셨습니다. 하나님의 아들이신 예수님께서 어느 시골집 잔칫상에 이웃들과 나란히 앉아 계신 것입니다. 저는 이 모습이 참 좋습니다. 우리 주님은 거룩한 성전에만 계시는 것이 아니라, 우리가 웃고 떠들고 즐거워하는 삶의 자리에 언제나 동참하시는 주님이시기 때문입니다. 그리고 바로 그 자리에서 예수님께서 이적을 베푸시는 것입니다.",
+          "en": "For the Jewish people a wedding was a very great feast at which the whole village gathered. And this wedding was probably the wedding of a distant relative of the Lord. So Mary went, and Jesus too was invited together with His disciples. Jesus, the Son of God, is sitting side by side with the neighbors at the feast table of a country home. I love this scene very much. It is because our Lord is not a Lord who stays only in the holy temple, but a Lord who always joins us in the places of life where we laugh and talk and rejoice. And in that very place Jesus performs His miracle."
+        },
+        {
+          "ko": "그런데 예수님께서 약속하신 ‘더 큰 일’은 이 가나의 이적 자체가 사실은 아닙니다. 주님이 말씀하신 더 큰 일은 예수님께서 십자가에서 죽으시고, 다시 살아나시고, 하늘에 오르신 주님의 일인 것입니다. 그것은 구원의 사역이고 복음의 사역이며 성령의 사역인 것입니다. 하나님과 이스라엘의 혼인이 인간의 범죄와 잘못된 율법의 적용으로 망가져 갈 때, 우리의 신랑 되신 주님께서 이를 살리시기 위해 오신 것입니다. 그래서 다른 곳이 아니라 바로 혼인 잔치에서 주님의 이적을 보이신 것입니다.",
+          "en": "Yet the ‘greater things’ Jesus promised are not, in fact, this miracle at Cana itself. The greater things the Lord spoke of are the Lord's own work: that Jesus died on the cross, rose again, and ascended into heaven. That is the work of salvation, the work of the gospel, and the work of the Holy Spirit. When the marriage between God and Israel was being ruined by man's transgression and by the wrong application of the law, the Lord, who is our Bridegroom, came to bring it back to life. That is why He showed His miracle not in some other place but at a wedding feast."
+        },
+        {
+          "ko": "요한은 이 일을 ‘표적’이라고 부릅니다. 기적은 놀라운 일이 일어나는 것이고, 표적은 그 일이 말하는 대상이 있는 것입니다. 물이 포도주로 바뀐 것은 기적입니다. 그런데 그 포도주가 우리 주님의 보혈을, 우리 주님의 구원을 이야기한다면, 그것은 표적인 것입니다.",
+          "en": "A ‘sign’ is what John calls this event. A miracle is an amazing thing taking place, and a sign is an event that has something it speaks of. That water was changed into wine is a miracle. But if that wine speaks of our Lord's precious blood, of our Lord's salvation, then it is a sign."
+        },
+        {
+          "ko": "2. 포도주가 떨어진 자리",
+          "en": "2. Where the Wine Ran Out",
+          "section": true
+        },
+        {
+          "ko": "온 동네 사람이 다 있는 자리에서, 잔치가 한창 무르익었는데 그만 포도주가 다 떨어져 버렸습니다. 저도 고등학교 때 축제를 맡아서 진행한 적이 있는데, 오기로 약속했던 가수가 제시간에 오지를 않아서 얼마나 애가 탔는지 모릅니다. 고등학교 아이들의 축제 하나에도 그랬는데, 인륜지대사 결혼식에서 포도주가 떨어졌으니 이 집 식구들의 마음이 어떠했겠습니까? 물론 포도주가 없다고 결혼식 자체가 깨지지는 않겠지만, 이 집은 두고두고 동네 사람들의 입에 오르내리게 되었습니다. 인생에서 제일 기뻐야 할 날에 기쁨이 아니라 망신을 당하게 된 것입니다.",
+          "en": "With the whole village present, just when the feast was at its height, the wine ran out completely. I too once took charge of running a festival when I was in high school, and I cannot tell you how anxious I was when the singer who had promised to come did not arrive on time. If it was like that over a single festival of high school students, how must the family of this house have felt when the wine ran out at a wedding, one of the greatest events of a person's life? Of course the wedding itself would not be broken off for lack of wine, but this household came to be talked about by the villagers for a long time afterward. On the day that should have been the most joyful of their lives, they came to meet not joy but shame."
+        },
+        {
+          "ko": "저는 이 떨어진 포도주에서 당시 이스라엘의 영적인 현실을 봅니다. 하나님께서 주신 율법은 본래 약한 자를 보호하고 해방하는 하나님의 법입니다. 그런데 사람들이 그 율법을 마음대로 비틀고 자기들의 전통을 더해서, 백성의 멍에로 만들어 버렸습니다. 그렇게 하나님과 멀어진 결과가, 말라기 선지자 이후로 하나님의 응답이 없으셨던 사백 년입니다. 성전도 그대로 서 있었고 제사도 꼬박꼬박 드렸지만, 하나님과 살아 있는 교제를 나누는 그 기쁨은 자꾸 말라 갔습니다. 잔치는 열려 있는데 포도주가 없는 것입니다.",
+          "en": "In this wine that ran out I see the spiritual reality of Israel at that time. The law God gave is by nature God's law that protects the weak and sets them free. But people twisted that law as they pleased and added their own traditions to it, and so made it a yoke upon the people. The result of drifting from God in that way was the four hundred years after the prophet Malachi in which there was no answer from God. The temple still stood as before and the sacrifices were offered without fail, but the joy of sharing a living fellowship with God kept drying up. The feast is going on, but there is no wine."
+        },
+        {
+          "ko": "우리의 모습도 크게 다르지 않습니다. 예배당에 나오고, 찬송도 부르고, 봉사도 합니다. 그런데 어느 날 가만히 들여다보면 내 안에 기쁨이 메말라 있습니다. 처음 주님을 만났을 때는 찬송 한 절만 불러도 눈물이 핑 돌았는데, 어느새 그저 하던 습관대로 예배를 드리고 있었던 것입니다. 이스라엘의 경우는 인간의 전통을 하나님의 율법보다 앞에 두었기 때문에 하나님과의 관계가 부서졌듯이, 내 안에도 하나님보다 앞세우는 것이 있기 때문입니다. 그것이 무엇이든 하나님과 나 사이를 가로막고 있으면, 우리 마음의 포도주는 바닥이 나고 마는 것입니다.",
+          "en": "We ourselves are not very different. We come to the sanctuary, we sing the hymns, and we serve. But one day, when we quietly look within, the joy inside us has dried up. When we first met the Lord, tears welled up in our eyes at the singing of a single verse of a hymn, but before we knew it we had been worshipping merely out of habit. Just as in Israel's case the relationship with God was broken because they put the traditions of men before the law of God, so it is because within me too there is something I put before God. Whatever it may be, if it stands between God and me, the wine of our hearts is bound to run dry."
+        },
+        {
+          "ko": "바로 그런 자리에 예수님께서 와 계셨습니다. 주님께서는 이 집이 준비를 제대로 못 했다고 꾸짖거나 판을 깨지 않으시고, 오히려 엉망이 될 뻔한 잔치를 끝까지 잘 마치게 해 주셨습니다. 이것은 늘 그렇습니다. 사고는 우리가 치는데 뒷수습은 주님께서, 성령께서 해 주십니다. 죄는 우리가 범했는데 십자가는 주님께서 대신 져 주십니다. 죽어야 할 것은 나인데, 정작 죽음을 당하신 분은 주님이신 것입니다. 우리의 부족함과 한계를 잘 아시고, 그러나 그럼에도 끝까지 사랑하시는 하나님의 사랑이 바로 그런 것입니다.",
+          "en": "It was to just such a place that Jesus had come. The Lord did not rebuke this household for failing to prepare properly, nor did He break up the feast; rather, He let the feast that was about to be ruined finish well to the very end. It is always this way. We are the ones who cause the trouble, but the Lord, the Holy Spirit, is the One who sets it right. We are the ones who committed the sin, but the Lord bears the cross in our place. The one who ought to die is I, yet the One who actually suffered death is the Lord. The love of God, who knows well our lack and our limits and yet even so loves us to the end, is just like that."
+        },
+        {
+          "ko": "그날 예수님께서는 잔치에 손님으로 가셨습니다. 그런데 원래 신랑이 준비해야 할 포도주를 손님으로 오신 예수님께서 대신 마련해 주시며, 물을 포도주로 바꾸어, 장차 참 신랑으로서 우리에게 무엇을 해 주실지를 미리 사인으로 보여 주신 것입니다.",
+          "en": "That day Jesus went to the feast as a guest. Yet Jesus, who had come as a guest, provided in the bridegroom's place the wine that the bridegroom should have prepared, and by changing water into wine He showed beforehand, as a sign, what He would one day do for us as the true Bridegroom."
+        },
+        {
+          "ko": "기쁨은 우리가 애써서 쥐어짜 내는 것이 아니라, 주님께서 친히 가지고 오시는 선물입니다. 우리가 주님을 진정으로 만나면 생명의 기쁨이 넘치게 됩니다.",
+          "en": "Joy is not something we squeeze out by our own effort; it is a gift that the Lord Himself brings. When we truly meet the Lord, the joy of life overflows."
+        },
+        {
+          "ko": "그러나 혹시 지금 마음에 슬픔이 있으시다면, 주님의 슬픔에 동참하게 하시는 것일지도 모릅니다. 그렇다면 우리와 교회와 세상의 구원을 위해 중보하십시오. 그것이 겟세마네의 기도로 주님의 사역에 동참하는 길입니다.",
+          "en": "But if by chance there is sorrow in your heart right now, it may be that He is letting you share in the Lord's sorrow. If so, intercede for the salvation of us, of the church, and of the world. That is the way to share in the Lord's work through the prayer of Gethsemane."
+        },
+        {
+          "ko": "이 잔치에도 바로 그렇게 중보한 사람이 있었습니다. 남의 어려움을 자기 일처럼 안고 주님께 나아간 예수님의 어머니 마리아입니다.",
+          "en": "At this feast too there was a person who interceded in just that way. It was Mary, the mother of Jesus, who took up another's trouble as if it were her own and went to the Lord."
+        },
+        {
+          "ko": "3. 마리아의 청과 “내 때”",
+          "en": "3. Mary's Request and “My Hour”",
+          "section": true
+        },
+        {
+          "ko": "마리아에게는 아무 방법이 없었습니다. 아마 돈도 없었을 것이고, 설령 돈이 있었다 해도 그 많은 포도주를 그날 당장 사 올 곳이 없었을 것입니다. 하지만 마리아는 자기 아들이 누구신지를 알았습니다. 그래서 예수님께 이렇게 해 달라 저렇게 해 달라 주문하지 않고, 그저 “저희에게 포도주가 없다”는 그 한마디만 아뢰고 모든 것을 맡겼습니다. 우리도 살다 보면 어떻게 기도해야 할지조차 막막해서 한숨만 나올 때가 있습니다. 그럴 때 마리아처럼 내 형편을 있는 그대로 주님께 아뢰면 되는 것입니다.",
+          "en": "Mary had no way at all to solve it. She probably had no money, and even if she had had money, there would have been nowhere to go and buy that much wine that very day. But Mary knew who her Son was. So she did not instruct Jesus to do this or to do that; she simply told Him the one sentence, “They have no wine,” and entrusted everything to Him. In our lives too there are times when we are so at a loss that we do not even know how to pray, and only sighs come out. At such times we need only tell the Lord our situation just as it is, as Mary did."
+        },
+        {
+          "ko": "게다가 마리아는 이 잔치를 책임진 사람도 아니어서, 모른 척 가만히 있어도 누구 하나 뭐라고 할 사람이 없었습니다. 그런데 마리아는 포도주가 없다고 남의 집 사정을 아뢰었습니다. 남의 어려움을 그냥 지나치지 못하고, 그 사정을 안고 주님께 나아간 것입니다. 이 마리아의 청이 아니었다면 주님께서는 이 잔치에서 역사하지 않으셨을 것입니다. 우리가 누군가의 이름을 부르며 대신 올려 드리는 기도가 이토록 귀합니다. 그리고 남을 위하는 그 마음의 소원도 하나님께서 심어 주신 것입니다. 하나님께서는 우리를 미리 다 아시고, 때와 장소에 맞게 우리의 기도를 사용하십니다. 우리의 미숙함과 어리석음도, 우리의 미약한 기쁨도 소중히 보시고, 우리 마음의 소원에 응답해 주시는 하나님이십니다.",
+          "en": "Besides, Mary was not the person responsible for this feast, so even if she had kept still and pretended not to know, no one would have said a word against her. Yet Mary told the Lord about another household's trouble, that they had no wine. She could not simply pass by another's difficulty; she took up that trouble and went to the Lord. Had it not been for this request of Mary, the Lord would not have worked at this feast. This is how precious the prayer is that we offer up on someone's behalf, calling that person's name. And that desire of the heart for the good of others is also something God has planted. God knows all about us beforehand, and He uses our prayers as fits the time and the place. He is the God who holds dear even our immaturity and foolishness, and our feeble joys as well, and who answers the desires of our hearts."
+        },
+        {
+          "ko": "그런데 예수님의 대답이 뜻밖입니다. 성경은 이렇게 말씀하십니다.",
+          "en": "But Jesus' answer is unexpected. The Bible says:"
+        },
+        {
+          "ko": "\"예수께서 가라사대 여자여 나와 무슨 상관이 있나이까 내 때가 아직 이르지 못하였나이다\" (요한복음 2:4)",
+          "en": "\"Jesus saith unto her, Woman, what have I to do with thee? mine hour is not yet come.\" (John 2:4)"
+        },
+        {
+          "ko": "주님께서 말씀하신 ‘내 때’는 바로 십자가의 때인데, 그 때는 아직 이르지 않았습니다. 그리고 사실 남의 집 잔치에 포도주가 떨어진 일은, 예수님께서 하러 오신 일과는 직접 상관이 없는 일이었습니다. 그런데도 예수님께서 이 일을 해 주신 것은, 자녀들의 작은 기쁨조차 가볍게 여기지 않으시는 것이 우리 주님의 성정이시기 때문입니다. 우리의 작은 기쁨도 망가지지 않게 하시고 돌봐 주시는 분이 우리 주님이십니다. 손주가 처음 걸음마를 뗀 날의 그 소소한 기쁨도 주님께서는 다 아시고, “이런 것까지 기도해도 되나” 싶어서 차마 말도 못 꺼낸 그 작은 일도 하찮게 보지 않으십니다.",
+          "en": "‘My hour,’ of which the Lord spoke, is the hour of the cross, and that hour had not yet come. And in truth, the wine running out at another family's feast was a matter with no direct connection to the work Jesus came to do. Even so, Jesus did this for them, because it is the very nature of our Lord not to treat lightly even the small joys of His children. Our Lord is the One who cares for us and keeps even our small joys from being spoiled. The Lord knows all about even the simple joy of the day a grandchild took a first step, and He does not look down on that small matter we could not bring ourselves to mention, wondering, “May I pray even about a thing like this?”"
+        },
+        {
+          "ko": "그런데 주님의 ‘때’를 기다려야 하는 기도도 있습니다. 이스라엘 민족도 사백 년을 기도하며 기다렸고, 하나님의 응답은 우리 주님으로 오셨습니다. 때때로 큰 기도의 제목은 그 때를 기다리는 것이 순종이 됩니다. 하나님의 뜻을 구하는 기도라면, 주님께서 응답하실 때까지 더 기도하고 기다리십시오.",
+          "en": "Yet there are also prayers for which the Lord's ‘hour’ must be waited for. The people of Israel too prayed and waited four hundred years, and God's answer came as our Lord. At times, with a great matter of prayer, waiting for that hour is itself obedience. If it is a prayer that seeks the will of God, pray on and wait until the Lord answers."
+        },
+        {
+          "ko": "그리고 참으로 놀라운 일이 일어납니다. 하나님 나라와 아무 상관이 없어 보이던 이 잔칫집의 일에 예수님께서 손을 대시니, 그것이 하나님의 일이 되었습니다. 물이 포도주로 변한 이 일이, 장차 흘리실 주님의 보혈을 가리키는 표적이 되었기 때문입니다. 그래서 이천 년이 지난 오늘까지도 우리가 이 말씀을 읽으며 하나님께 영광을 돌리고 있는 것입니다. 우리의 집안일도, 직장의 일도 주님께서 손대시면 우리 일이 아니라 하나님의 일이 되는 것입니다. 그러므로 주님 안에서는 모든 일이 기쁨이 되는 것입니다.",
+          "en": "And then a truly amazing thing happens. When Jesus put His hand to this matter of a wedding house, which had seemed to have nothing to do with the kingdom of God, it became the work of God. For this event of water turned into wine became a sign pointing to the precious blood the Lord would one day shed. That is why even today, two thousand years later, we are reading this word and giving glory to God. Our household affairs too, and the affairs of our workplace, become not our work but God's work when the Lord puts His hand to them. Therefore in the Lord everything becomes joy."
+        },
+        {
+          "ko": "마리아는 하인들에게 “무슨 말씀을 하시든지 그대로 하라”고 일렀습니다. 기다려야 할 때는 기다리고, 주님께서 말씀하실 때는 그대로 행하는 것이 순종입니다. 사랑하는 형제 자매 여러분, 주님께 모든 것을 맡기고 주님께서 하라시는 대로 순종하십시오. 마리아의 간구와 하인의 순종이 필요합니다. 주님께서 만지시면 그 안에 생명과 기쁨이 넘치게 됩니다. “와 보라” 하신 말씀처럼, 직접 와서 보고 겪어 보아야 아는 것입니다.",
+          "en": "Mary told the servants, “Whatever He says to you, do it.” To wait when it is time to wait, and to do just as the Lord says when He speaks, is obedience. Dear brothers and sisters, entrust everything to the Lord and obey just as the Lord tells you to do. Mary's petition and the servants' obedience are both needed. When the Lord touches something, life and joy overflow in it. As in the word “Come and see,” it is something we come to know only by coming ourselves, seeing, and experiencing it."
+        },
+        {
+          "ko": "그리고 주님의 이 사랑은 결국 십자가까지 갑니다. 아직 이르지 않았다고 하신 그 때가 마침내 왔습니다. 성경은 말씀하십니다.",
+          "en": "And this love of the Lord goes in the end all the way to the cross. The hour of which He said that it had not yet come came at last. The Bible says:"
+        },
+        {
+          "ko": "\"예수께서 대답하여 가라사대 인자의 영광을 얻을 때가 왔도다\" (요한복음 12:23)",
+          "en": "\"And Jesus answered them, saying, The hour is come, that the Son of man should be glorified.\" (John 12:23)"
+        },
+        {
+          "ko": "\"유월절 전에 예수께서 자기가 세상을 떠나 아버지께로 돌아가실 때가 이른 줄 아시고 세상에 있는 자기 사람들을 사랑하시되 끝까지 사랑하시니라\" (요한복음 13:1)",
+          "en": "\"Now before the feast of the passover, when Jesus knew that his hour was come that he should depart out of this world unto the Father, having loved his own which were in the world, he loved them unto the end.\" (John 13:1)"
+        },
+        {
+          "ko": "끝까지 사랑하셨다는 말씀은 마지막 순간까지, 그리고 남김없이 온전히 사랑하셨다는 뜻입니다. 가나에서 한 가정의 하루 잔치의 기쁨을 지켜 주신 그 사랑이, 십자가까지 가신 바로 그 사랑입니다. 주님께서 이렇게 끝까지 사랑하셔서 십자가에서 피를 흘리셨기 때문에, 가나의 포도주가 주님의 보혈을 상징할 수 있게 된 것입니다.",
+          "en": "That He loved them unto the end means that He loved them to the very last moment, and loved them wholly, holding nothing back. The love that guarded the joy of one family's one-day feast at Cana is the very same love that went all the way to the cross. Because the Lord loved to the end in this way and shed His blood on the cross, the wine of Cana could come to stand for the precious blood of the Lord."
+        },
+        {
+          "ko": "4. 망가진 항아리에 채우신 복음과 보혈",
+          "en": "4. Ruined Waterpots Filled with the Gospel and the Precious Blood",
+          "section": true
+        },
+        {
+          "ko": "그 집에는 정결례를 위한 돌항아리 여섯이 놓여 있었습니다. 이 항아리의 물은 마시는 물이 아니라, 밥을 먹기 전에 손에 붓고 그릇을 씻던 물입니다. 때를 씻는 것이 아니라 하나님 앞에서 부정한 것을 씻는다는 뜻이었습니다. 자신의 마음을 씻으라는 것이었습니다. 질그릇은 부정해지면 깨뜨려야 했기에 돌로 만들었고, 하나에 백 리터쯤 들어가는 큰 항아리가 여섯이나 있었습니다. 정결례의 뿌리는 본래 하나님께서 거룩한 백성으로 살라고 주신 모세의 율법입니다. 그런데 밥을 먹을 때마다 손을 씻으라는 것은 그 율법에 없는, 장로들이 더한 전통이었습니다. 그래서 예수님께서 이렇게 꾸짖으셨습니다.",
+          "en": "In that house six stone waterpots for the rite of purification had been set. The water in these pots was not water for drinking; it was water that was poured over the hands before a meal and used to wash the vessels. Its meaning was not the washing away of dirt but the washing away of what is unclean before God. It was meant to tell them to wash their own hearts. Because an earthen vessel had to be broken once it became unclean, these were made of stone, and there were as many as six large pots, each holding about a hundred liters. The root of the purification rite is, in origin, the law of Moses, which God gave so that they might live as a holy people. But the rule to wash the hands at every meal was not in that law; it was a tradition added by the elders. That is why Jesus rebuked them in this way:"
+        },
+        {
+          "ko": "\"너희가 하나님의 계명은 버리고 사람의 유전을 지키느니라\" (마가복음 7:8)",
+          "en": "\"For laying aside the commandment of God, ye hold the tradition of men, as the washing of pots and cups: and many other such like things ye do.\" (Mark 7:8)"
+        },
+        {
+          "ko": "그들은 손을 씻었습니다. 그러나 마음은 씻지 않았습니다. 하루에도 몇 번씩 손을 씻으면서도 정작 마음은 씻지 않은 것입니다. 그 모습을 보시는 주님의 마음이 얼마나 안타까우셨겠습니까?",
+          "en": "They washed their hands. But they did not wash their hearts. Though they washed their hands several times a day, they did not wash the heart, the very thing that mattered. How grieved must the Lord's heart have been as He looked on this?"
+        },
+        {
+          "ko": "그런데 예수님께서는 그 항아리를 깨뜨리지도 않으시고 치우지도 않으시고, 그대로 쓰셨습니다. 하나님께서 주신 율법이 잘못된 것이 아니라, 그것을 사용하는 사람들이 잘못된 것이기 때문입니다. 그리고 그 사람들도 그 자리에서 정죄하지 않으셨습니다. 물론 마지막 날에는 심판이 있습니다. 그러나 이날 예수님께서는 심판이 아니라 은혜를 베푸신 것입니다. 성경은 이렇게 말씀하십니다.",
+          "en": "Yet Jesus neither broke those waterpots nor put them away; He used them just as they were. For it is not the law God gave that was wrong, but the people who used it. And He did not condemn those people on the spot either. Of course, on the last day there is a judgment. But on this day Jesus bestowed not judgment but grace. The Bible says:"
+        },
+        {
+          "ko": "\"하나님이 그 아들을 세상에 보내신 것은 세상을 심판하려 하심이 아니요 저로 말미암아 세상이 구원을 받게 하려 하심이라\" (요한복음 3:17)",
+          "en": "\"For God sent not his Son into the world to condemn the world; but that the world through him might be saved.\" (John 3:17)"
+        },
+        {
+          "ko": "우리의 인생도 돌아보면 스스로 망가뜨려 놓은 것이 참 많습니다. 말 한마디를 잘못해서 망가뜨린 관계도 있고, 고집을 부리다 놓쳐 버린 세월도 있습니다. 그런데 주님께서는 그런 우리를 버리지 않으시고, 망가진 바로 그 자리에 은혜를 채워 주십니다. 이 돌항아리에 담긴 의무의 물이 기쁨과 생명과 은혜의 포도주로 변한 것입니다. 성경은 말씀하십니다.",
+          "en": "When we look back over our own lives as well, there is so much that we ourselves have ruined. There are relationships we ruined with one wrong word, and there are years we let slip away through our stubbornness. Yet the Lord does not cast away people like us; He fills with grace the very place that was ruined. The water of duty held in these stone waterpots was changed into the wine of joy and life and grace. The Bible says:"
+        },
+        {
+          "ko": "\"율법은 모세로 말미암아 주신 것이요 은혜와 진리는 예수 그리스도로 말미암아 온 것이라\" (요한복음 1:17)",
+          "en": "\"For the law was given by Moses, but grace and truth came by Jesus Christ.\" (John 1:17)"
+        },
+        {
+          "ko": "물로는 손과 그릇을 씻을 수 있지만, 우리의 양심은 씻을 수가 없습니다. 율법을 가지고는 사람을 고칠 수 없기 때문에, 완전하게 고치시기 위해서는 하나님께서 친히 피를 흘리셔야만 했던 것입니다. 성경은 이렇게 말씀하십니다.",
+          "en": "With water we can wash hands and vessels, but our conscience cannot be washed. Because a person cannot be healed by the law, God Himself had to shed His blood in order to heal us completely. The Bible says:"
+        },
+        {
+          "ko": "\"염소와 황소의 피와 및 암송아지의 재로 부정한 자에게 뿌려 그 육체를 정결케 하여 거룩케 하거든\" (히브리서 9:13)",
+          "en": "\"For if the blood of bulls and of goats, and the ashes of an heifer sprinkling the unclean, sanctifieth to the purifying of the flesh:\" (Hebrews 9:13)"
+        },
+        {
+          "ko": "\"하물며 영원하신 성령으로 말미암아 흠 없는 자기를 하나님께 드린 그리스도의 피가 어찌 너희 양심으로 죽은 행실에서 깨끗하게 하고 살아계신 하나님을 섬기게 못하겠느뇨\" (히브리서 9:14)",
+          "en": "\"How much more shall the blood of Christ, who through the eternal Spirit offered himself without spot to God, purge your conscience from dead works to serve the living God?\" (Hebrews 9:14)"
+        },
+        {
+          "ko": "그렇습니다. 예수님의 피가 우리의 속사람을, 우리의 양심을 씻으십니다. 그래서 씻음을 받으려고 섬기는 사람은 금방 지치지만, 예수님의 피로 이미 씻음을 받은 사람은 감사함으로 섬깁니다. 똑같이 부엌에서 설거지를 해도 그 마음이 완전히 다른 것입니다.",
+          "en": "Yes. The blood of Jesus washes our inner man, our conscience. So the one who serves in order to be washed soon grows weary, but the one who has already been washed by the blood of Jesus serves with thanksgiving. Even when they wash the very same dishes in the kitchen, their hearts are entirely different."
+        },
+        {
+          "ko": "이 기적에서 하인들은 물을 채웠고, 그 물을 포도주로 바꾸신 분은 주님이십니다. 하인들이 물을 길어다 아구까지 가득 부은 것은 참으로 귀한 순종입니다. 하지만 물은 백 통을 부어도 그냥 물입니다. 우리가 채워야 할 물은 각자 다 다릅니다. 주님께서 내 심령에 주시는 부담이 있고, 성경이 나를 찌르는 부분이 있습니다. 바로 거기에서 순종해야 하는 것입니다. 우리는 물을 채울 뿐이고, 그 물을 포도주로 바꾸시며 사람을 살리시고 변화시키시는 분은 오직 주님이십니다.",
+          "en": "In this miracle the servants filled the pots with water, and the One who changed that water into wine is the Lord. That the servants drew the water and poured it in full, up to the brim, is truly precious obedience. But water, though you pour in a hundred bucketfuls, is still only water. The water each of us must pour in is different. There is a burden the Lord lays on my spirit, and there is a place where the Bible pierces me. It is right there that we must obey. We only fill the pots with water; the One who changes that water into wine, who gives life to people and transforms them, is the Lord alone."
+        },
+        {
+          "ko": "성경은 그 물이 언제 포도주로 변했는지 말하지 않습니다. 만약 하인들이 물을 들고 가는 중에 자기 손에서 포도주로 변하는 것을 보았다면, “내가 순종을 잘해서 이렇게 되었다”고 평생 자랑했을지도 모릅니다. 그런데 하나님께서는 우리가 눈치채지도 못하는 사이에 역사하셔서, 아무도 자랑할 수 없게 하십니다. 성경은 우리의 구원도 그렇다고 말씀하십니다.",
+          "en": "The Bible does not say when that water turned into wine. If the servants had seen it turn into wine in their own hands as they carried it, they might have boasted all their lives, “It turned out this way because I obeyed so well.” But God works while we do not even notice, so that no one can boast. The Bible says that our salvation is like that too:"
+        },
+        {
+          "ko": "\"행위에서 난 것이 아니니 이는 누구든지 자랑치 못하게 함이니라\" (에베소서 2:9)",
+          "en": "\"Not of works, lest any man should boast.\" (Ephesians 2:9)"
+        },
+        {
+          "ko": "자기들이 떠 온 것은 틀림없이 맹물이었으니, 이것이 예수님께서 하신 일이라는 것을 하인들은 누구보다도 잘 알았습니다. 그래서 주님의 말씀에 정말로 순종해 본 사람은 자기를 자랑하지 않고, 오직 주님께서 하신 일만을 증거하게 됩니다. 하나님께서 한 번 역사하시면 아무도 자기가 했다고 자랑할 수 없고, 아무도 아니라고 부정할 수도 없는 것입니다.",
+          "en": "What they themselves had drawn was without doubt plain water, so the servants knew better than anyone that this was the work of Jesus. So the person who has truly obeyed the word of the Lord does not boast of himself, but bears witness only to what the Lord has done. Once God works, no one can boast that he did it, and no one can deny it either."
+        },
+        {
+          "ko": "5. 지금까지 좋은 포도주를 두었도다",
+          "en": "5. You Have Kept the Good Wine Until Now",
+          "section": true
+        },
+        {
+          "ko": "이제 연회장이 그 포도주를 맛보았습니다. 이 사람은 포도주가 어디서 났는지 전혀 몰랐고, 이 기적이 무슨 뜻인지도 짐작조차 하지 못했습니다. 십자가와 부활을 다 알고 나서 지금 성경을 읽으니까 우리가 아는 것이지, 그날 그 자리에서는 아무도 몰랐습니다. 그런데 아무것도 모르는 이 연회장이 한 가지는 분명히 알았습니다. 먼저 나온 포도주보다 지금 나온 이 포도주가 훨씬 좋다는 것입니다. 맛을 보니 저절로 알게 된 것입니다. 그래서 신랑을 불러 “그대는 지금까지 좋은 포도주를 두었도다” 하고 감탄합니다.",
+          "en": "Now the governor of the feast tasted that wine. This man had no idea where the wine had come from, and could not even guess what this miracle meant. We know because we read the Bible now, after knowing all about the cross and the resurrection; on that day, in that place, no one knew. Yet this governor of the feast, who knew nothing, knew one thing for certain. It was that this wine now served was far better than the wine served before. Having tasted it, he simply knew. So he calls the bridegroom and exclaims in wonder, “You have kept the good wine until now.”"
+        },
+        {
+          "ko": "사랑하는 형제 자매 여러분, 우리 주님의 복음이 바로 이렇습니다. 이리저리 분석하고 따져 보아야 아는 것이 아니라, 그 맛을 보면 저절로 알게 되는 것입니다. 복음은 좋은 것이며, 영광된 것이며, 아름다운 것이며, 기쁜 것입니다. 죄책감에 눌려 고개도 못 들던 사람이 하나님을 “아버지”라고 부르게 되고, 죽음이 무섭기만 하던 사람이 천국을 소망하며 평안히 눈을 감습니다. 복음은 정말 너무너무 좋은 것입니다.",
+          "en": "Dear brothers and sisters, the gospel of our Lord is just like this. It is not something we come to know by analyzing and weighing it this way and that; once we taste it, we simply know. The gospel is good, it is glorious, it is beautiful, and it is joyful. A person who was so weighed down by guilt that he could not even lift his head comes to call God “Father,” and a person to whom death was nothing but terror closes his eyes in peace, hoping for heaven. The gospel is truly, truly good."
+        },
+        {
+          "ko": "먼저 온 율법도 하나님께서 주신 좋은 말씀입니다. 그런데 이 율법만으로는 인간이 구원받을 길이 없었습니다. 하지만 우리 주님께서 그 율법을 주님의 보혈로 완성하시고 우리에게 구원과 은혜의 복음을 주셨습니다. 이 십자가의 복음, 생명의 복음은 율법보다 더 좋고, 비교할 수 없이 더 좋은 것입니다.",
+          "en": "The law, which came first, is also a good word that God gave. But by this law alone there was no way for man to be saved. Yet our Lord fulfilled that law with His own precious blood and gave us the gospel of salvation and grace. This gospel of the cross, this gospel of life, is better than the law, better beyond all comparison."
+        },
+        {
+          "ko": "그런데 연회장에게 칭찬을 들은 사람은 신랑입니다. 이 신랑은 한 일이 아무것도 없습니다. 오히려 포도주가 모자라서 망신을 당할 뻔한 사람입니다. 일은 예수님께서 다 하셨는데 칭찬은 신랑이 받은 것입니다. 우리가 바로 이 신랑과 같습니다. 십자가는 예수님께서 지셨는데, “의롭다” 하시는 칭찬은 우리가 듣습니다. 하나님 앞에 내놓을 것이 아무것도 없는 우리를, 하나님께서 예수님을 보시고 받아 주시는 것입니다. 이것이 은혜입니다. 자신이 한 일이 없다는 것을 아는 사람은, 은혜를 허락하신 하나님께 영광을 드리고, 주님께 순종하면서, 주님께서 주시는 생명으로 충만하게 살아가는 것입니다.",
+          "en": "Now the one who was praised by the governor of the feast is the bridegroom. This bridegroom did nothing at all. On the contrary, he is the man who was about to be put to shame because the wine fell short. Jesus did all the work, yet the bridegroom received the praise. We are just like this bridegroom. Jesus bore the cross, yet we are the ones who hear the praise, “Righteous.” We have nothing to set before God, yet God looks upon Jesus and accepts us. This is grace. The person who knows that he has done nothing gives glory to God, who granted grace, and, obeying the Lord, lives filled with the life the Lord gives."
+        },
+        {
+          "ko": "하지만 우리가 결코 잊지 말아야 할 것이 있습니다. 우리에게는 이토록 좋은 포도주인데, 주님께는 끔찍한 십자가였다는 사실입니다. 십자가를 지시기 전날 밤, 예수님께서는 제자들에게 포도주 잔을 건네시며 이렇게 말씀하셨습니다.",
+          "en": "But there is something we must never forget. It is the fact that what is such good wine to us was, to the Lord, the dreadful cross. On the night before He bore the cross, Jesus handed the cup of wine to His disciples and said this:"
+        },
+        {
+          "ko": "\"저녁 먹은 후에 잔도 이와 같이 하여 가라사대 이 잔은 내 피로 세우는 새 언약이니 곧 너희를 위하여 붓는 것이라\" (누가복음 22:20)",
+          "en": "\"Likewise also the cup after supper, saying, This cup is the new testament in my blood, which is shed for you.\" (Luke 22:20)"
+        },
+        {
+          "ko": "당장 내일이면 그 몸이 찢기시고 피를 쏟으실 것을 다 아시면서도 제자들에게 이 잔을 내미시는 것입니다. 우리 주님께서는 우리에게 제일 좋은 것을 주시려고 당신의 생명을 내놓으셨습니다. 그리고 가나에서 “아직 이르지 못하였다”고 하신 그 하나님의 때가 왔을 때, 모든 것을 십자가 위에서 다 이루셨습니다. 성경은 말씀하십니다.",
+          "en": "Though He knew full well that on the very next day His body would be torn and His blood poured out, He holds out this cup to His disciples. Our Lord laid down His own life in order to give us the very best. And when the hour of God came, of which He had said at Cana that it was “not yet come,” He finished everything upon the cross. The Bible says:"
+        },
+        {
+          "ko": "\"예수께서 신 포도주를 받으신 후 가라사대 다 이루었다 하시고 머리를 숙이시고 영혼이 돌아가시니라\" (요한복음 19:30)",
+          "en": "\"When Jesus therefore had received the vinegar, he said, It is finished: and he bowed his head, and gave up the ghost.\" (John 19:30)"
+        },
+        {
+          "ko": "“다 이루었다” 하셨습니다. 죗값도 다 치르셨고, 하나님께로 가는 길도 활짝 열어 놓으셨습니다. 우리가 더 보탤 수 있는 것이 하나도 없습니다.",
+          "en": "He said, “It is finished.” He paid the full price of sin, and He threw wide open the way to God. There is not one thing we can add."
+        },
+        {
+          "ko": "연회장은 그 좋은 포도주가 어디서 났는지 몰랐습니다. 그러나 우리는 압니다.",
+          "en": "The governor of the feast did not know where that good wine had come from. But we know."
+        },
+        {
+          "ko": "그 좋은 포도주는 예수 그리스도의 십자가의 보혈이었다는 것입니다.",
+          "en": "We know that the good wine was the precious blood of the cross of Jesus Christ."
+        },
+        {
+          "ko": "주님께는 십자가였습니다. 우리에게는 죄 사함입니다.",
+          "en": "For the Lord it was the cross. For us it is the forgiveness of sins."
+        },
+        {
+          "ko": "주님께는 고통이었습니다. 우리에게는 기쁨입니다.",
+          "en": "For the Lord it was suffering. For us it is joy."
+        },
+        {
+          "ko": "주님께는 죽음이었습니다. 우리에게는 영원한 생명입니다.",
+          "en": "For the Lord it was death. For us it is eternal life."
+        },
+        {
+          "ko": "이렇게 해서 하나님과 우리 사이에 끊어졌던 교제가 회복된 것입니다. 그리고 주님께서는 사흘 만에 다시 살아나셔서 하늘에 오르셨습니다. 나다나엘에게 약속하신 그 더 큰 일을 다 이루신 것입니다. 죽어 마땅한 죄인을 위하여 생명을 주시는 주님은 얼마나 좋은 주님이십니까?",
+          "en": "In this way the fellowship that had been broken between God and us was restored. And on the third day the Lord rose again and ascended into heaven. He accomplished all of those greater things He had promised to Nathanael. How good a Lord is the Lord who gives His life for sinners who deserve to die?"
+        },
+        {
+          "ko": "6. 제자들이 그를 믿으니라",
+          "en": "6. His Disciples Believed in Him",
+          "section": true
+        },
+        {
+          "ko": "요한은 가나의 표적 이야기를 이렇게 끝맺습니다.",
+          "en": "John closes the story of the sign at Cana in this way:"
+        },
+        {
+          "ko": "\"예수께서 이 처음 표적을 갈릴리 가나에서 행하여 그 영광을 나타내시매 제자들이 그를 믿으니라\" (요한복음 2:11)",
+          "en": "\"This beginning of miracles did Jesus in Cana of Galilee, and manifested forth his glory; and his disciples believed on him.\" (John 2:11)"
+        },
+        {
+          "ko": "제자들도 이 기적의 깊은 뜻을 다 알지는 못했을 것입니다. 그럼에도 그들은 예수님의 영광을 보고 예수님을 믿었습니다. 우리도 다 이해하고 알지 못해도 괜찮습니다. 오늘도 성령께서 우리의 심령에 조명하셔서 이 좋으신 주님을 보게 하시기 때문입니다. 이 좋은 것을 주신 예수님을 믿으시기 바랍니다.",
+          "en": "The disciples too probably did not know all the deep meaning of this miracle. Even so, they saw the glory of Jesus and believed in Jesus. It is all right if we too do not understand and know everything. For today also the Holy Spirit sheds His light upon our hearts and lets us see this good Lord. I ask you to believe in Jesus, who has given us this good gift."
+        },
+        {
+          "ko": "나의 죄는 내가 너무나 잘 압니다. 사실은 나야말로 십자가를 져야 할 죄인입니다. 하나님과의 결혼을 깨 버린 사람이 바로 나입니다. 그런데 나의 죄를 나보다 더 잘 아시는 우리 주님께서 나를 끝까지 사랑하셨습니다. 주님께서는 나를 정죄하지 않으시고, 씻으시고, 싸매시고, 회복시키시고, 완전하게 완성해 주십니다. 우리 주님은 이렇게 좋은 주님이십니다.",
+          "en": "My sin I know only too well. In truth, I am the very sinner who ought to bear the cross. The one who broke the marriage with God is none other than I. Yet our Lord, who knows my sin better than I do, loved me to the end. The Lord does not condemn me; He washes me, binds me up, restores me, and brings me to full completion. Our Lord is such a good Lord."
+        },
+        {
+          "ko": "마리아는 남의 어려움을 안고 주님께 나아갔습니다. 이제 우리는 내 인생을 안고 주님께 나아가야 합니다. 아무리 결심해도 바뀌지 않는 내 성질이 있고, 누구에게도 털어놓지 못한 깊은 아픔이 있습니다. 그 사정을 그대로 안고 “주님, 저를 만져 주십시오. 제 삶도 만져 주십시오.” 하고 간구하십시오. 예수님께서 손대시니 맹물이 제일 좋은 포도주가 되었습니다. 주님께서 만지시면 나도 변하고 내 인생도 변하는 것입니다. 내일 아침에 일어나 보면 내 형편은 그대로일지도 모릅니다. 그런데 내가 달라집니다. 원망만 나오던 입에서 기도가 나오고, 하나님을 멀리 떠나 있던 내가 하나님을 “아버지”라고 부르게 됩니다.",
+          "en": "Mary took up another's trouble and went to the Lord. Now we must take up our own lives and go to the Lord. There is that temper of mine that does not change however firmly I resolve, and there is a deep pain I have never been able to tell anyone. Take that situation just as it is and plead, “Lord, touch me. Touch my life as well.” When Jesus put His hand to it, plain water became the very best wine. When the Lord touches me, I too am changed and my life too is changed. When I get up tomorrow morning, my circumstances may be just as they were. But I am different. From a mouth that brought forth only complaints prayer comes forth, and I, who had gone far away from God, come to call God “Father.”"
+        },
+        {
+          "ko": "그러므로 주님께 온전히 회개하고, 하나님과의 관계를 방해하는 것은 그것이 무엇이든 버리고, 나의 전부를 맡겨 드리십시오. 마리아가 주님께서 시키시는 모든 일을 그대로 하라고 한 것은 우리에게 주시는 순종의 비밀입니다. 우리가 주님께서 하라 하시는 모든 일에 순종할 때, 우리는 이 하인들처럼 기적의 증인이 되며, 누구보다 먼저 포도주의 기적을 알고 주님을 증거하게 될 것입니다.",
+          "en": "Therefore repent wholly before the Lord, cast away whatever hinders your relationship with God, whatever it may be, and entrust your all to Him. Mary's word to do everything just as the Lord commands is the secret of obedience given to us. When we obey in everything the Lord tells us to do, we become, like these servants, witnesses of the miracle, and we shall know the miracle of the wine before anyone else and bear witness to the Lord."
+        },
+        {
+          "ko": "우리 주님께서 우리에게 가장 좋은 것을 주셨습니다. 당신 자신을 주신 것입니다. 이 좋으신 주님을 믿고, 주님께서 만져 주신 삶을 날마다 기쁨으로 살다가, 마침내 어린 양의 혼인 잔치에 함께 앉는 한마음 교회의 모든 성도님들 되시기를 예수 그리스도의 이름으로 간절히 축원 드립니다.",
+          "en": "Our Lord has given us the very best. He has given us Himself. May all the saints of One Heart Church believe in this good Lord, live each day with joy the life the Lord has touched, and at last sit down together at the marriage supper of the Lamb. I earnestly bless you in the name of Jesus Christ."
+        }
+      ],
+      "topics": [
+        {
+          "key": "cross",
+          "ko": "십자가와 속죄",
+          "en": "The Cross and Atonement"
+        },
+        {
+          "key": "law-grace",
+          "ko": "율법과 은혜",
+          "en": "Law and Grace"
+        },
+        {
+          "key": "grace",
+          "ko": "은혜",
+          "en": "Grace"
+        },
+        {
+          "key": "joy",
+          "ko": "기쁨",
+          "en": "Joy"
+        },
+        {
+          "key": "prayer",
+          "ko": "기도",
+          "en": "Prayer"
+        }
+      ],
+      "scripture_refs": [
+        {
+          "ko": "요한복음 2:6–10",
+          "en": "John 2:6–10"
+        },
+        {
+          "ko": "마가복음 7:8",
+          "en": "Mark 7:8"
+        },
+        {
+          "ko": "누가복음 22:20",
+          "en": "Luke 22:20"
+        },
+        {
+          "ko": "요한복음 1:17",
+          "en": "John 1:17"
+        },
+        {
+          "ko": "요한복음 2:4",
+          "en": "John 2:4"
+        },
+        {
+          "ko": "요한복음 2:6",
+          "en": "John 2:6"
+        },
+        {
+          "ko": "요한복음 2:9–10",
+          "en": "John 2:9–10"
+        },
+        {
+          "ko": "요한복음 2:11",
+          "en": "John 2:11"
+        },
+        {
+          "ko": "요한복음 3:17",
+          "en": "John 3:17"
+        },
+        {
+          "ko": "요한복음 12:23",
+          "en": "John 12:23"
+        },
+        {
+          "ko": "요한복음 13:1",
+          "en": "John 13:1"
+        },
+        {
+          "ko": "요한복음 19:30",
+          "en": "John 19:30"
+        },
+        {
+          "ko": "에베소서 2:9",
+          "en": "Ephesians 2:9"
+        },
+        {
+          "ko": "히브리서 9:13–14",
+          "en": "Hebrews 9:13–14"
+        }
+      ]
     }
   ]
 };
