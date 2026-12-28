@@ -1,6 +1,21 @@
 window.BULLETINS_DATA = {
  "bulletins": [
   {
+   "date": "2026-12-27",
+   "title_ko": "지금까지 좋은 포도주를 두었도다",
+   "title_en": "You Have Kept the Good Wine Until Now",
+   "ref_ko": "요한복음 2:6–10",
+   "ref_en": "John 2:6–10",
+   "pdf": "bulletins/2026-12-27.pdf",
+   "pages": 2,
+   "landscape": true,
+   "kb": 256,
+   "thumbs": [
+    "bulletins/2026-12-27-1.jpg",
+    "bulletins/2026-12-27-2.jpg"
+   ]
+  },
+  {
    "date": "2026-12-20",
    "title_ko": "하나님의 아들이 오신 이유",
    "title_en": "Why the Son of God Came",
